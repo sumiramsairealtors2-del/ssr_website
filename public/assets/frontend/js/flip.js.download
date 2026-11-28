@@ -1,0 +1,66 @@
+/* Exclusive to html/index-discover-v12.html — do not share with other page versions. */
+(() => {
+  const section = document.querySelector(".launch-scroll--flip");
+  const track = document.querySelector("[data-launch-flip-track]");
+  const pin = document.querySelector("[data-launch-flip-pin]");
+  const under = document.querySelector("[data-launch-flip-under]");
+  const source = document.querySelector("[data-launch-flip-source]");
+  if (!section || !track || !pin || !under || !source) return;
+
+  const firstPanel = section.querySelector(".launch-scroll__panel");
+
+  const reduceMotion =
+    window.matchMedia &&
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const clamp = (n, min, max) => Math.min(max, Math.max(min, n));
+
+  section.style.setProperty("--zoom", "0");
+  section.style.setProperty("--through", "0");
+  section.style.setProperty("--wipe", "0");
+  section.style.setProperty("--rise", reduceMotion ? "1" : "0");
+  section.classList.add("is-open");
+
+  let ticking = false;
+  let riseNow = reduceMotion ? 1 : 0;
+
+  const applyState = () => {
+    const vh = window.innerHeight || 1;
+    const firstTop = firstPanel ? firstPanel.getBoundingClientRect().top : vh;
+    const wipe = reduceMotion ? 0 : clamp(1 - firstTop / vh, 0, 1);
+    section.style.setProperty("--wipe", wipe.toFixed(4));
+    section.classList.toggle("is-flipped", firstTop <= 1);
+    pin.style.opacity = "1";
+
+    let target = 1;
+    if (!reduceMotion) {
+      // Scrub the extra track, not the sticky pin. Rise completes by the
+      // time the intro owns the screen, so the type reads sharp at full
+      // coverage; the same mapping sinks it on the way back up.
+      const trackTop = track.getBoundingClientRect().top;
+      const start = vh * 0.62;
+      const end = vh * 0.05;
+      target = clamp((start - trackTop) / (start - end), 0, 1);
+    }
+    riseNow += (target - riseNow) * 0.45;
+    if (Math.abs(target - riseNow) < 0.002) riseNow = target;
+    section.style.setProperty("--rise", riseNow.toFixed(4));
+
+    if (riseNow !== target) {
+      ticking = true;
+      requestAnimationFrame(applyState);
+      return;
+    }
+    ticking = false;
+  };
+
+  const onScroll = () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(applyState);
+  };
+
+  applyState();
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+})();
