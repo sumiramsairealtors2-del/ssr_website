@@ -11,4 +11,12 @@ class HomeController extends Controller
     {
         return view('frontend.home');
     }
+    public function aboutUs(): View
+    {
+        return view('frontend.about-us');
+    }
+     public function projects(): View
+    {
+        return view('frontend.projects');
+    }
 }

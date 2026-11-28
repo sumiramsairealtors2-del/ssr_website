@@ -13,7 +13,7 @@
     disable_sync = true
   }
 
-  var tip = "X94MdphO7JJRk4M7dd3-rhh3BFRkUCTN1ow5qvKgc18"
+  var tip = "MQIygcnDBD7ns0Jt3K7xiN5wAQABg6PiZrYQYleG2nc"
 
   var userIdCookieValue = "s%3A0-2d1d600c-a7ba-5d2c-4dc8-ee6f86137e17.LLqzfIXOxVC%2FNo6W8%2BeaR79SdYfkyPAM7KDRnRZumGQ"
   var userIdV2CookieValue = "s%3ALR1gDKe6XSxNyO5vhhN-FzEkkKo.jSTpPtICfhu1sg%2FDgwlcBwputeXUK8YwCaKELKEtApM"

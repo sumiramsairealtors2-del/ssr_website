@@ -1,0 +1,305 @@
+/* ===========================================================================
+   Emaar — motion.js
+   The site's ONE reveal engine — now a classifier that reveals nothing.
+
+   CONTENT APPEARS AS IT IS — Brand Growth direction, 2026-10-01
+   -------------------------------------------------------------
+   Headings, paragraphs, cards and pictures no longer fade, rise or blur in
+   as the page scrolls. STILL below short-circuits arm(): every node is
+   marked .is-in and .is-done the moment it is seen and the page is never
+   armed, which is exactly the branch reduced motion has always taken, so it
+   is the best-tested path in the file. motion.css carries no hidden state to
+   match it.
+
+   The public API is unchanged — EmaarMotion.arm / stagger / sweep / paint /
+   reduced / initReveal — because places-ui.js, about.js and the page
+   renderers call it after they inject. Turning STILL off restores the old
+   observer-driven reveal, but motion.css would need its channels back too
+   (motion.css.pre-brandfb).
+
+   THE CONTRACT
+   ------------
+       [data-em-reveal]           a block of words
+       [data-em-reveal="card"]    one card in a grid
+       [data-em-reveal="media"]   a photograph, a figure, a film
+       [data-em-stagger]          a group whose children are indexed (--i)
+       .is-in / .is-done          set at once on every node
+   =========================================================================== */
+(function () {
+  'use strict';
+
+  var D = document;
+  var root = D.documentElement;
+
+  /* The observer's line, as a fraction of the viewport height: motion begins
+     when an element's top crosses 90% of the way down the screen, so it is
+     still arriving as it settles rather than popping where the eye already
+     is. Read off the Marassi reference, which uses the same 0.9. */
+  var LINE = 0.90;
+  /* The sweep's line sits BEHIND the observer's, so on an ordinary scroll the
+     observer always fires first and the sweep is a no-op — it changes the
+     failure mode, never the choreography. */
+  var SWEEP = 0.78;
+  /* Longer than the longest possible reveal: 110ms hold + 6 × 90ms cascade +
+     1.8s settle. Only the backstop; transitionend normally gets there first. */
+  var SETTLED = 3000;
+  var CAP = 6;
+
+  /* Brand Growth, 2026-10-01: no content reveal on scroll. See the header. */
+  var STILL = true;
+  var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var hasIO = 'IntersectionObserver' in window;
+
+  var pending = [];      /* armed, not yet painted — what sweep() watches   */
+  var queue = [];        /* painted this frame — what the cascade orders    */
+  var ticking = false;
+  var io = null;
+  var busOff = null;
+
+  /* Never touches markup React has not hydrated yet. A streamed Suspense
+     boundary waits in a `<div hidden id="S:n">`, and after React swaps it in
+     there is still a moment before that boundary hydrates; classing or
+     indexing a node in either state makes the server HTML disagree with what
+     React renders (a hydration mismatch). React tags every node it has
+     hydrated with a `__reactFiber$…` key, so on a React page a node without
+     one is left unarmed and the next arm() picks it up. On a page React does
+     not own (the static delivery) every node is fair game. */
+  function hydrated(n) {
+    var keys = Object.keys(n);
+    for (var i = 0; i < keys.length; i++) if (keys[i].indexOf('__reactFiber$') === 0) return true;
+    return false;
+  }
+  function list(sel, scope) {
+    var reactPage = hydrated(D.body);
+    return Array.prototype.filter.call((scope || D).querySelectorAll(sel), function (n) {
+      return !n.closest('div[hidden][id^="S:"]') && (!reactPage || hydrated(n));
+    });
+  }
+
+  /* ————————————————————————— painting ————————————————————————— */
+
+  function enqueue(el) {
+    if (el.__emQ || el.classList.contains('is-in')) return;
+    el.__emQ = 1;
+    queue.push(el);
+    if (!ticking) { ticking = true; window.requestAnimationFrame(flush); }
+  }
+
+  function flush() {
+    ticking = false;
+    var q = queue; queue = [];
+    /* Sort by where they SIT, not by when they were reported: a band whose
+       heading, lead and four cards all cross the line in one frame must
+       cascade down the page, not in callback order. */
+    q.sort(function (a, b) {
+      var ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect();
+      return (ra.top - rb.top) || (ra.left - rb.left);
+    });
+    for (var i = 0; i < q.length; i++) show(q[i], i);
+  }
+
+  function show(el, idx) {
+    var media = el.getAttribute('data-em-reveal') === 'media';
+    /* An explicit --i is the author's choreography — [data-em-stagger] wrote
+       it, or a renderer did — and it always wins. The flush index is only
+       for the nodes nobody indexed. */
+    if (idx && !el.style.getPropertyValue('--i')) {
+      el.style.setProperty('--i', Math.min(idx, CAP));
+    }
+    if (!media) el.style.willChange = 'opacity, transform, filter';
+    el.classList.add('is-in');
+    settle(el);
+  }
+
+  /* Hand the element back once the reveal has finished — see motion.css on
+     .is-done and why every armed rule stops at it rather than being
+     overridden.
+
+     Wait for the element to go QUIET rather than for one named property.
+     A block of words ends three transitions at once; a picture frame ends
+     its curtain at 1.15s and the picture inside it at 1.8s, and neither of
+     those fires on the frame itself — they bubble up from the child. So each
+     transitionend pushes the finish out a little, and the hard timer is the
+     backstop for a tab that was never on screen to fire one. */
+  function settle(el) {
+    var hard = setTimeout(fin, SETTLED), soft = null;
+    function onEnd() { clearTimeout(soft); soft = setTimeout(fin, 90); }
+    function fin() {
+      clearTimeout(hard); clearTimeout(soft);
+      el.removeEventListener('transitionend', onEnd);
+      el.classList.add('is-done');
+      el.style.willChange = '';
+    }
+    el.addEventListener('transitionend', onEnd);
+  }
+
+  /* ————————————————————————— the sweep ————————————————————————— */
+
+  function sweep() {
+    if (!pending.length) { if (busOff) { busOff(); busOff = null; } return; }
+    /* The viewport can lose its height AFTER arming — the pane is hidden, the
+       tab is printed, the frame is collapsed. Every line here is a fraction
+       of it, so at zero nothing would ever be painted again. Paint it all. */
+    if (!window.innerHeight) {
+      while (pending.length) { var p = pending.pop(); if (io) io.unobserve(p); enqueue(p); }
+      return;
+    }
+    var line = window.innerHeight * SWEEP;
+    for (var i = pending.length - 1; i >= 0; i--) {
+      var el = pending[i];
+      if (el.classList.contains('is-in')) { pending.splice(i, 1); continue; }
+      if (el.getBoundingClientRect().top < line) {
+        if (io) io.unobserve(el);
+        pending.splice(i, 1);
+        enqueue(el);
+      }
+    }
+  }
+
+  /* A position bus rather than a scroll listener: the jump links in a section
+     index are precisely the case that strands content, and they fire no
+     scroll event at all. */
+  function bus(fn) {
+    var t = false;
+    function tick() { if (t) return; t = true; window.requestAnimationFrame(function () { t = false; fn(); }); }
+    /* A jump can be smooth, so watch until the position stops changing rather
+       than guessing a delay — bounded, so it can never spin. */
+    function settleScroll() {
+      var frames = 0, last = null, still = 0;
+      (function step() {
+        tick();
+        var y = window.pageYOffset;
+        if (y === last) { if (++still > 2) return; } else { still = 0; }
+        last = y;
+        if (++frames < 60) window.requestAnimationFrame(step);
+      })();
+    }
+    /* clicking the anchor the page is already at changes no hash and fires no
+       hashchange, so the click itself is a cue too */
+    function onJump(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href^="#"]') : null;
+      if (a) settleScroll();
+    }
+    window.addEventListener('scroll', tick, { passive: true });
+    window.addEventListener('resize', tick);
+    window.addEventListener('hashchange', settleScroll);
+    D.addEventListener('click', onJump, true);
+    return function () {
+      window.removeEventListener('scroll', tick);
+      window.removeEventListener('resize', tick);
+      window.removeEventListener('hashchange', settleScroll);
+      D.removeEventListener('click', onJump, true);
+    };
+  }
+
+  /* ————————————————————————— arming ————————————————————————— */
+
+  function arm(scope) {
+    var nodes = list('[data-em-reveal]', scope), fresh = [], i, el;
+    for (i = 0; i < nodes.length; i++) {
+      el = nodes[i];
+      if (!el.__emArmed) { el.__emArmed = 1; fresh.push(el); }
+    }
+    if (!fresh.length) return;
+
+    /* Under `reduce`, and on anything without an observer, there is no hidden
+       state in the stylesheet to undo — but the classes are still set, so a
+       page never depends on which branch it took.
+
+       And a viewport with NO HEIGHT is the third case, which cost an hour to
+       find: a tab in a hidden pane, a zero-sized iframe, a print context.
+       Every line of this engine is a fraction of innerHeight, so at zero the
+       observer's root has no area and can never intersect, the load line is
+       0 so nothing is on screen, and the sweep line is 0 so the sweep paints
+       nothing either. Arming there would leave the page permanently blank —
+       the one failure this system is built never to have. So it does not
+       arm: it paints, and the page renders complete and plain. */
+    if (STILL || reduce || !hasIO || !window.innerHeight) {
+      for (i = 0; i < fresh.length; i++) fresh[i].classList.add('is-in', 'is-done');
+      return;
+    }
+
+    if (!io) {
+      io = new IntersectionObserver(function (entries) {
+        for (var k = 0; k < entries.length; k++) {
+          if (!entries[k].isIntersecting) continue;
+          io.unobserve(entries[k].target);        /* one-shot: once painted, stay painted */
+          enqueue(entries[k].target);
+        }
+      }, { threshold: 0, rootMargin: '0px 0px -' + Math.round((1 - LINE) * 100) + '% 0px' });
+    }
+
+    /* Arm and classify in ONE synchronous block. The browser paints once, at
+       the end of this frame, with the hidden state and the load tags already
+       in place; split across two frames and the page flashes. */
+    root.classList.add('em-armed');
+    var line = window.innerHeight * LINE;
+    for (i = 0; i < fresh.length; i++) {
+      el = fresh[i];
+      /* Already on screen: it still animates, but nudged and unblurred —
+         see motion.css §5 on why the first picture must not be blurred. */
+      if (el.getBoundingClientRect().top < line) el.setAttribute('data-em-load', '');
+      pending.push(el);
+      io.observe(el);
+    }
+    if (!busOff) busOff = bus(sweep);
+  }
+
+  /* Index the children of a group so --i drives the cascade. Unchanged
+     contract; motion.css is simply the first thing that reads it. */
+  function stagger(scope) {
+    list('[data-em-stagger]', scope).forEach(function (g) {
+      Array.prototype.forEach.call(g.children, function (c, i) { c.style.setProperty('--i', i); });
+    });
+  }
+
+  /* ————————————————————————— keyboard ————————————————————————— */
+
+  /* motion.css makes a focused block visible in the same frame; this is what
+     makes it STAY visible once focus moves on. Both are needed: the rule
+     alone would let content sink back, and this alone would show it a frame
+     late. Every reveal ancestor is painted, not just the nearest. */
+  D.addEventListener('focusin', function (e) {
+    var el = e.target && e.target.closest ? e.target.closest('[data-em-reveal]') : null;
+    while (el) {
+      if (!el.classList.contains('is-in')) enqueue(el);
+      el = el.parentElement && el.parentElement.closest ? el.parentElement.closest('[data-em-reveal]') : null;
+    }
+  });
+
+  /* A hidden page runs no requestAnimationFrame, so a tab opened in the
+     background arms, hides, and then holds its queue until someone looks at
+     it. That resolves on its own the moment the frame loop restarts — but
+     only if something is still scheduled, so this says so out loud rather
+     than relying on it. */
+  D.addEventListener('visibilitychange', function () {
+    if (D.hidden) return;
+    sweep();
+    if (queue.length && !ticking) { ticking = true; window.requestAnimationFrame(flush); }
+  });
+
+  window.EmaarMotion = {
+    arm: arm,
+    stagger: stagger,
+    sweep: sweep,
+    paint: enqueue,
+    reduced: reduce,
+    /* the name the two page scripts have always called */
+    initReveal: arm
+  };
+
+  /* Self-booting, so a page that links nothing but this file still reveals,
+     and a page whose renderer forgets to call arm() is picked up anyway. The
+     re-arms are two querySelectorAlls against a flag — cheap, and they are
+     what makes "a new page inherits the system" true rather than aspirational.
+     A renderer that injects a band and calls arm() itself is simply earlier. */
+  function boot() {
+    stagger();
+    arm();
+    setTimeout(function () { stagger(); arm(); }, 700);
+    setTimeout(function () { stagger(); arm(); sweep(); }, 1900);
+  }
+  if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', boot);
+  else boot();
+  window.addEventListener('load', function () { arm(); sweep(); });
+})();

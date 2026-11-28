@@ -19,6 +19,13 @@
         media="">
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/v3-port.min.css') }}" data-precedence="discover-v3"
         media="">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/style.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/motion2524.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/v3-port.minfb74.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/page.minfb24.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/search.min02aa.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/styles.mine942.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/3cfpzsg-2b25q.css') }}">
     <style data-precedence="discover-v3-lab" data-href="discover-v3-lab-intro discover-v3-intro-timing">
         @media (width: 412px) and (resolution: 1.75dppx) {
 
@@ -139,6 +146,7 @@
     <script src="{{ asset('assets/frontend/js/40nlgwk_38-nm.js.download') }}" async=""></script>
     <script src="{{ asset('assets/frontend/js/0e8_i0y56g40k.js.download') }}" async=""></script>
     <script src="{{ asset('assets/frontend/js/1iei_y50gonif.js.download') }}" async=""></script>
+    <script src="{{ asset('assets/frontend/js/manifest.json') }}" async=""></script>
     <meta name="theme-color" content="#0b0b0b">
     <meta name="next-size-adjust" content="">
     <link rel="dns-prefetch" href="https://uae-cms.emaar.com/">
@@ -255,26 +263,22 @@
         class="mIo1JG_bar site-header fixed inset-x-0 top-0 z-[var(--z-header)] h-[var(--em-header-height)] border-b text-daylight is-ready is-crew-in site-header--solid"
         data-solid="">
         <div
-            class="mIo1JG_row mx-auto flex h-full items-center justify-between gap-[clamp(14px,2vw,34px)] px-[clamp(20px,4vw,64px)]">
+            class="mIo1JG_rxow mx-auto flex h-full items-center justify-between gap-[clamp(14px,2vw,34px)] px-[clamp(20px,4vw,64px)]">
             <div class="mIo1JG_lockup flex items-center gap-[clamp(4px,0.8vw,14px)]"><a id="header-brand"
-   data-testid="site-header-brand"
-   aria-label="Sumiram Sai Realtors"
-   class="mIo1JG_brand inline-flex shrink-0 items-start text-[19px] leading-none text-current no-underline py-[13px] -my-[13px] is-seated"
-   href="{{ url('/') }}">
+                    data-testid="site-header-brand" aria-label="Sumiram Sai Realtors"
+                    class="mIo1JG_brand inline-flex shrink-0 items-start text-[19px] leading-none text-current no-underline py-[13px] -my-[13px] is-seated"
+                    href="{{ url('/') }}">
 
-    <img
-        src="{{ asset('assets/frontend/images/logo.png') }}"
-        alt="Sumiram Sai Realtors"
-        class="site-logo"
-    >
+                    <img src="{{ asset('assets/frontend/images/logo.png') }}" alt="Sumiram Sai Realtors"
+                        class="site-logo">
 
-</a><span class="mIo1JG_rule" aria-hidden="true" data-header-rule="true"></span>
+                </a><span class="mIo1JG_rule" aria-hidden="true" data-header-rule="true"></span>
                 <nav data-testid="site-header-nav" aria-label="Primary"
                     class="mIo1JG_nav items-center gap-[var(--em-nav-gap)]">
                     <a data-testid="site-header-mega-trigger" data-mega-trigger="launches" aria-expanded="false"
                         aria-haspopup="true" style="--i:0"
                         class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"
-                        href="https://www.emaar.com/en/latest-launches">New Launches</a><a
+                        href="{{ route('projects') }}">New Launches</a><a
                         data-testid="site-header-mega-trigger" data-mega-trigger="communities" aria-expanded="false"
                         aria-haspopup="true" style="--i:1"
                         class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"
@@ -284,14 +288,14 @@
                         href="https://www.emaar.com/en/recently-completed-projects">Delivered</a><a
                         data-testid="site-header-nav-link" style="--i:3"
                         class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"
-                        href="https://www.emaar.com/en/about-emaar">About Emaar</a>
+                        href="{{ route('about') }}">About Sumiramsairealtors</a>
                 </nav>
             </div>
             <div data-testid="site-header-actions" data-header-actions="true"
                 class="flex items-center gap-[clamp(10px,1.3vw,20px)]"><a data-testid="site-header-search-trigger"
                     class="inline-flex items-center justify-center min-h-[var(--em-control-min)] font-nav text-label font-semibold uppercase tracking-[0.14em] whitespace-nowrap text-current no-underline cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current mIo1JG_ghost mIo1JG_search"
                     data-rail="search" data-search="true" data-site-search="true" aria-haspopup="dialog"
-                    aria-label="Search Emaar" href="https://www.emaar.com/en/search"><svg width="13" height="13"
+                    aria-label="Search Emaar" href="https://www.emaar.coem/en/search"><svg width="13" height="13"
                         viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false" class="flex-none">
                         <circle cx="7" cy="7" r="5.2" stroke="currentColor" stroke-width="1.3"></circle>
                         <path d="M10.8 10.8L15 15" stroke="currentColor" stroke-width="1.3"></path>

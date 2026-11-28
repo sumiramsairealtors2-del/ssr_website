@@ -380,22 +380,47 @@
                     style="position: sticky; top: 0px; z-index: 10; --cover: 0.625; transform: translate3d(0px, -100.3px, 0px); visibility: hidden;">
                     <h1 data-testid="home-hero-title" class="sr-only">Emaar</h1>
                     <div class="hero-shutter__scene">
-                        <div class="hero-shutter__layer hero-shutter__layer--video" data-depth-scroll="1"
-                            data-depth-mouse="12" style="transform: translate3d(-0.07px, 100.3px, 0px);">
-                            <picture>
-                                <source type="image/avif"
-                                    srcset="/emaar-v3/assets/discover-v12/images/banner-poster-828.avif 828w, /emaar-v3/assets/discover-v12/images/banner-poster.avif 1920w"
-                                    sizes="100vw">
-                                <source type="image/webp"
-                                    srcset="/emaar-v3/assets/discover-v12/images/banner-poster-800.webp 800w, /emaar-v3/assets/discover-v12/images/banner-poster.webp 1920w"
-                                    sizes="100vw"><img class="hero-shutter__poster"
-                                    src="./Leading Real Estate Property Developer in Dubai, UAE _ Emaar Properties_files/banner-poster.jpg"
-                                    alt="Burj Khalifa, Downtown Dubai" width="1920" height="1080" fetchpriority="high"
-                                    decoding="async">
-                            </picture><video muted="" loop="" playsinline="" preload="none" aria-hidden="true"
-                                src="https://www.emaar.com/emaar-v3/assets/discover-v12/videos/banner.mp4?v=9"
-                                class="is-ready"></video>
-                        </div>
+                        <div class="hero-shutter__layer hero-shutter__layer--video"
+     data-depth-scroll="1"
+     data-depth-mouse="12">
+
+    <picture>
+        <source
+            type="image/avif"
+            srcset="{{ asset('assets/frontend/images/banner-poster.avif') }}"
+            sizes="100vw">
+
+        <source
+            type="image/webp"
+            srcset="{{ asset('assets/frontend/images/banner-poster.webp') }}"
+            sizes="100vw">
+
+        <img
+            class="hero-shutter__poster"
+            src="{{ asset('assets/frontend/images/banner-poster.jpg') }}"
+            alt="Burj Khalifa, Downtown Dubai"
+            width="1920"
+            height="1080"
+            fetchpriority="high"
+            decoding="async">
+    </picture>
+
+    <video
+        class="hero-shutter__video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        aria-hidden="true">
+
+        <source
+            src="{{ asset('assets/frontend/videos/banner.mp4') }}"
+            type="video/mp4">
+
+    </video>
+
+</div>
                         <div class="hero-shutter__veil" aria-hidden="true"></div><button
                             data-testid="home-hero-video-toggle" type="button"
                             class="comm-collage__ctrl hero-shutter__film-ctrl is-shown" data-hero-film-toggle="true"

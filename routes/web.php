@@ -5,8 +5,9 @@ use App\Http\Controllers\Frontend\HomeController;
 use App\Http\Controllers\Admin\DashboardController;
 
 // Public frontend
-Route::get('/', [HomeController::class, 'index'])
-    ->name('home');
+Route::get('/', [HomeController::class, 'index'])->name('home');
+Route::get('/about-us', [HomeController::class, 'aboutUs'])->name('about');
+Route::get('/projects', [HomeController::class, 'projects'])->name('projects');
 
 // Admin panel
 Route::middleware(['auth', 'admin'])

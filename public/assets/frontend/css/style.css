@@ -1,0 +1,12 @@
+#header-brand {
+    display: inline-flex;
+    align-items: center;
+}
+
+#header-brand .site-logo {
+    display: block;
+    width: 150px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
