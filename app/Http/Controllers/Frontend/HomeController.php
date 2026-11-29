@@ -19,4 +19,12 @@ class HomeController extends Controller
     {
         return view('frontend.projects');
     }
+    public function ourCommunities()
+    {
+        return view('frontend.our-communities');
+    }
+    public function recentlyCompletedProjects()
+    {
+        return view('frontend.recently-completed-projects');
+    }
 }

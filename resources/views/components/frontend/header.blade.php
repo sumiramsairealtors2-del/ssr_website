@@ -20,12 +20,19 @@
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/v3-port.min.css') }}" data-precedence="discover-v3"
         media="">
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/style.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/motion.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/motion2524.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/v3-port.minfb74.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/page.minfb24.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/search.min02aa.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/styles.mine942.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/3cfpzsg-2b25q.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/1-cssxmawt0rj.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/2daybloxsun_s.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/1lqimzg2az-g8.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/0v-htqg3hd-1y.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/0bw3ru_hvldn-.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/light.min.css') }}">
     <style data-precedence="discover-v3-lab" data-href="discover-v3-lab-intro discover-v3-intro-timing">
         @media (width: 412px) and (resolution: 1.75dppx) {
 
@@ -193,38 +200,38 @@
             addEventListener("unhandledrejection", function (e) { if (e.reason && e.reason.name === "ChunkLoadError") later() });
         })();</script>
     <script>addEventListener("error", function (e) { var t = e.target; t && t.tagName === "IMG" && t.setAttribute("data-img-failed", "") }, !0); addEventListener("load", function (e) { var t = e.target; t && t.tagName === "IMG" && t.removeAttribute("data-img-failed") }, !0)</script>
-    <script src="{{ asset('assets/frontend/css/0cz1d0mv5g_q7.js.download') }}" nomodule=""></script>
-    <script src="{{ asset('assets/frontend/css/0wk2ff0pzyx_h.js.download') }}"></script>
-    <script src="{{ asset('assets/frontend/css/0xzcpkuriityq.js.download') }}"></script>
-    <script src="{{ asset('assets/frontend/css/2rhvj3fmkhco9.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/0cz1d0mv5g_q7.js.download') }}" nomodule=""></script>
+    <script src="{{ asset('assets/frontend/js/0wk2ff0pzyx_h.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/0xzcpkuriityq.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/2rhvj3fmkhco9.js.download') }}"></script>
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/2fct_5_8n75k8.css') }}">
-    <script src="{{ asset('assets/frontend/css/25a-0m3pwfmb9.js.download') }}"></script>
-    <script src="{{ asset('assets/frontend/css/gtm.js.download') }}" async=""></script>
+    <script src="{{ asset('assets/frontend/js/25a-0m3pwfmb9.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/gtm.js.download') }}" async=""></script>
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/20k1izl5hijdd.css') }}">
-    <script src="{{ asset('assets/frontend/css/1kufoavmiq43s.js.download') }}"></script>
-    <script src="{{ asset('assets/frontend/css/25z1f680s7f13.js.download') }}"></script>
-    <script src="{{ asset('assets/frontend/css/1ul8v4v5dfhb2.js.download') }}"></script>
-    <script src="{{ asset('assets/frontend/css/3e3d_z2g3-qhl.js.download') }}"></script>
-    <script src="{{ asset('assets/frontend/css/2figemdmnrg4x.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/1kufoavmiq43s.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/25z1f680s7f13.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/1ul8v4v5dfhb2.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/3e3d_z2g3-qhl.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/2figemdmnrg4x.js.download') }}"></script>
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/0myphtf35tle7.css') }}">
-    <script src="{{ asset('assets/frontend/css/3xjp5bhcpcyaq.js.download') }}"></script>
-    <script src="{{ asset('assets/frontend/css/05hlwhq822b_c.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/3xjp5bhcpcyaq.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/05hlwhq822b_c.js.download') }}"></script>
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/2ss3g9kazp1vl.css') }}">
-    <script async="" src="{{ asset('assets/frontend/css/hotjar-6756814.js.download') }}"></script>
-    <script src="{{ asset('assets/frontend/css/97208821.js.download') }}" type="text/javascript" async=""
+    <script async="" src="{{ asset('assets/frontend/js/hotjar-6756814.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/97208821.js.download') }}" type="text/javascript" async=""
         data-ueto="ueto_7e60548ac0"></script>
-    <script async="" src="{{ asset('assets/frontend/css/modules.6632067c213632187291.js.download') }}"
+    <script async="" src="{{ asset('assets/frontend/js/modules.6632067c213632187291.js.download') }}"
         charset="utf-8"></script>
-    <script type="text/javascript" async="" src="{{ asset('assets/frontend/css/b0c7cb01db76e.js.download') }}"
+    <script type="text/javascript" async="" src="{{ asset('assets/frontend/js/b0c7cb01db76e.js.download') }}"
         data-hj-csq-tag=""></script>
-    <script src="{{ asset('assets/frontend/css/1300314-7e2a4b50.js.download') }}" async="" fetchpriority="high"
+    <script src="{{ asset('assets/frontend/js/1300314-7e2a4b50.js.download') }}" async="" fetchpriority="high"
         crossorigin="anonymous"></script>
     <link id="sa-css" rel="stylesheet" type="text/css" href="{{ asset('assets/frontend/css/sa.css') }}" media="all">
-    <script src="{{ asset('assets/frontend/css/3lpa1r7pswpi9.js.download') }}"></script>
-    <script src="{{ asset('assets/frontend/css/17n-4mi89qvsm.js.download') }}"></script>
-    <script src="{{ asset('assets/frontend/css/12p8z8mhq9jgo.js.download') }}"></script>
-    <script src="{{ asset('assets/frontend/css/2z2-0w3aa1721.js.download') }}"></script>
-    <script src="{{ asset('assets/frontend/css/1ibu5w_gga4p_.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/3lpa1r7pswpi9.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/17n-4mi89qvsm.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/12p8z8mhq9jgo.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/2z2-0w3aa1721.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/1ibu5w_gga4p_.js.download') }}"></script>
 </head>
 
 <body class="Q1ZeMW_variable antialiased addr-search-page min-h-full flex flex-col font-sans">
@@ -282,10 +289,10 @@
                         data-testid="site-header-mega-trigger" data-mega-trigger="communities" aria-expanded="false"
                         aria-haspopup="true" style="--i:1"
                         class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"
-                        href="https://www.emaar.com/en/our-communities">Communities</a><a
+                        href="{{ route('communities') }}">Communities</a><a
                         data-testid="site-header-nav-link" style="--i:2"
                         class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"
-                        href="https://www.emaar.com/en/recently-completed-projects">Delivered</a><a
+                        href="{{ route('recently.completed.projects') }}">Delivered</a><a
                         data-testid="site-header-nav-link" style="--i:3"
                         class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"
                         href="{{ route('about') }}">About Sumiramsairealtors</a>

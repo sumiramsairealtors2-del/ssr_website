@@ -8,6 +8,8 @@ use App\Http\Controllers\Admin\DashboardController;
 Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('/about-us', [HomeController::class, 'aboutUs'])->name('about');
 Route::get('/projects', [HomeController::class, 'projects'])->name('projects');
+Route::get('/our-communities', [HomeController::class, 'ourCommunities'])->name('communities');
+Route::get('/recently-completed-projects', [HomeController::class, 'recentlyCompletedProjects'])->name('recently.completed.projects');
 
 // Admin panel
 Route::middleware(['auth', 'admin'])

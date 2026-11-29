@@ -358,12 +358,12 @@
                 Explore</p>
               <div class="grid"><a data-testid="mobile-more-sheet-link"
                   class="flex w-full items-center text-start min-h-[var(--em-control-min)] font-nav text-body-md text-ink-on-inverse-80 transition-colors duration-base hover:text-ink-on-inverse focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse"
-                  href="https://www.emaar.com/en/latest-launches">New launches</a><a
+                  href="{{ route('projects') }}">New launches</a><a
                   data-testid="mobile-more-sheet-link"
                   class="flex w-full items-center text-start min-h-[var(--em-control-min)] font-nav text-body-md text-ink-on-inverse-80 transition-colors duration-base hover:text-ink-on-inverse focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse"
-                  href="https://www.emaar.com/en/our-communities">Communities</a><a data-testid="mobile-more-sheet-link"
+                  href="{{ route('communities') }}">Communities</a><a data-testid="mobile-more-sheet-link"
                   class="flex w-full items-center text-start min-h-[var(--em-control-min)] font-nav text-body-md text-ink-on-inverse-80 transition-colors duration-base hover:text-ink-on-inverse focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse"
-                  href="https://www.emaar.com/en/recently-completed-projects">Delivered Projects</a><a
+                  href="{{ route('recently.completed.projects') }}">Delivered Projects</a><a
                   data-testid="mobile-more-sheet-link"
                   class="flex w-full items-center text-start min-h-[var(--em-control-min)] font-nav text-body-md text-ink-on-inverse-80 transition-colors duration-base hover:text-ink-on-inverse focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse"
                   href="https://www.emaar.com/en/other-emaar-businesses/emaar-malls">Malls</a><a
@@ -420,7 +420,7 @@
                   href="mailto:enquiries@emaar.com">Customer support</a><button type="button"
                   data-testid="mobile-more-sheet-link"
                   class="flex w-full items-center text-start min-h-[var(--em-control-min)] font-nav text-body-md text-ink-on-inverse-80 transition-colors duration-base hover:text-ink-on-inverse focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse"
-                  aria-haspopup="dialog">Emaar One app</button><a data-testid="mobile-more-sheet-link"
+                  aria-haspopup="dialog"> One app</button><a data-testid="mobile-more-sheet-link"
                   class="flex w-full items-center text-start min-h-[var(--em-control-min)] font-nav text-body-md text-ink-on-inverse-80 transition-colors duration-base hover:text-ink-on-inverse focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse"
                   href="https://www.emaar.com/en/contact-us">Contact Us</a></div>
             </nav>
@@ -428,7 +428,7 @@
         </div>
         <div class="O3rJFa_stagger" style="--i: 8;"><button type="button" data-testid="mobile-more-sheet-explore-all"
             class="flex w-full items-center justify-between gap-4 mt-11 min-h-14 px-4 text-start border border-border-on-inverse-soft bg-transparent text-ink-on-inverse font-nav text-label font-semibold uppercase tracking-[0.2em] transition-colors duration-base hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse"
-            aria-label="Explore all of Emaar" aria-haspopup="dialog"><span>Explore all of Emaar</span><span
+            aria-label="Explore all of Emaar" aria-haspopup="dialog"><span>Explore all of </span><span
               class="O3rJFa_chevron text-ink-accent-on-inverse flex-none text-base tracking-normal"
               aria-hidden="true">→</span></button></div>
         <div class="O3rJFa_stagger" style="--i: 9;">
