@@ -33,6 +33,7 @@
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/0v-htqg3hd-1y.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/0bw3ru_hvldn-.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/light.min.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/21ut6e5ceho0n.css') }}">
     <style data-precedence="discover-v3-lab" data-href="discover-v3-lab-intro discover-v3-intro-timing">
         @media (width: 412px) and (resolution: 1.75dppx) {
 

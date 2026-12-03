@@ -120,12 +120,10 @@
               <li data-testid="site-footer-column-item"><a data-testid="site-footer-link"
                   class="tEeIIW_listLink inline-block text-start text-body-md leading-[1.4] transition-[color,transform] duration-base ease-soft ltr:hover:translate-x-[5px] rtl:hover:-translate-x-[5px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse"
                   href="mailto:enquiries@emaar.com">Customer support</a></li>
-              <li data-testid="site-footer-column-item"><button type="button" data-testid="site-footer-link"
-                  class="tEeIIW_listLink inline-block text-start text-body-md leading-[1.4] transition-[color,transform] duration-base ease-soft ltr:hover:translate-x-[5px] rtl:hover:-translate-x-[5px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse"
-                  aria-haspopup="dialog">Emaar One app</button></li>
+          
               <li data-testid="site-footer-column-item"><a data-testid="site-footer-link"
                   class="tEeIIW_listLink inline-block text-start text-body-md leading-[1.4] transition-[color,transform] duration-base ease-soft ltr:hover:translate-x-[5px] rtl:hover:-translate-x-[5px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse"
-                  href="https://www.emaar.com/en/contact-us">Contact Us</a></li>
+                  href="{{ route('contact') }}">Contact Us</a></li>
             </ul>
           </nav>
         </div>
@@ -203,7 +201,7 @@
         class="tEeIIW_band flex-row flex-wrap items-center justify-start gap-x-[30px] gap-y-4 px-[clamp(22px,5vw,88px)] py-[clamp(22px,3.4vw,44px)]">
         <button type="button" data-testid="site-footer-explore-all"
           class="tEeIIW_exploreAll text-label text-ink-on-inverse relative inline-flex min-w-0 items-center gap-3 font-semibold tracking-[0.2em] uppercase focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse"
-          aria-label="Explore all of Emaar" aria-haspopup="dialog">Explore all of Emaar<span
+          aria-label="Explore all of Emaar" aria-haspopup="dialog">Explore all of <span
             class="tEeIIW_arrow inline-block" aria-hidden="true">→</span></button>
         <p data-testid="site-footer-copyright" class="text-meta text-ink-nontext m-0 ms-auto leading-[normal]">© 2026
           Emaar Properties PJSC</p>
@@ -247,14 +245,14 @@
             stroke-linejoin="round"></path>
         </svg><span class="-CPSAa_label">Home</span></a><a data-nav-key="launches"
         class="-CPSAa_item focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ink-on-inverse"
-        data-selected="false" href="https://www.emaar.com/en/latest-launches"><svg viewBox="0 0 24 24" fill="none"
+        data-selected="false" href="{{ route('communities') }}"><svg viewBox="0 0 24 24" fill="none"
           aria-hidden="true" focusable="false">
           <path
             d="M12 3.4c.55 4.7 3.9 8.05 8.6 8.6-4.7.55-8.05 3.9-8.6 8.6-.55-4.7-3.9-8.05-8.6-8.6 4.7-.55 8.05-3.9 8.6-8.6Z"
             stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
         </svg><span class="-CPSAa_label">Launches</span></a><a data-nav-key="places"
         class="-CPSAa_item focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-ink-on-inverse"
-        data-selected="false" href="https://www.emaar.com/en/our-communities"><svg viewBox="0 0 24 24" fill="none"
+        data-selected="false" href="{{ route('communities') }}"><svg viewBox="0 0 24 24" fill="none"
           aria-hidden="true" focusable="false">
           <circle cx="12" cy="10" r="2.9" stroke="currentColor" stroke-width="1.4"></circle>
           <path d="M19 10c0 5-7 11-7 11s-7-6-7-11a7 7 0 0 1 14 0Z" stroke="currentColor" stroke-width="1.4"
@@ -311,7 +309,7 @@
           <div data-testid="mobile-more-sheet-nav-item" class="O3rJFa_stagger" style="--i: 0;"><a
               data-testid="mobile-more-sheet-nav-link"
               class="flex w-full items-center justify-between gap-4 min-h-[4.1rem] py-2 text-start font-display text-h3 leading-[1.14] tracking-[-0.01em] text-ink-on-inverse-70 aria-[current]:text-ink-on-inverse border-b border-border-on-inverse transition-colors duration-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse "
-              href="https://www.emaar.com/en"><span class="block min-w-0">Home</span><svg viewBox="0 0 8 12"
+              href="{{ route('home') }}"><span class="block min-w-0">Home</span><svg viewBox="0 0 8 12"
                 class="O3rJFa_chevron text-ink-accent-on-inverse h-3 w-2 flex-none opacity-60" fill="none"
                 aria-hidden="true" focusable="false">
                 <path d="m1.5 1 5 5-5 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path>
@@ -319,7 +317,7 @@
           <div data-testid="mobile-more-sheet-nav-item" class="O3rJFa_stagger" style="--i: 1;"><a
               data-testid="mobile-more-sheet-nav-link"
               class="flex w-full items-center justify-between gap-4 min-h-[4.1rem] py-2 text-start font-display text-h3 leading-[1.14] tracking-[-0.01em] text-ink-on-inverse-70 aria-[current]:text-ink-on-inverse border-b border-border-on-inverse transition-colors duration-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse "
-              href="https://www.emaar.com/en/latest-launches"><span class="block min-w-0">New Launches</span><svg
+              href="{{ route('projects') }}"><span class="block min-w-0">New Launches</span><svg
                 viewBox="0 0 8 12" class="O3rJFa_chevron text-ink-accent-on-inverse h-3 w-2 flex-none opacity-60"
                 fill="none" aria-hidden="true" focusable="false">
                 <path d="m1.5 1 5 5-5 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path>
@@ -327,7 +325,7 @@
           <div data-testid="mobile-more-sheet-nav-item" class="O3rJFa_stagger" style="--i: 2;"><a
               data-testid="mobile-more-sheet-nav-link"
               class="flex w-full items-center justify-between gap-4 min-h-[4.1rem] py-2 text-start font-display text-h3 leading-[1.14] tracking-[-0.01em] text-ink-on-inverse-70 aria-[current]:text-ink-on-inverse border-b border-border-on-inverse transition-colors duration-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse "
-              href="https://www.emaar.com/en/our-communities"><span class="block min-w-0">Communities</span><svg
+              href="{{ route('communities') }}"><span class="block min-w-0">Communities</span><svg
                 viewBox="0 0 8 12" class="O3rJFa_chevron text-ink-accent-on-inverse h-3 w-2 flex-none opacity-60"
                 fill="none" aria-hidden="true" focusable="false">
                 <path d="m1.5 1 5 5-5 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path>
@@ -335,7 +333,7 @@
           <div data-testid="mobile-more-sheet-nav-item" class="O3rJFa_stagger" style="--i: 3;"><a
               data-testid="mobile-more-sheet-nav-link"
               class="flex w-full items-center justify-between gap-4 min-h-[4.1rem] py-2 text-start font-display text-h3 leading-[1.14] tracking-[-0.01em] text-ink-on-inverse-70 aria-[current]:text-ink-on-inverse border-b border-border-on-inverse transition-colors duration-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse "
-              href="https://www.emaar.com/en/recently-completed-projects"><span
+              href="{{ route('recently.completed.projects') }}"><span
                 class="block min-w-0">Delivered</span><svg viewBox="0 0 8 12"
                 class="O3rJFa_chevron text-ink-accent-on-inverse h-3 w-2 flex-none opacity-60" fill="none"
                 aria-hidden="true" focusable="false">
@@ -422,7 +420,7 @@
                   class="flex w-full items-center text-start min-h-[var(--em-control-min)] font-nav text-body-md text-ink-on-inverse-80 transition-colors duration-base hover:text-ink-on-inverse focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse"
                   aria-haspopup="dialog"> One app</button><a data-testid="mobile-more-sheet-link"
                   class="flex w-full items-center text-start min-h-[var(--em-control-min)] font-nav text-body-md text-ink-on-inverse-80 transition-colors duration-base hover:text-ink-on-inverse focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-on-inverse"
-                  href="https://www.emaar.com/en/contact-us">Contact Us</a></div>
+                  href="{{ route('contact') }}">Contact Us</a></div>
             </nav>
           </div>
         </div>

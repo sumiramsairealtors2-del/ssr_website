@@ -10,6 +10,7 @@ Route::get('/about-us', [HomeController::class, 'aboutUs'])->name('about');
 Route::get('/projects', [HomeController::class, 'projects'])->name('projects');
 Route::get('/our-communities', [HomeController::class, 'ourCommunities'])->name('communities');
 Route::get('/recently-completed-projects', [HomeController::class, 'recentlyCompletedProjects'])->name('recently.completed.projects');
+Route::get('/contact-us', [HomeController::class, 'contactUs'])->name('contact');
 
 // Admin panel
 Route::middleware(['auth', 'admin'])

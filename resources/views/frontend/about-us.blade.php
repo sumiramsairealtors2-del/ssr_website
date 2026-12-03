@@ -249,29 +249,24 @@
                                 <nav data-testid="about-emaar-breadcrumb" class="AEBIJa_em-crumb" aria-label="Breadcrumb"><a
                                         data-testid="about-emaar-breadcrumb-link" href="{{ route('home') }}">Home</a><span
                                         class="AEBIJa_em-crumb__sep" aria-hidden="true">/</span><span aria-current="page">About
-                                        Emaar</span><span class="AEBIJa_em-crumb__sep" aria-hidden="true">/</span><span
+                                        Sumiramsairealtors</span><span class="AEBIJa_em-crumb__sep" aria-hidden="true">/</span><span
                                         aria-current="page">Overview</span></nav>
                             </div>
                             <div class="AEBIJa_ab-mast__grid AEBIJa_ab-mast__grid--solo">
                                 <div class="AEBIJa_ab-mast__body">
-                                    <h1 data-testid="about-emaar-masthead-title" class="AEBIJa_ab-h1 ab-in-1">About Emaar Properties</h1>
+                                    <h1 data-testid="about-emaar-masthead-title" class="AEBIJa_ab-h1 ab-in-1">About Sumiram Sai Realtors(SSR)</h1>
                                     <div data-testid="about-emaar-masthead-intro" class="AEBIJa_ab-mast__cols ab-in-2">
-                                        <p data-testid="about-emaar-masthead-lede" class="AEBIJa_ab-lede">With a net asset value of AED 247 Bn
-                                            (USD 67.3 Bn)<a data-testid="about-emaar-footnote-link"
-                                                href="https://www.emaar.com/en/about-emaar#nav-note" class="AEBIJa_ab-sup">*</a>, Emaar Properties
-                                            ranks among the world's most admired and valuable real estate development companies. Emaar, which
-                                            has established competencies in real estate, retail and shopping malls, hospitality, and leisure,
-                                            shapes new lifestyles through its commitment to design excellence, build quality, and timely
-                                            delivery.</p>
-                                        <p data-testid="about-emaar-masthead-note" class="AEBIJa_ab-mast__note">*As of September 2026, based
-                                            on asset valuations conducted by an independent third-party valuer.</p>
+                                        <p data-testid="about-emaar-masthead-lede" class="AEBIJa_ab-lede">With over 16+ years of hands-on experience, Founder Mr Lokesh Sharma established a real estate company in Noida that investors can trust and start their investment journey seamlessly with an informed decision.Our work is rooted in three things: honest advice, deep local knowledge, and a genuine interest in your goals.
+
+                                            Whether you are buying your first home, looking for a commercial space, or planning a long-term investment, we are here to guide you every step of the way.</p>
+                                        <p data-testid="about-emaar-masthead-note" class="AEBIJa_ab-mast__note">From our modest inception in 2021 to the resplendent present, we've ascended to remarkable heights, clinching the esteemed Estate Avenue Award for our unparalleled excellence in Dealer and Consulting practices. With unwavering partnerships forged with premier developers in Noida and Delhi, specializing in unrivaled commercial ventures and opulent residences, our triumph lies in nurturing enduring connections.</p>
                                     </div>
                                     <div data-testid="about-emaar-masthead-actions" class="AEBIJa_ab-mast__acts ab-in-4"><a
                                             class="inline-flex items-center justify-center gap-[var(--em-button-gap)] min-h-[var(--em-control-min)] box-border rounded-em border py-3 max-w-full shrink-0 text-center whitespace-nowrap max-[900px]:whitespace-normal font-ui text-label font-semibold uppercase transition-colors duration-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-primary px-[var(--em-button-padding-x)] tracking-[var(--p-ls-wide)] border-action-primary bg-action-primary text-action-primary-text hover:bg-action-primary-hover"
-                                            data-testid="about-emaar-masthead-action"
-                                            href="https://www.emaar.com/en/investor-relations">Investor relations</a><a
+                                            data-testid="about-emaar-masthead-action" style="color:white;"
+                                            href="{{ route('projects') }}">Investor relations</a><a
                                             class="inline-flex items-center justify-center gap-[var(--em-button-gap)] min-h-[var(--em-control-min)] box-border rounded-em border py-3 max-w-full shrink-0 text-center whitespace-nowrap max-[900px]:whitespace-normal font-ui text-label font-semibold uppercase transition-colors duration-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-primary px-6 tracking-[var(--p-ls-label)] border-action-secondary-border bg-transparent text-ink-primary hover:bg-action-wash"
-                                            data-testid="about-emaar-masthead-action" href="https://www.emaar.com/en/contact-us">Contact us</a>
+                                            data-testid="about-emaar-masthead-action" href="{{ route('contact') }}">Contact us</a>
                                     </div>
                                 </div>
                             </div>
@@ -281,20 +276,20 @@
                         <div class="AEBIJa_ab-spine AEBIJa_ab-band">
                             <nav data-testid="about-emaar-index" class="AEBIJa_ab-index" data-ab-index="" aria-label="On this page">
                                 <div class="AEBIJa_ab-index__list"><a data-testid="about-emaar-index-link" class="AEBIJa_ab-index__link"
-                                        href="https://www.emaar.com/en/about-emaar#founder" aria-current="true"><span
+                                        href="http://127.0.0.1:8000/about-us#founder" aria-current="true"><span
                                             class="AEBIJa_ab-index__n">01</span><span class="AEBIJa_ab-index__t">The founder</span></a><a
                                         data-testid="about-emaar-index-link" class="AEBIJa_ab-index__link"
-                                        href="https://www.emaar.com/en/about-emaar#record"><span class="AEBIJa_ab-index__n">02</span><span
+                                        href="http://127.0.0.1:8000/about-us#record"><span class="AEBIJa_ab-index__n">02</span><span
                                             class="AEBIJa_ab-index__t">Our track record</span></a><a data-testid="about-emaar-index-link"
-                                        class="AEBIJa_ab-index__link" href="https://www.emaar.com/en/about-emaar#international"><span
+                                        class="AEBIJa_ab-index__link" href="http://127.0.0.1:8000/about-us#international"><span
                                             class="AEBIJa_ab-index__n">03</span><span class="AEBIJa_ab-index__t">Where we are</span></a><a
                                         data-testid="about-emaar-index-link" class="AEBIJa_ab-index__link"
-                                        href="https://www.emaar.com/en/about-emaar#leadership"><span class="AEBIJa_ab-index__n">04</span><span
+                                        href="http://127.0.0.1:8000/about-us#leadership"><span class="AEBIJa_ab-index__n">04</span><span
                                             class="AEBIJa_ab-index__t">Leadership</span></a><a data-testid="about-emaar-index-link"
-                                        class="AEBIJa_ab-index__link" href="https://www.emaar.com/en/about-emaar#awards"><span
+                                        class="AEBIJa_ab-index__link" href="http://127.0.0.1:8000/about-us#awards"><span
                                             class="AEBIJa_ab-index__n">05</span><span class="AEBIJa_ab-index__t">Recognition</span></a><a
                                         data-testid="about-emaar-index-link" class="AEBIJa_ab-index__link"
-                                        href="https://www.emaar.com/en/about-emaar#responsibility"><span
+                                        href="http://127.0.0.1:8000/about-us#responsibility"><span
                                             class="AEBIJa_ab-index__n">06</span><span class="AEBIJa_ab-index__t">Responsibility</span></a></div>
                             </nav>
                             <div data-testid="about-emaar-spine-body" class="AEBIJa_ab-spine__body">
@@ -302,31 +297,43 @@
                                     <div class="AEBIJa_ab-sec__head is-in is-done" data-em-reveal="">
                                         <p class="AEBIJa_ab-label">01. The founder</p>
                                     </div>
-                                    <div data-testid="about-emaar-split" class="AEBIJa_ab-split is-in is-done" data-em-reveal="">
-                                        <div class="AEBIJa_ab-split__media">
-                                            <div class="AEBIJa_ab-split__shot AEBIJa_ab-split__shot--portrait is-in is-done"
-                                                data-em-reveal="media"><img alt="Mohamed Alabbar, Founder of Emaar Properties" width="1600"
-                                                    height="2000" decoding="async" data-nimg="1" sizes="(min-width: 900px) 26rem, 100vw"
-                                                    srcset="/_next/image?url=%2Fcms-media%2Fuploads%2FMAA-1600x2000.webp&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fcms-media%2Fuploads%2FMAA-1600x2000.webp&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fcms-media%2Fuploads%2FMAA-1600x2000.webp&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fcms-media%2Fuploads%2FMAA-1600x2000.webp&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fcms-media%2Fuploads%2FMAA-1600x2000.webp&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fcms-media%2Fuploads%2FMAA-1600x2000.webp&amp;w=1600&amp;q=75 1600w, /_next/image?url=%2Fcms-media%2Fuploads%2FMAA-1600x2000.webp&amp;w=2560&amp;q=75 2560w"
-                                                    src="./About Us _ Award Winning Property Developer _ Emaar Properties_files/MAA-1600x2000.jpeg"
-                                                    style="color: transparent;"></div>
-                                            <p class="AEBIJa_ab-split__cap">Mohamed Alabbar, Founder of Emaar Properties.</p>
+
+                                    <div class="AEBIJa_ab-founders">
+
+                                        <!-- FOUNDER 1 -->
+                                        <div class="AEBIJa_ab-founder">
+                                            <div class="AEBIJa_ab-founder__image">
+                                                <img src="{{ asset('assets/frontend/images/lokesh.jpeg') }}" alt="Founder">
+                                            </div>
+
+                                            <div class="AEBIJa_ab-founder__content">
+                                                <h3>Lokesh Sharma</h3>
+                                                <p class="designation">Founder, Sumiramsairealtors</p>
+
+                                                <p>
+                                                    Welcome to the inspiring journey of Mr. Lokesh Sharma, the visionary founder of Sumiram Sai Realtors (SSR). Born in the culturally rich state of Rajasthan, Lokesh embarked on his professional odyssey in 2009, venturing into the dynamic world of real estate.
+                                                </p>
+                                            </div>
                                         </div>
-                                        <div class="AEBIJa_ab-split__b">
-                                            <figure data-testid="about-emaar-quote" class="AEBIJa_ab-quote">
-                                                <blockquote class="AEBIJa_ab-quote__t AEBIJa_ab-quote__t--hang">“We are sharpening our strategy to
-                                                    be one of the world's most valuable, most innovative and most admired companies.”</blockquote>
-                                                <figcaption class="AEBIJa_ab-quote__by">
-                                                    <p class="AEBIJa_ab-quote__n">Mohamed Alabbar</p>
-                                                    <p class="AEBIJa_ab-quote__r">Founder, Emaar Properties</p>
-                                                </figcaption>
-                                            </figure>
-                                            <p class="AEBIJa_ab-quote__act"><a
-                                                    class="inline-flex items-center justify-center gap-[var(--em-button-gap)] min-h-[var(--em-control-min)] box-border rounded-em border py-3 max-w-full shrink-0 text-center whitespace-nowrap max-[900px]:whitespace-normal font-ui text-label font-semibold uppercase transition-colors duration-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-primary px-6 tracking-[var(--p-ls-label)] border-action-secondary-border bg-transparent text-ink-primary hover:bg-action-wash"
-                                                    data-testid="about-emaar-quote-action"
-                                                    href="https://www.emaar.com/en/about-emaar/founders-message">Read the Founder's Message</a></p>
+
+                                        <!-- FOUNDER 2 -->
+                                        <div class="AEBIJa_ab-founder">
+                                            <div class="AEBIJa_ab-founder__image">
+                                                <img src="{{ asset('assets/frontend/images/kripa.webp') }}" alt="Co-Founder">
+                                            </div>
+
+                                            <div class="AEBIJa_ab-founder__content">
+                                                <h3>Mrs. Kripa Joshi</h3>
+                                                <p class="designation">Co-Founder Sumiramsairealtors</p>
+
+                                                <p>
+                                                    Born in the picturesque state of Uttarakhand, Mrs. Kripa Joshi is a dynamic individual with a passion for excellence. Armed with a Bachelor s degree in Computer Applications (BCA), she embarked on her professional journey with a solid foundation in IT.
+                                                </p>
+                                            </div>
                                         </div>
+
                                     </div>
+
                                 </section>
                                 <section data-testid="about-emaar-section" class="AEBIJa_ab-sec" id="record">
                                     <div class="AEBIJa_ab-sec__head is-in is-done" data-em-reveal="">
@@ -337,39 +344,28 @@
                                     <dl data-testid="about-emaar-ledger" class="AEBIJa_ab-ledger" data-em-stagger="">
                                         <div data-testid="about-emaar-ledger-item" class="AEBIJa_ab-ledger__row is-in is-done"
                                             data-em-reveal="" style="--i: 0;">
-                                            <dt class="AEBIJa_ab-ledger__v">130,900<span aria-hidden="true">+</span></dt>
-                                            <dd class="AEBIJa_ab-ledger__k">Residential units delivered in Dubai and key international markets
-                                                since 2002.<span class="AEBIJa_ab-ledger__src">Emaar Properties corporate disclosure, September
-                                                    2026</span></dd>
+                                            <dt class="AEBIJa_ab-ledger__v">98
+                                                <span aria-hidden="true">%</span>
+                                            </dt>
+                                            <dd class="AEBIJa_ab-ledger__k"><b>Client Satisfaction Rate,</b> <span class="AEBIJa_ab-ledger__src"></span>We maintain this by ensuring transparency and professional conduct in every aspect.</span></dd>
                                         </div>
                                         <div data-testid="about-emaar-ledger-item" class="AEBIJa_ab-ledger__row is-in is-done"
                                             data-em-reveal="" style="--i: 1;">
-                                            <dt class="AEBIJa_ab-ledger__v">590 million sq ft</dt>
-                                            <dd class="AEBIJa_ab-ledger__k">Of land across the UAE and key international markets.<span
-                                                    class="AEBIJa_ab-ledger__src"> Approximate, as disclosed September 2026</span></dd>
+                                            <dt class="AEBIJa_ab-ledger__v">360 Degree</dt>
+                                            <dd class="AEBIJa_ab-ledger__k"><b>Real Estate Solutions,</b><span
+                                                    class="AEBIJa_ab-ledger__src">Simplifying property journeys with expert guidance and trusted investments.</span></dd>
                                         </div>
                                         <div data-testid="about-emaar-ledger-item" class="AEBIJa_ab-ledger__row is-in is-done"
                                             data-em-reveal="" style="--i: 2;">
-                                            <dt class="AEBIJa_ab-ledger__v">1.4 million sq m</dt>
-                                            <dd class="AEBIJa_ab-ledger__k">Of assets generating leasing revenue.<span
-                                                    class="AEBIJa_ab-ledger__src"> Approximate, as disclosed September 2026 </span></dd>
+                                            <dt class="AEBIJa_ab-ledger__v">15 +</dt>
+                                            <dd class="AEBIJa_ab-ledger__k"><b>Completed Projects,</b><span
+                                                    class="AEBIJa_ab-ledger__src"> We maintain this by ensuring transparency and professional conduct in every aspect. </span></dd>
                                         </div>
-                                        <div data-testid="about-emaar-ledger-item" class="AEBIJa_ab-ledger__row is-in is-done"
-                                            data-em-reveal="" style="--i: 3;">
-                                            <dt class="AEBIJa_ab-ledger__v">41</dt>
-                                            <dd class="AEBIJa_ab-ledger__k">Hotels and resorts, with more than 10,000 keys across owned and
-                                                managed properties.<span class="AEBIJa_ab-ledger__src"> As disclosed September 2026 </span></dd>
-                                        </div>
-                                        <div data-testid="about-emaar-ledger-item" class="AEBIJa_ab-ledger__row is-in is-done"
-                                            data-em-reveal="" style="--i: 4;">
-                                            <dt class="AEBIJa_ab-ledger__v">21% </dt>
-                                            <dd class="AEBIJa_ab-ledger__k">Of Emaar's revenue comes from shopping malls, hospitality, leisure,
-                                                entertainment, commercial leasing and international businesses.<span
-                                                    class="AEBIJa_ab-ledger__src"> Approximate, as disclosed September 2026</span></dd>
-                                        </div>
+
+
                                     </dl>
-                                    <p class="AEBIJa_ab-fine" id="nav-note" style="margin-top: 22px;">*As of September 2026, based on asset
-                                        valuations conducted by an independent third-party valuer.</p>
+                                    <!-- <p class="AEBIJa_ab-fine" id="nav-note" style="margin-top: 22px;">*As of September 2026, based on asset
+                                        valuations conducted by an independent third-party valuer.</p> -->
                                     <div data-testid="about-emaar-split" class="AEBIJa_ab-split AEBIJa_ab-band--sm is-in is-done"
                                         data-em-reveal="" style="padding-bottom: 0px;">
                                         <div class="AEBIJa_ab-split__media">
@@ -553,7 +549,7 @@
                                     </div>
                                     <div data-testid="about-emaar-rows" class="AEBIJa_ab-rows" data-em-stagger=""><a
                                             class="AEBIJa_ab-row is-in is-done" data-testid="about-emaar-row-link" data-em-reveal=""
-                                            href="https://www.emaar.com/en/about-emaar/board-of-directors" style="--i: 0;">
+                                            href="http://127.0.0.1:8000/about-us/board-of-directors" style="--i: 0;">
                                             <div>
                                                 <div class="AEBIJa_ab-row__meta"><span class="AEBIJa_ab-row__tag">Nine directors</span></div>
                                                 <p class="AEBIJa_ab-row__t">Emaar Properties Board Of Directors</p>
@@ -562,7 +558,7 @@
                                                         <path d="M1 6h11M8 2l4 4-4 4" stroke="currentColor" stroke-width="1.4"></path>
                                                     </svg></span></span>
                                         </a><a class="AEBIJa_ab-row is-in is-done" data-testid="about-emaar-row-link" data-em-reveal=""
-                                            href="https://www.emaar.com/en/about-emaar/emaar-development-board-of-directors" style="--i: 1;">
+                                            href="http://127.0.0.1:8000/about-us/emaar-development-board-of-directors" style="--i: 1;">
                                             <div>
                                                 <div class="AEBIJa_ab-row__meta"><span class="AEBIJa_ab-row__tag">Seven directors</span></div>
                                                 <p class="AEBIJa_ab-row__t">Emaar Development Board Of Directors</p>
@@ -571,7 +567,7 @@
                                                         <path d="M1 6h11M8 2l4 4-4 4" stroke="currentColor" stroke-width="1.4"></path>
                                                     </svg></span></span>
                                         </a><a class="AEBIJa_ab-row is-in is-done" data-testid="about-emaar-row-link" data-em-reveal=""
-                                            href="https://www.emaar.com/en/about-emaar/principal-officers" style="--i: 2;">
+                                            href="http://127.0.0.1:8000/about-us/principal-officers" style="--i: 2;">
                                             <div>
                                                 <div class="AEBIJa_ab-row__meta"><span class="AEBIJa_ab-row__tag">Nine entities</span></div>
                                                 <p class="AEBIJa_ab-row__t">Emaar Principal Officers</p>
@@ -580,7 +576,7 @@
                                                         <path d="M1 6h11M8 2l4 4-4 4" stroke="currentColor" stroke-width="1.4"></path>
                                                     </svg></span></span>
                                         </a><a class="AEBIJa_ab-row is-in is-done" data-testid="about-emaar-row-link" data-em-reveal=""
-                                            href="https://www.emaar.com/en/about-emaar/founders-message" style="--i: 3;">
+                                            href="http://127.0.0.1:8000/about-us/founders-message" style="--i: 3;">
                                             <div>
                                                 <div class="AEBIJa_ab-row__meta"><span class="AEBIJa_ab-row__tag">In his own words</span></div>
                                                 <p class="AEBIJa_ab-row__t">A Message From Emaar's Founder</p>
@@ -678,7 +674,7 @@
                                                 is an investment in the future for both society and ourselves.</p>
                                             <p class="AEBIJa_ab-route__m">LEARN MORE →</p>
                                         </a><a class="AEBIJa_ab-route is-in is-done" data-testid="about-emaar-route-link" data-em-reveal=""
-                                            href="https://www.emaar.com/en/about-emaar/emaar-foundation" style="--i: 2;">
+                                            href="http://127.0.0.1:8000/about-us/emaar-foundation" style="--i: 2;">
                                             <p class="AEBIJa_ab-route__k">Emaar Foundation</p>
                                             <p class="AEBIJa_ab-route__v">The Emaar Foundation, a part of Emaar Properties, focuses on driving
                                                 and coordinating the group's corporate social responsibility efforts.

@@ -27,4 +27,8 @@ class HomeController extends Controller
     {
         return view('frontend.recently-completed-projects');
     }
+     public function contactUs()
+    {
+        return view('frontend.contact-us');
+    }
 }
