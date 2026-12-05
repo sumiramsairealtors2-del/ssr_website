@@ -2,7 +2,7 @@
 
 @section('title', 'our-communities')
 @section('content')
-<section class="our-communities">
+<section class="our-communities"> 
   <div class="container">
      <main data-testid="site-chrome-main" id="main-content"
         class="pt-[var(--em-header-clearance)] has-[.hero-shutter]:pt-0">

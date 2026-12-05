@@ -405,23 +405,26 @@
                                                     src="./About Us _ Award Winning Property Developer _ Emaar Properties_files/Emaar-Hospitality.jpeg"
                                                     style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"></span>
                                             <div>
-                                                <div class="AEBIJa_ab-row__meta"><span class="AEBIJa_ab-row__tag">Hospitality</span></div>
-                                                <p class="AEBIJa_ab-row__t">Emaar Hospitality</p>
+                                                <div class="AEBIJa_ab-row__meta"><span class="AEBIJa_ab-row__tag">Commercial</span></div>
+                                                <p class="AEBIJa_ab-row__t">Commercial</p>
                                             </div><span class="AEBIJa_ab-row__end"><span class="AEBIJa_ab-row__arrow" aria-hidden="true"><svg
                                                         viewBox="0 0 14 12" fill="none">
                                                         <path d="M1 6h11M8 2l4 4-4 4" stroke="currentColor" stroke-width="1.4"></path>
                                                     </svg></span></span>
                                         </a><a class="AEBIJa_ab-row AEBIJa_ab-row--marked AEBIJa_ab-row--shot is-in is-done"
-                                            data-testid="about-emaar-row-link" data-em-reveal=""
-                                            href="https://www.emaar.com/en/other-emaar-businesses/emaar-malls" style="--i: 1;"><span
-                                                class="AEBIJa_ab-row__marks"><img alt="" loading="lazy" decoding="async" data-nimg="fill"
+                                            data-testid="about-emaar-row  -link" data-em-reveal=""
+                                            href="https://www.emaar.com/en/other-emaar-businesses/emaar-malls" style="--i: 1;">
+                                            <span
+                                                class="AEBIJa_ab-row__marks">
+                                                <img alt="" loading="lazy" decoding="async" data-nimg="fill"
                                                     class="AEBIJa_ab-row__shot" sizes="320px"
                                                     srcset="/_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=16&amp;q=75 16w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=32&amp;q=75 32w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=48&amp;q=75 48w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=64&amp;q=75 64w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=96&amp;q=75 96w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=128&amp;q=75 128w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=256&amp;q=75 256w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=512&amp;q=75 512w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=1600&amp;q=75 1600w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar_Malls_c1cab9fbd2.jpg&amp;w=2560&amp;q=75 2560w"
                                                     src="./About Us _ Award Winning Property Developer _ Emaar Properties_files/Emaar_Malls_c1cab9fbd2.jpeg"
-                                                    style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"></span>
+                                                    style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;">
+                                            </span>
                                             <div>
                                                 <div class="AEBIJa_ab-row__meta"><span class="AEBIJa_ab-row__tag">Retail</span></div>
-                                                <p class="AEBIJa_ab-row__t">Emaar Malls</p>
+                                                <p class="AEBIJa_ab-row__t"> Malls</p>
                                             </div><span class="AEBIJa_ab-row__end"><span class="AEBIJa_ab-row__arrow" aria-hidden="true"><svg
                                                         viewBox="0 0 14 12" fill="none">
                                                         <path d="M1 6h11M8 2l4 4-4 4" stroke="currentColor" stroke-width="1.4"></path>
@@ -450,8 +453,8 @@
                                                     src="./About Us _ Award Winning Property Developer _ Emaar Properties_files/Emaar-Entertainment.jpeg"
                                                     style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;"></span>
                                             <div>
-                                                <div class="AEBIJa_ab-row__meta"><span class="AEBIJa_ab-row__tag">Leisure</span></div>
-                                                <p class="AEBIJa_ab-row__t">Emaar Entertainment</p>
+                                                <div class="AEBIJa_ab-row__meta"><span class="AEBIJa_ab-row__tag">Ville</span></div>
+                                                <p class="AEBIJa_ab-row__t"> Entertainment</p>
                                                 <p class="AEBIJa_ab-row__d">
                                                 </p>
                                             </div><span class="AEBIJa_ab-row__end"><span class="AEBIJa_ab-row__arrow" aria-hidden="true"><svg
@@ -480,7 +483,7 @@
                                                         <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.4"
                                                             stroke-linecap="round" stroke-linejoin="round"></path>
                                                     </svg></span></span>
-                                        </a><a href="https://in.emaar.com/" class="AEBIJa_ab-row is-in is-done" target="_blank"
+                                        </a><a href="https://in.emaar.com/   " class="AEBIJa_ab-row is-in is-done" target="_blank"
                                             rel="noopener noreferrer" data-testid="about-emaar-row-link" data-em-reveal="" style="--i: 1;">
                                             <div>
                                                 <p class="AEBIJa_ab-row__t">India</p>
