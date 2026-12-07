@@ -1,37 +1,11 @@
-<aside class="admin-sidebar">
-
-    <ul>
-
-        <li>
-            <a href="{{ route('admin.dashboard') }}">
-                Dashboard
-            </a>
-        </li>
-
-        <li>
-            <a href="#">
-                Manage Properties
-            </a>
-        </li>
-
-        <li>
-            <a href="#">
-                Manage Blogs
-            </a>
-        </li>
-
-        <li>
-            <a href="#">
-                Manage Enquiries
-            </a>
-        </li>
-
-        <li>
-            <a href="#">
-                Manage Users
-            </a>
-        </li>
-
-    </ul>
-
-</aside>
+<footer class="mt-auto flex flex-col items-center justify-between gap-2 px-4 pb-6 text-sm text-muted sm:flex-row sm:px-6 lg:px-8">
+  <p class="mb-0">HumDash | &copy; 2026 <a href="https://themewagon.com" target="_blank" rel="noopener" class="link link-primary link-hover font-medium">ThemeWagon</a>.</p>
+  <p class="mb-0">
+    Powered by
+    <a href="https://hbui.dev" target="_blank" rel="noopener" class="link link-primary link-hover font-medium">Hummingbird UI</a>
+  </p>
+</footer>
+      </div>
+    </div>
+  </body>
+</html>

@@ -11,25 +11,16 @@
 </head>
 
 <body>
+    {{-- Admin Header --}}
+    @include('components.admin.header')
+    {{-- Admin Page Content --}}
+    <main class="admin-content">
+        @yield('content')
+    </main>
+    {{-- Admin Sidebar --}}
+    @include('components.admin.sidebar')
 
-    <div class="admin-wrapper">
-
-        {{-- Admin Header --}}
-        @include('components.admin.header')
-
-        <div class="admin-container">
-
-            {{-- Admin Sidebar --}}
-            @include('components.admin.sidebar')
-
-            {{-- Admin Page Content --}}
-            <main class="admin-content">
-                @yield('content')
-            </main>
-
-        </div>
-
-    </div>
 
 </body>
+
 </html>
