@@ -70,17 +70,17 @@
                             <span
                                 class="w-1.5 min-w-0 shrink rounded-full bg-primary opacity-25"
                                 style="height: 60%"
-                                title="October"></span>
+                                title="October"></span>   
                             <span
                                 class="w-1.5 min-w-0 shrink rounded-full bg-primary opacity-25"
                                 style="height: 74%"
-                                title="November"></span>
+                                title="November"></span>  
                             <span
                                 class="w-1.5 min-w-0 shrink rounded-full bg-primary opacity-25"
                                 style="height: 48%"
                                 title="December"></span>
                         </div>
-                        <div class="mt-1.5 border-t-2 border-dotted border-subtle"></div>
+                        <div class="mt-1.5 border-t-2 bo rder-dotted border-subtle"></div>
                     </div>
                 </div>
             </div>

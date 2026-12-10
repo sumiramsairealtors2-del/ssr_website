@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Overview – HumDash</title>
+    <title>Overview – Dashboard</title>
     <meta name="description" content="A free admin dashboard template built with Hummingbird UI and Tailwind CSS." />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="{{ asset('assets/images/LOGO.png') }}" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" />
     <link
@@ -39,16 +39,11 @@
             aria-label="Main navigation">
             <div class="flex h-full flex-col">
                 <div class="flex h-(--topbar-height) shrink-0 items-center justify-between px-6">
-                    <a href="index.html" class="text-2xl font-bold text-default no-underline flex items-center gap-2">
+                    <a href="{{ route('admin.dashboard') }}" class="text-2xl font-bold text-default no-underline flex items-center gap-2">
                         <svg class="w-9" xmlns="http://www.w3.org/2000/svg" width="50" height="39" viewBox="0 0 50 39" fill="none" id="Logo">
-                            <g id="logomark">
-                                <path d="M16.4992 2H37.5808L22.0816 24.9729H1L16.4992 2Z" fill="oklch(65.2% 0.19 253.205)" />
-                                <g id="shadow">
-                                    <path d="M17.4231 27.1022L11.4199 36.0002H33.5015L49.0007 13.0273H32.7031L23.2071 27.1022H17.4231Z" fill="oklch(62.1% 0.253 305.351)" />
-                                </g>
-                            </g>
+                            <img src="{{ asset('images/logo.png') }}" alt="Sumiram Sai Realtors" class="site-logo">
                         </svg>
-                        HumDash
+
                     </a>
                     <button
                         type="button"
@@ -67,7 +62,7 @@
 
                     <div class="list-group gap-1 bg-transparent">
                         <a
-                            href="index.html"
+                            href="{{ route('admin.dashboard') }}"
                             class="list-group-item list-group-item-action flex items-center gap-3 rounded-lg border-0 py-2.5 text-sm active font-medium hover:bg-primary-lighter"
                             aria-current="page">
                             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -77,7 +72,7 @@
                                 <rect width="7" height="5" x="3" y="16" rx="1" />
                             </svg> Dashboard
                         </a>
-                        <button
+                        <!-- <button
                             type="button"
                             class="list-group-item list-group-item-action flex items-center gap-3 rounded-lg border-0 py-2.5 text-sm text-muted [&[aria-expanded=true]>svg:last-child]:rotate-180"
                             data-bs-toggle="collapse"
@@ -95,7 +90,7 @@
                         <div class="collapse show" id="nav-0-1">
                             <div class="flex flex-col gap-1 pt-1">
                                 <a
-                                    href="{{ route('register') }}"
+                                    href="#"
                                     class="list-group-item list-group-item-action rounded-lg border-0 py-2 ps-11.5 text-sm text-muted">
                                     Sign In
                                 </a>
@@ -110,7 +105,7 @@
                                     Sign Out
                                 </a>
                             </div>
-                        </div>
+                        </div> -->
                         <span class="list-group-item disabled flex items-center gap-3 rounded-lg border-0 py-2.5 text-sm" aria-disabled="true">
                             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" />
@@ -235,15 +230,19 @@
                                 <circle cx="12" cy="12" r="3" />
                             </svg> Settings
                         </span>
-                        <a
-                            href="signout.html"
-                            class="list-group-item list-group-item-action flex items-center gap-3 rounded-lg border-0 py-2.5 text-sm text-muted">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="m16 17 5-5-5-5" />
-                                <path d="M21 12H9" />
-                                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
-                            </svg> Logout
-                        </a>
+                        <form method="POST" action="{{ route('logout') }}">
+                            @csrf
+                            <button
+                                type="submit"
+                                class="list-group-item list-group-item-action flex w-100 items-center gap-3 rounded-lg border-0 bg-transparent py-2.5 text-start text-sm text-muted">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m16 17 5-5-5-5" />
+                                    <path d="M21 12H9" />
+                                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                                </svg>
+                                Logout
+                            </button>
+                        </form>
                     </div>
                 </nav>
             </div>
@@ -269,7 +268,9 @@
 
                         <form class="hidden w-full max-w-md md:block" role="search" action="#">
                             <div class="input-group-icon">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" class="form-control-icon-start" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" class="form-control-icon-start" aria-hidden="true"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
                                     <path d="m21 21-4.34-4.34" />
                                     <circle cx="11" cy="11" r="8" />
                                 </svg> <input type="search" class="form-control rounded-full" placeholder="Search" aria-label="Search" />
@@ -344,7 +345,7 @@
                             class="btn btn-circle btn-text-neutral"
                             data-theme-toggle-btn
                             aria-label="Toggle light/dark mode">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" class="dark:hidden" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" class="dark:hidden " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
                             </svg> <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" class="hidden dark:block" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <circle cx="12" cy="12" r="4" />
@@ -365,22 +366,55 @@
                                 data-bs-toggle="dropdown"
                                 aria-expanded="false"
                                 aria-label="Account menu">
+                                @php
+                                $admin = Auth::user();
+                                @endphp
+
                                 <span class="avatar avatar-sm">
-                                    <img src="{{ asset('assets/admin/images/avatar_1.webp') }}" alt="Cole Dean" class="rounded-full" />
+                                    <img
+                                        src="{{ $admin && $admin->profile_image
+            ? asset('storage/' . $admin->profile_image)
+            : asset('assets/admin/images/avatar_1.webp') }}"
+                                        alt="{{ $admin->name ?? 'Admin' }}"
+                                        class="rounded-full" />
                                 </span>
+
                                 <span class="leading-tight whitespace-nowrap sm:block">
-                                    <span class="block text-sm font-semibold text-default leading-tight">Cole Dean</span>
-                                    <span class="block text-xs text-muted leading-tight">Admin</span>
+                                    <span class="block text-sm font-semibold text-default leading-tight">
+                                        {{ $admin->name ?? 'Admin' }}
+                                    </span>
+
+                                    <span class="block text-xs text-muted leading-tight">
+                                        {{ $admin->role ?? 'Admin' }}
+                                    </span>
                                 </span>
                                 <span class=" text-muted sm:block"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                         <path d="m6 9 6 6 6-6" />
                                     </svg></span>
                             </button>
                             <ul class="dropdown-menu dropdown-menu-end">
-                                <li><a class="dropdown-item flex items-center gap-2" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                            <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
-                                            <circle cx="12" cy="7" r="4" />
-                                        </svg> Profile</a></li>
+                              <li>
+    <a class="dropdown-item flex items-center gap-2"
+       href="{{ route('profile.edit') }}">
+
+        <svg xmlns="http://www.w3.org/2000/svg"
+             width="16" height="16"
+             aria-hidden="true"
+             viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2"
+             stroke-linecap="round"
+             stroke-linejoin="round">
+
+            <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+
+        </svg>
+
+        Profile
+    </a>
+</li>
                                 <li><a class="dropdown-item flex items-center gap-2" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                             <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
                                             <rect x="2" y="4" width="20" height="16" rx="2" />
@@ -392,11 +426,19 @@
                                 <li>
                                     <hr class="dropdown-divider" />
                                 </li>
-                                <li><a class="dropdown-item flex items-center gap-2" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                            <path d="m16 17 5-5-5-5" />
-                                            <path d="M21 12H9" />
-                                            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
-                                        </svg> Logout</a></li>
+                                <li>
+                                    <form method="POST" action="{{ route('logout') }}">
+                                        @csrf
+                                        <button type="submit" class="dropdown-item flex w-100 items-center gap-2 border-0 bg-transparent text-start">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="m16 17 5-5-5-5" />
+                                                <path d="M21 12H9" />
+                                                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                                            </svg>
+                                            Logout
+                                        </button>
+                                    </form>
+                                </li>
                             </ul>
                         </div>
                     </div>
