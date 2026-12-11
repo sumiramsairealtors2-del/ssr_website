@@ -41,6 +41,10 @@
         rel="stylesheet"
         href="{{ asset('assets/admin/css/register.css') }}"
     >
+     <link
+        rel="stylesheet"
+        href="{{ asset('assets/admin/css/style.css') }}"
+    >
     <!-- HumDash JS -->
     <script
         defer

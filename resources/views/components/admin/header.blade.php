@@ -119,12 +119,12 @@
                                 <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
                             </svg> Favorites
                         </span>
-                        <span class="list-group-item disabled flex items-center gap-3 rounded-lg border-0 py-2.5 text-sm" aria-disabled="true">
+                        <!-- <span class="list-group-item disabled flex items-center gap-3 rounded-lg border-0 py-2.5 text-sm" aria-disabled="true">
                             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <polyline points="22 12 16 12 14 15 10 15 8 12 2 12" />
                                 <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" />
                             </svg> Inbox
-                        </span>
+                        </span> -->
                         <span class="list-group-item disabled flex items-center gap-3 rounded-lg border-0 py-2.5 text-sm" aria-disabled="true">
                             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M11 5h10" />
@@ -224,12 +224,17 @@
                     <hr class="my-4 border-subtle" />
 
                     <div class="list-group gap-1 bg-transparent">
-                        <span class="list-group-item disabled flex items-center gap-3 rounded-lg border-0 py-2.5 text-sm" aria-disabled="true">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" />
-                                <circle cx="12" cy="12" r="3" />
-                            </svg> Settings
-                        </span>
+
+                        <!-- Settings -->
+                        <a href="{{ route('admin.settings.index') }}"
+                            class="block px-4 py-3 rounded-lg hover:bg-gray-700
+                             {{ request()->routeIs('admin.settings.*') ? 'bg-gray-700' : '' }}">
+
+                            <i class="fa-solid fa-gear me-2"></i>
+                            Settings
+
+                        </a>
+
                         <form method="POST" action="{{ route('logout') }}">
                             @csrf
                             <button
@@ -393,28 +398,28 @@
                                     </svg></span>
                             </button>
                             <ul class="dropdown-menu dropdown-menu-end">
-                              <li>
-    <a class="dropdown-item flex items-center gap-2"
-       href="{{ route('profile.edit') }}">
+                                <li>
+                                    <a class="dropdown-item flex items-center gap-2"
+                                        href="{{ route('profile.edit') }}">
 
-        <svg xmlns="http://www.w3.org/2000/svg"
-             width="16" height="16"
-             aria-hidden="true"
-             viewBox="0 0 24 24"
-             fill="none"
-             stroke="currentColor"
-             stroke-width="2"
-             stroke-linecap="round"
-             stroke-linejoin="round">
+                                        <svg xmlns="http://www.w3.org/2000/svg"
+                                            width="16" height="16"
+                                            aria-hidden="true"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            stroke-width="2"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round">
 
-            <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
-            <circle cx="12" cy="7" r="4" />
+                                            <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                                            <circle cx="12" cy="7" r="4" />
 
-        </svg>
+                                        </svg>
 
-        Profile
-    </a>
-</li>
+                                        Profile
+                                    </a>
+                                </li>
                                 <li><a class="dropdown-item flex items-center gap-2" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                             <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
                                             <rect x="2" y="4" width="20" height="16" rx="2" />

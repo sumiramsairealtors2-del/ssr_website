@@ -4,7 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Frontend\HomeController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\ProfileController;
-
+use App\Http\Controllers\Admin\SettingController;
 
 Route::middleware('auth')->group(function () {
 
@@ -44,5 +44,17 @@ Route::middleware(['auth', 'admin'])
 
     });
 
+Route::middleware(['auth', 'admin'])
+    ->prefix('admin')
+    ->name('admin.')
+    ->group(function () {
+
+        Route::get('/settings', [SettingController::class, 'index'])
+            ->name('settings.index');
+
+        Route::put('/settings', [SettingController::class, 'update'])
+            ->name('settings.update');
+
+    });    
 // Breeze authentication routes
 require __DIR__.'/auth.php';
