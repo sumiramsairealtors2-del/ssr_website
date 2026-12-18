@@ -578,7 +578,7 @@
     <script src="{{ asset('assets/frontend/js/0e8_i0y56g40k.js') }}"></script>
     <script src="{{ asset('assets/frontend/js/1iei_y50gonif.js') }}"></script>
     <script src="{{ asset('assets/frontend/js/2btlqx3g5s277.js') }}"></script>
-  
+   <script src="{{ asset('assets/frontend/js/2iytam5g2m3sm.js.download') }}"></script>
 
     
     
