@@ -380,7 +380,7 @@
                     aria-label="Property search"
                     style="position: sticky; top: 0px; z-index: 10; --cover: 0.000; transform: translate3d(0px, 0px, 0px);">
                     <!-- <img src="{{ asset('assets/frontend/images/LOGO gold.png') }}" alt="Emaar" data-testid="home-hero-title"
-                            style="max-width: 250px; height: auto;"> -->
+                                    style="max-width: 250px; height: auto;"> -->
                     <div class="hero-shutter__scene">
                         <div class="hero-shutter__layer hero-shutter__layer--video" data-depth-scroll="1"
                             data-depth-mouse="12">
@@ -399,117 +399,111 @@
                             </picture>
 
                             <video class="hero-shutter__video is-ready" autoplay muted loop playsinline preload="none"
-                                aria-hidden="true"
-                                src="{{ asset('assets/frontend/videos/banner.mp4?v=9') }}"></video>
+                                aria-hidden="true" src="{{ asset('assets/frontend/videos/banner.mp4?v=9') }}"></video>
 
                         </div>
                         <div class="hero-shutter__veil" aria-hidden="true"></div><button
                             data-testid="home-hero-video-toggle" type="button"
                             class="comm-collage__ctrl hero-shutter__film-ctrl is-shown" data-hero-film-toggle="true"
-                            aria-label="Pause video" fdprocessedid="hgajdr"><span data-ic-pause="true"><svg
-                                    width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+                            aria-label="Pause video" fdprocessedid="hgajdr"><span data-ic-pause="true"><svg width="12"
+                                    height="12" viewBox="0 0 12 12" aria-hidden="true">
                                     <rect x="2" y="1.5" width="2.6" height="9" rx="0.8" fill="currentColor"></rect>
                                     <rect x="7.4" y="1.5" width="2.6" height="9" rx="0.8" fill="currentColor"></rect>
-                                </svg></span><span data-ic-play="true" hidden=""><svg width="12" height="12" viewBox="0 0 12 12"
-                                    aria-hidden="true">
+                                </svg></span><span data-ic-play="true" hidden=""><svg width="12" height="12"
+                                    viewBox="0 0 12 12" aria-hidden="true">
                                     <path d="M3.2 1.8v8.4L10.4 6z" fill="currentColor"></path>
                                 </svg></span></button>
-                            <div data-testid="home-hero-search-dock" class="hero-search-dock" data-hero-search-dock="true">
-                                <div class="hero-search-dock__inner">
-                                    <form data-testid="home-search-form"
-                                        class="banner-search banner-search--hero banner-search--address is-visible"
-                                        data-hero-search="true" data-status="Any" aria-label="Search properties">
-                                        <div class="banner-search__grid"><button data-testid="home-search-compact"
-                                                type="button" class="banner-search__compact" data-search-compact="true"
-                                                aria-label="Find homes"><svg class="banner-search__compact-icon" width="18"
-                                                    height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                                                    <circle cx="11" cy="11" r="6.5" stroke="currentColor"
-                                                        stroke-width="1.6">
-                                                    </circle>
-                                                    <path d="M16.2 16.2L21 21" stroke="currentColor" stroke-width="1.6"
-                                                        stroke-linecap="round"></path>
-                                                </svg><span
-                                                    class="banner-search__compact-label">Search</span></button><label
-                                                class="banner-search__field" style="--i:0" aria-haspopup="listbox"><span
-                                                    class="banner-search__label">Community</span><select
-                                                    data-testid="home-search-select-community" data-search-field="community"
-                                                    aria-label="Community" fdprocessedid="v43pvq">
-                                                    <option value="Any" selected="">Any</option>
-                                                    <option value="Downtown Dubai">Downtown Dubai</option>
-                                                    <option value="Dubai Creek Harbour">Dubai Creek Harbour</option>
-                                                    <option value="Dubai Hills Estate">Dubai Hills Estate</option>
-                                                    <option value="Emaar Beachfront">Emaar Beachfront</option>
-                                                    <option value="Emaar South">Emaar South</option>
-                                                    <option value="The Heights Country Club">The Heights Country Club and
-                                                        Wellness</option>
-                                                    <option value="The Oasis">The Oasis by Emaar</option>
-                                                    <option value="The Valley">The Valley</option>
-                                                    <option value="Rashid Yachts &amp; Marina">Rashid Yachts &amp; Marina
-                                                    </option>
-                                                    <option value="Grand Polo Club &amp; Resort">Grand Polo Club &amp;
-                                                        Resort
-                                                    </option>
-                                                </select></label><span class="banner-search__divider"
-                                                aria-hidden="true"></span><label class="banner-search__field" style="--i:1"
-                                                aria-haspopup="listbox"><span class="banner-search__label">Property
-                                                    Type</span><select data-testid="home-search-select-type"
-                                                    data-search-field="type" aria-label="Property type"
-                                                    fdprocessedid="2efmp">
-                                                    <option value="Any" selected="">Any</option>
-                                                    <option value="Apartment">Apartment</option>
-                                                    <option value="Villa">Villa</option>
-                                                    <option value="Townhouse">Townhouse</option>
-                                                </select></label><span class="banner-search__divider"
-                                                aria-hidden="true"></span><label class="banner-search__field" style="--i:2"
-                                                aria-haspopup="listbox"><span
-                                                    class="banner-search__label">Bedrooms</span><select
-                                                    data-testid="home-search-select-bedrooms" data-search-field="bedrooms"
-                                                    aria-label="Bedrooms" fdprocessedid="i7aa8l">
-                                                    <option value="Any" selected="">Any</option>
-                                                    <option value="1">1 bedroom</option>
-                                                    <option value="2">2 bedrooms</option>
-                                                    <option value="3">3 bedrooms</option>
-                                                    <option value="4">4 bedrooms</option>
-                                                    <option value="5+">5+ bedrooms</option>
-                                                </select></label><span class="banner-search__divider"
-                                                aria-hidden="true"></span><label class="banner-search__field" style="--i:3"
-                                                aria-haspopup="listbox"><span
-                                                    class="banner-search__label">Price</span><select
-                                                    data-testid="home-search-select-price" data-search-field="price"
-                                                    aria-label="Price range" fdprocessedid="jurmie">
-                                                    <option value="any" selected="">Any</option>
-                                                    <option value="1.5">Under AED 1.5M</option>
-                                                    <option value="2">Under AED 2M</option>
-                                                    <option value="3">Under AED 3M</option>
-                                                    <option value="5">Under AED 5M</option>
-                                                    <option value="10">Under AED 10M</option>
-                                                    <option value="10plus">AED 10M+</option>
-                                                </select></label><span class="banner-search__divider"
-                                                aria-hidden="true"></span>
-                                            <div class="banner-search__actions" style="--i:4"><button
-                                                    data-testid="home-search-filter-trigger" type="button"
-                                                    class="banner-search__filter" data-search-filter="true"
-                                                    aria-label="Advanced filters" aria-expanded="false"
-                                                    fdprocessedid="gtmjwkf"><svg width="16" height="16" viewBox="0 0 16 16"
-                                                        fill="none" aria-hidden="true">
-                                                        <path d="M2 4.5h5.2M11.9 4.5H14M2 11.5h2.1M8.8 11.5H14"
-                                                            stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
-                                                        </path>
-                                                        <circle cx="9.6" cy="4.5" r="1.9" stroke="currentColor"
-                                                            stroke-width="1.3"></circle>
-                                                        <circle cx="6.4" cy="11.5" r="1.9" stroke="currentColor"
-                                                            stroke-width="1.3"></circle>
-                                                    </svg></button><button data-testid="home-search-submit" type="submit"
-                                                    class="banner-search__submit" fdprocessedid="tzz8p">Search</button>
-                                            </div>
+                        <div data-testid="home-hero-search-dock" class="hero-search-dock" data-hero-search-dock="true">
+                            <div class="hero-search-dock__inner">
+                                <form data-testid="home-search-form"
+                                    class="banner-search banner-search--hero banner-search--address is-visible"
+                                    data-hero-search="true" data-status="Any" aria-label="Search properties">
+                                    <div class="banner-search__grid"><button data-testid="home-search-compact" type="button"
+                                            class="banner-search__compact" data-search-compact="true"
+                                            aria-label="Find homes"><svg class="banner-search__compact-icon" width="18"
+                                                height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                                <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.6">
+                                                </circle>
+                                                <path d="M16.2 16.2L21 21" stroke="currentColor" stroke-width="1.6"
+                                                    stroke-linecap="round"></path>
+                                            </svg><span class="banner-search__compact-label">Search</span></button><label
+                                            class="banner-search__field" style="--i:0" aria-haspopup="listbox"><span
+                                                class="banner-search__label">Community</span><select
+                                                data-testid="home-search-select-community" data-search-field="community"
+                                                aria-label="Community" fdprocessedid="v43pvq">
+                                                <option value="Any" selected="">Any</option>
+                                                <option value="Downtown Dubai">Downtown Dubai</option>
+                                                <option value="Dubai Creek Harbour">Dubai Creek Harbour</option>
+                                                <option value="Dubai Hills Estate">Dubai Hills Estate</option>
+                                                <option value="Emaar Beachfront">Emaar Beachfront</option>
+                                                <option value="Emaar South">Emaar South</option>
+                                                <option value="The Heights Country Club">The Heights Country Club and
+                                                    Wellness</option>
+                                                <option value="The Oasis">The Oasis by Emaar</option>
+                                                <option value="The Valley">The Valley</option>
+                                                <option value="Rashid Yachts &amp; Marina">Rashid Yachts &amp; Marina
+                                                </option>
+                                                <option value="Grand Polo Club &amp; Resort">Grand Polo Club &amp;
+                                                    Resort
+                                                </option>
+                                            </select></label><span class="banner-search__divider"
+                                            aria-hidden="true"></span><label class="banner-search__field" style="--i:1"
+                                            aria-haspopup="listbox"><span class="banner-search__label">Property
+                                                Type</span><select data-testid="home-search-select-type"
+                                                data-search-field="type" aria-label="Property type" fdprocessedid="2efmp">
+                                                <option value="Any" selected="">Any</option>
+                                                <option value="Apartment">Apartment</option>
+                                                <option value="Villa">Villa</option>
+                                                <option value="Townhouse">Townhouse</option>
+                                            </select></label><span class="banner-search__divider"
+                                            aria-hidden="true"></span><label class="banner-search__field" style="--i:2"
+                                            aria-haspopup="listbox"><span
+                                                class="banner-search__label">Bedrooms</span><select
+                                                data-testid="home-search-select-bedrooms" data-search-field="bedrooms"
+                                                aria-label="Bedrooms" fdprocessedid="i7aa8l">
+                                                <option value="Any" selected="">Any</option>
+                                                <option value="1">1 bedroom</option>
+                                                <option value="2">2 bedrooms</option>
+                                                <option value="3">3 bedrooms</option>
+                                                <option value="4">4 bedrooms</option>
+                                                <option value="5+">5+ bedrooms</option>
+                                            </select></label><span class="banner-search__divider"
+                                            aria-hidden="true"></span><label class="banner-search__field" style="--i:3"
+                                            aria-haspopup="listbox"><span class="banner-search__label">Price</span><select
+                                                data-testid="home-search-select-price" data-search-field="price"
+                                                aria-label="Price range" fdprocessedid="jurmie">
+                                                <option value="any" selected="">Any</option>
+                                                <option value="1.5">Under AED 1.5M</option>
+                                                <option value="2">Under AED 2M</option>
+                                                <option value="3">Under AED 3M</option>
+                                                <option value="5">Under AED 5M</option>
+                                                <option value="10">Under AED 10M</option>
+                                                <option value="10plus">AED 10M+</option>
+                                            </select></label><span class="banner-search__divider" aria-hidden="true"></span>
+                                        <div class="banner-search__actions" style="--i:4"><button
+                                                data-testid="home-search-filter-trigger" type="button"
+                                                class="banner-search__filter" data-search-filter="true"
+                                                aria-label="Advanced filters" aria-expanded="false"
+                                                fdprocessedid="gtmjwkf"><svg width="16" height="16" viewBox="0 0 16 16"
+                                                    fill="none" aria-hidden="true">
+                                                    <path d="M2 4.5h5.2M11.9 4.5H14M2 11.5h2.1M8.8 11.5H14"
+                                                        stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+                                                    </path>
+                                                    <circle cx="9.6" cy="4.5" r="1.9" stroke="currentColor"
+                                                        stroke-width="1.3"></circle>
+                                                    <circle cx="6.4" cy="11.5" r="1.9" stroke="currentColor"
+                                                        stroke-width="1.3"></circle>
+                                                </svg></button><button data-testid="home-search-submit" type="submit"
+                                                class="banner-search__submit" fdprocessedid="tzz8p">Search</button>
                                         </div>
-                                    </form>
-                                    <div class="field-tray" data-field-tray="" hidden="">
-                                        <ul class="field-tray__list" data-field-tray-list="" role="listbox"></ul>
                                     </div>
+                                </form>
+                                <div class="field-tray" data-field-tray="" hidden="">
+                                    <ul class="field-tray__list" data-field-tray-list="" role="listbox"></ul>
                                 </div>
                             </div>
                         </div>
+                    </div>
                 </section>
                 <section data-testid="home-launch" id="launching"
                     class="launch-scroll launch-scroll--cover launch-scroll--flip is-shutter is-open" aria-label="Launching"
@@ -528,7 +522,6 @@
                                             <span class="choreo-word" aria-hidden="true"><span class="choreo-char"
                                                     style="--i: 0.0000;">T</span><span class="choreo-char"
                                                     style="--i: 0.6818;">h</span><span class="choreo-char"
-                                                    
                                                     style="--i: 3.4091;">e</span></span> <span class="choreo-word"
                                                 aria-hidden="true"><span class="choreo-char"
                                                     style="--i: 4.0909;">K</span><span class="choreo-char"
@@ -584,10 +577,12 @@
                         <article id="launch-first" class="launch-scroll__panel is-inview" data-launch-panel="true"
                             data-testid="home-launch-item" style="--copy-rise: 0.7863; --panel-in: 0.7863;">
                             <div class="launch-scroll__frame" style="--grad-end: 106px;">
-                                <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
+                                <div class="launch-scroll__visual"><video autoplay muted loop playsinline preload="auto"
                                         aria-label="Valia residences film" data-launch-video="true"
-                                        poster="{{ asset('assets/frontend/images/The koru ville website banner image.webp') }}"
-                                        src="{{ asset('assets/frontend/videos/valia_89d943758d.mp4') }}"></video></div>
+                                        poster="{{ asset('assets/frontend/images/The koru ville website banner image.webp') }}">
+                                        <source src="{{ asset('assets/frontend/videos/valia_89d943758d.mp4') }}"
+                                            type="video/mp4">
+                                    </video></div>
                                 <div class="launch-scroll__scrim"></div>
                                 <div class="launch-scroll__copy">
                                     <p class="launch-scroll__index">01 / 03</p>
@@ -602,57 +597,57 @@
                                     </dl>
                                     <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
                                             data-testid="home-launch-explore-link"
-                                            class="launch-scroll__act launch-scroll__act--explore"
-                                            href="#"><span
+                                            class="launch-scroll__act launch-scroll__act--explore" href="#"><span
                                                 class="launch-scroll__act-l">Explore<span class="visually-hidden">
-                                                    <!-- -->Valia</span></span><span class="launch-scroll__act-a"
+                                                    <!-- -->The Koru Ville</span></span><span class="launch-scroll__act-a"
                                                 aria-hidden="true">→</span></a><button
                                             data-testid="home-launch-register-trigger" type="button"
                                             class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
                                             data-project="Valia" fdprocessedid="z3hy0k">Register<span
-                                                class="visually-hidden"> <!-- -->in Valia</span></button></div>
+                                                class="visually-hidden"> <!-- -->The Koru Ville</span></button></div>
                                 </div>
                             </div>
                         </article>
                         <article class="launch-scroll__panel" data-launch-panel="true" data-testid="home-launch-item"
                             style="--copy-rise: 0.0000; --panel-in: 0.0000;">
                             <div class="launch-scroll__frame" style="--grad-end: 200px;">
-                                <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
-                                        aria-label="Golf Fields residences film" data-launch-video="true"
-                                        poster="/cms-media/uploads/golf_fields_poster_800_6ab3858dd2.webp"
-                                        src="https://www.emaar.com/cms-media/uploads/golf_fields_a263541ff6.mp4"></video>
+                                <div class="launch-scroll__visual"><video autoplay muted loop playsinline preload="auto"
+                                        aria-label="Valia residences film" data-launch-video="true"
+                                        poster="{{ asset('assets/frontend/images/The_HanuDharaa_banner.webp') }}">
+                                        <source src="{{ asset('assets/frontend/videos/golf_fields_a263541ff6.mp4') }}"
+                                            type="video/mp4">
+                                    </video>
                                 </div>
                                 <div class="launch-scroll__scrim"></div>
                                 <div class="launch-scroll__copy">
                                     <p class="launch-scroll__index">02 / 03</p>
-                                    <h3 class="launch-scroll__name">Golf Fields</h3>
-                                    <p class="launch-scroll__place">Emaar South</p>
-                                    <p class="launch-scroll__homes">Apartments &amp; Townhouses<i
+                                    <h3 class="launch-scroll__name">The Hanudharaa Dholera</h3>
+                                    <p class="launch-scroll__place">Kotda, Dholera, Gujarat</p>
+                                    <!-- <p class="launch-scroll__homes">Apartments &amp; Townhouses<i
                                             aria-hidden="true">/</i>1–3
-                                        bedrooms<!-- --></p>
+                                        bedrooms</p> -->
                                     <dl class="launch-scroll__facts">
                                         <div>
                                             <dt>From</dt>
-                                            <dd class="launch-scroll__price">AED 1.26M</dd>
+                                            <dd class="launch-scroll__price">Starting Price: ₹ 9999*/ Sq.yd.</dd>
                                         </div>
                                     </dl>
                                     <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
                                             data-testid="home-launch-explore-link"
                                             class="launch-scroll__act launch-scroll__act--explore"
-                                            href="https://www.emaar.com/en/properties/golf-fields-at-emaar-south"><span
+                                            href="#"><span
                                                 class="launch-scroll__act-l">Explore<span class="visually-hidden">
-                                                    <!-- -->Golf
-                                                    Fields</span></span><span class="launch-scroll__act-a"
+                                                    <!-- -->The Hanudharaa Dholera</span></span><span class="launch-scroll__act-a"
                                                 aria-hidden="true">→</span></a><button
                                             data-testid="home-launch-register-trigger" type="button"
                                             class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
                                             data-project="Golf Fields" fdprocessedid="rqull">Register<span
-                                                class="visually-hidden"> <!-- -->in
-                                                Golf Fields</span></button></div>
+                                                class="visually-hidden"> in
+                                               The Hanudharaa Dholera</span></button></div>
                                 </div>
                             </div>
                         </article>
-                        <article class="launch-scroll__panel" data-launch-panel="true" data-testid="home-launch-item"
+                        <!-- <article class="launch-scroll__panel" data-launch-panel="true" data-testid="home-launch-item"
                             style="--copy-rise: 0.0000; --panel-in: 0.0000;">
                             <div class="launch-scroll__frame" style="--grad-end: 116px;">
                                 <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
@@ -676,16 +671,16 @@
                                             class="launch-scroll__act launch-scroll__act--explore"
                                             href="https://www.emaar.com/en/properties/fior-1-at-rashid-yachts-and-marina"><span
                                                 class="launch-scroll__act-l">Explore<span class="visually-hidden">
-                                                    <!-- -->Fior
+                                                   Fior
                                                     1</span></span><span class="launch-scroll__act-a"
                                                 aria-hidden="true">→</span></a><button
                                             data-testid="home-launch-register-trigger" type="button"
                                             class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
                                             data-project="Fior 1" fdprocessedid="wfb21">Register<span
-                                                class="visually-hidden"> <!-- -->in Fior 1</span></button></div>
+                                                class="visually-hidden"> in Fior 1</span></button></div>
                                 </div>
                             </div>
-                        </article>
+                        </article> -->
                     </div>
                     <div class="launch-scroll__rail is-active" data-launch-rail="true" aria-hidden="true"><button
                             type="button" class="launch-scroll__dot" data-launch-dot="0" aria-label="Launch 1"
@@ -701,7 +696,7 @@
                     <div class="more-launches__inner">
                         <div class="more-launches__head">
                             <div class="more-launches__intro">
-                                <p class="more-launches__eyebrow">Newly Launched</p>
+                                <p class="more-launches__eyebrow">Commercial & Residential Properties in NCR</p>
                                 <h2 data-testid="home-more-launches-title" class="more-launches__title"
                                     id="more-launches-title" data-choreo="true" data-choreo-ready="1"
                                     aria-label="Explore All Launches" style="--scene: 0.0000;">
@@ -725,11 +720,9 @@
                                             style="--i: 16.0000;">e</span><span class="choreo-char"
                                             style="--i: 17.0000;">s</span></span>
                                 </h2>
-                                <p class="more-launches__say" style="--delay:0.18">11 further releases across 5 communities.
-                                    View each
-                                    launch, its community and its starting price.</p>
+                                <p class="more-launches__say" style="--delay:0.18">Handpicked projects for investors who think ahead.</p>
                             </div><a data-testid="home-more-launches-all-link" class="more-launches__all"
-                                style="--delay:0.26" href="https://www.emaar.com/en/latest-launches">View all
+                                style="--delay:0.26" href="#">View all
                                 launches<!-- --> <span aria-hidden="true">→</span></a>
                         </div><span class="more-launches__rule" aria-hidden="true"></span>
                     </div>
