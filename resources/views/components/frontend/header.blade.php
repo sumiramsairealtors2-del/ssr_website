@@ -335,7 +335,7 @@
                         class="site-logo">
                     @else
                     <img
-                        src="{{ asset('assets/frontend/images/logo.png') }}"
+                        src="{{ asset('assets/frontend/images/LOGO gold.png') }}"
                         alt="{{ $siteSettings?->site_name ?? 'Sumiram Sai Realtors' }}"
                         class="site-logo">
                     @endif
@@ -415,7 +415,7 @@
                 </a>
 
                 <!-- Get In Touch -->
-                <a href="{{ $siteSettings?->email ? 'mailto:'.$siteSettings->email : url('/contact') }}"
+                <a href="{{ $siteSettings?->email ? 'mailto:'.$siteSettings->email : url('/contact-us') }}"
                     class="inline-flex items-center justify-center min-h-[var(--em-control-min)] font-nav text-label font-semibold uppercase tracking-[0.14em] whitespace-nowrap text-current no-underline cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current mIo1JG_cta mIo1JG_deskOnly border border-current px-[17px] py-[9px]"
                     data-rail="cta">
                     Get in Touch

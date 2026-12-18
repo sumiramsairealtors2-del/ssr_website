@@ -376,9 +376,14 @@
             </symbol>
         </svg>
         <div data-testid="home-page" class="page" data-page="true" data-discover-v3-bound="">
-            <section data-testid="home-hero" id="top" class="hero-shutter is-shutter" aria-label="Property search"
-                style="position: sticky; top: 0px; z-index: 10; --cover: 0.625; transform: translate3d(0px, -100.3px, 0px); visibility: hidden;">
-                <h1 data-testid="home-hero-title" class="sr-only">Emaar</h1>
+            <section data-testid="home-hero" id="top" class="hero-shutter is-shutter is-open" aria-label="Property search"
+                style="position: sticky; top: 0px; z-index: 10; --cover: 0.000; transform: translate3d(0px, 0px, 0px);">
+                <img 
+    src="{{ asset('assets/frontend/images/LOGO gold.png') }}"
+    alt="Emaar"
+    data-testid="home-hero-title"
+    style="max-width: 250px; height: auto;"
+>
                 <div class="hero-shutter__scene">
                     <div class="hero-shutter__layer hero-shutter__layer--video"
                         data-depth-scroll="1"
@@ -432,8 +437,7 @@
                                 aria-hidden="true">
                                 <path d="M3.2 1.8v8.4L10.4 6z" fill="currentColor"></path>
                             </svg></span></button>
-                    <div data-testid="home-hero-search-dock" class="hero-search-dock" data-hero-search-dock="true"
-                        style="">
+                    <div data-testid="home-hero-search-dock" class="hero-search-dock" data-hero-search-dock="true">
                         <div class="hero-search-dock__inner">
                             <form data-testid="home-search-form"
                                 class="banner-search banner-search--hero banner-search--address is-visible"
@@ -446,11 +450,9 @@
                                             </circle>
                                             <path d="M16.2 16.2L21 21" stroke="currentColor" stroke-width="1.6"
                                                 stroke-linecap="round"></path>
-                                        </svg><span class="banner-search__compact-label">Search</span><span
-                                            class="banner-search__compact-go">Search</span></button><label
-                                        class="banner-search__field" style="--i:0" aria-haspopup="listbox"
-                                        tabindex="0"><span class="banner-search__label">Community</span><select
-                                            data-testid="home-search-select" data-search-field="community"
+                                        </svg><span class="banner-search__compact-label">Search</span></button><label
+                                        class="banner-search__field" style="--i:0" aria-haspopup="listbox"><span class="banner-search__label">Community</span><select
+                                            data-testid="home-search-select-community" data-search-field="community"
                                             aria-label="Community" fdprocessedid="v43pvq">
                                             <option value="Any" selected="">Any</option>
                                             <option value="Downtown Dubai">Downtown Dubai</option>
@@ -467,19 +469,17 @@
                                             <option value="Grand Polo Club &amp; Resort">Grand Polo Club &amp; Resort
                                             </option>
                                         </select></label><span class="banner-search__divider"
-                                        aria-hidden="true"></span><label class="banner-search__field" style="--i:1"
-                                        aria-haspopup="listbox" tabindex="0"><span class="banner-search__label">Property
-                                            Type</span><select data-testid="home-search-select" data-search-field="type"
+                                        aria-hidden="true"></span><label                                         class="banner-search__field" style="--i:1" aria-haspopup="listbox"><span class="banner-search__label">Property
+                                            Type</span><select data-testid="home-search-select-type" data-search-field="type"
                                             aria-label="Property type" fdprocessedid="2efmp">
                                             <option value="Any" selected="">Any</option>
                                             <option value="Apartment">Apartment</option>
                                             <option value="Villa">Villa</option>
                                             <option value="Townhouse">Townhouse</option>
                                         </select></label><span class="banner-search__divider"
-                                        aria-hidden="true"></span><label class="banner-search__field" style="--i:2"
-                                        aria-haspopup="listbox" tabindex="0"><span
+                                        aria-hidden="true"></span><label                                         class="banner-search__field" style="--i:2" aria-haspopup="listbox"><span
                                             class="banner-search__label">Bedrooms</span><select
-                                            data-testid="home-search-select" data-search-field="bedrooms"
+                                            data-testid="home-search-select-bedrooms" data-search-field="bedrooms"
                                             aria-label="Bedrooms" fdprocessedid="i7aa8l">
                                             <option value="Any" selected="">Any</option>
                                             <option value="1">1 bedroom</option>
@@ -488,10 +488,9 @@
                                             <option value="4">4 bedrooms</option>
                                             <option value="5+">5+ bedrooms</option>
                                         </select></label><span class="banner-search__divider"
-                                        aria-hidden="true"></span><label class="banner-search__field" style="--i:3"
-                                        aria-haspopup="listbox" tabindex="0"><span
+                                        aria-hidden="true"></span><label                                         class="banner-search__field" style="--i:3" aria-haspopup="listbox"><span
                                             class="banner-search__label">Price</span><select
-                                            data-testid="home-search-select" data-search-field="price"
+                                            data-testid="home-search-select-price" data-search-field="price"
                                             aria-label="Price range" fdprocessedid="jurmie">
                                             <option value="any" selected="">Any</option>
                                             <option value="1.5">Under AED 1.5M</option>

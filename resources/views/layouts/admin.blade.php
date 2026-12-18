@@ -18,9 +18,7 @@
         @yield('content')
     </main>
     {{-- Admin Sidebar --}}
-    @include('components.admin.sidebar')
-
-
+    @include('components.admin.sidebar') 
 </body>
 
 </html>
