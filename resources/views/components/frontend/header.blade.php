@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- saved from url=(0024)https://www.emaar.com/en -->
+<!-- saved from url=(0024)http://127.0.0.1:8000/ -->
 <html lang="en" dir="ltr" class="h-full antialiased" data-discover-v3-scripts="true" data-consent="analytics marketing"
     data-em-opening-done="true">
 
@@ -130,8 +130,6 @@
     <script async="" src="{{ asset('assets/frontend/js/97208821.js.download') }}"></script>
     <script async="" src="{{ asset('assets/frontend/js/events.js.download') }}"></script>
     <script async="" src="{{ asset('assets/frontend/js/dtm.js.download') }}"></script>
-    <script type="text/javascript" async=""
-        src="https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C0RJDB1URMH959SBRG10&amp;lib=ttq"></script>
     <script src="{{ asset('assets/frontend/js/949493802200382') }}" async=""></script>
     <script async="" src="{{ asset('assets/frontend/js/fbevents.js.download') }}"></script>
     <script async="" src="{{ asset('assets/frontend/js/DhPixel.js.download') }}"></script>
@@ -157,36 +155,29 @@
     <script src="{{ asset('assets/frontend/js/manifest.json') }}" async=""></script>
     <meta name="theme-color" content="#0b0b0b">
     <meta name="next-size-adjust" content="">
-    <link rel="dns-prefetch" href="https://uae-cms.emaar.com/">
-    <link rel="dns-prefetch" href="https://www.googletagmanager.com/">
     <meta name="yandex-verification" content="691f8daa8d66c6db">
-    <title>Leading Real Estate Property Developer in Dubai, UAE | Emaar Properties</title>
+    <title>Sumiram Sai Realtors — real estate consultants across Noida NCR, Gujarat & Uttarakhand.</title>
     <meta name="description"
-        content="Discover Emaar’s Premium real estate communities and properties. Explore our luxury villas and apartment in Dubai. Find your dream home today.">
-    <link rel="manifest" href="https://www.emaar.com/manifest.json">
+        content="Sumiram Sai Realtors — real estate consultants across Noida NCR, Gujarat & Uttarakhand. Find verified Commercial, Residential & Plots. Call +91 7293 100 100">
+    <link rel="manifest" href="http://127.0.0.1:8000/manifest.json">
     <meta name="robots" content="index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1">
-    <link rel="canonical" href="https://www.emaar.com/en">
-    <link rel="alternate" hreflang="en" href="https://www.emaar.com/en">
-    <link rel="alternate" hreflang="ar" href="https://www.emaar.com/ar">
-    <link rel="alternate" hreflang="ru" href="https://www.emaar.com/ru">
-    <link rel="alternate" hreflang="x-default" href="https://www.emaar.com/en">
-    <meta property="og:title" content="Leading Real Estate Property Developer in Dubai, UAE | Emaar Properties">
+    <link rel="canonical" href="http://127.0.0.1:8000/">
+    <link rel="alternate" hreflang="en" href="http://127.0.0.1:8000/">
+    <link rel="alternate" hreflang="ar" href="http://127.0.0.1:8000/">
+    <link rel="alternate" hreflang="ru" href="http://127.0.0.1:8000/">
+    <link rel="alternate" hreflang="x-default" href="http://127.0.0.1:8000/">
+    <meta property="og:title" content="Sumiram Sai Realtors — real estate consultants across Noida NCR, Gujarat & Uttarakhand.">
     <meta property="og:description"
-        content="Discover Emaar’s Premium real estate communities and properties. Explore our luxury villas and apartment in Dubai. Find your dream home today.">
-    <meta property="og:url" content="https://www.emaar.com/en">
+        content="Sumiram Sai Realtors — real estate consultants across Noida NCR, Gujarat & Uttarakhand. Find verified Commercial, Residential & Plots. Call +91 7293 100 100">
+    <meta property="og:url" content="http://127.0.0.1:8000/">
     <meta property="og:image" content="{{ asset('assets/frontend/images/home_hero_landscape_3b3a13b054_prod.jpg') }}">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Leading Real Estate Property Developer in Dubai, UAE | Emaar Properties">
+    <meta name="twitter:title" content="Sumiram Sai Realtors — real estate consultants across Noida NCR, Gujarat & Uttarakhand.">
     <meta name="twitter:description"
-        content="Discover Emaar’s Premium real estate communities and properties. Explore our luxury villas and apartment in Dubai. Find your dream home today.">
+        content="Sumiram Sai Realtors — real estate consultants across Noida NCR, Gujarat & Uttarakhand. Find verified Commercial, Residential & Plots. Call +91 7293 100 100">
     <meta name="twitter:image" content="{{ asset('assets/frontend/images/home_hero_landscape_3b3a13b054_prod.jpg') }}">
-    <link rel="icon" href="https://www.emaar.com/favicon.ico?favicon.21d_weh3r8hbn.ico" sizes="48x48"
-        type="image/x-icon">
-    <link rel="icon" href="https://www.emaar.com/images/favicons/favicon-16x16.png" sizes="16x16" type="image/png">
-    <link rel="icon" href="https://www.emaar.com/images/favicons/favicon-32x32.png" sizes="32x32" type="image/png">
-    <link rel="icon" href="https://www.emaar.com/images/favicons/favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="https://www.emaar.com/images/favicons/apple-touch-icon.png" sizes="180x180">
+    
     <script>
         (function() {
             var K = "chunk-reload",
@@ -282,7 +273,7 @@
 
 <body class="Q1ZeMW_variable antialiased addr-search-page min-h-full flex flex-col font-sans">
     <div hidden=""><!--$--><!--/$--></div><!--$--><!--/$--><a data-testid="site-chrome-skip-link"
-        href="https://www.emaar.com/en#main-content" data-no-smooth="true"
+        href="http://127.0.0.1:8000/#main-content" data-no-smooth="true"
         class="focus:rounded-em focus:bg-ground focus:text-label focus:text-ink-primary sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[100] focus:px-4 focus:py-3 focus:outline focus:outline-2 focus:outline-offset-2">Skip
         to content</a><svg data-testid="site-header-brand-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"
         focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">

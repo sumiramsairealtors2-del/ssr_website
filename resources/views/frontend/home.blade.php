@@ -382,7 +382,7 @@
             <div data-testid="home-page" class="page" data-page="true" data-discover-v3-bound="">
                 <section data-testid="home-hero" id="top" class="hero-shutter is-shutter" aria-label="Property search"
                     style="position: sticky; top: 0px; z-index: 10;">
-                    <h1 data-testid="home-hero-title" class="sr-only">Emaar</h1>
+                    
                     <div class="hero-shutter__scene">
                         <div class="hero-shutter__layer hero-shutter__layer--video" data-depth-scroll="1"
                             data-depth-mouse="12">
@@ -569,11 +569,11 @@
                                         </h2>
                                         <div class="launch-scroll__rule" aria-hidden="true"></div>
                                         <p class="launch-scroll__lede">Explore the latest residences taking shape across
-                                            Emaar’s masterplans,
+                                            Sumiramsairealtors masterplans,
                                             each responding to the character, light and landscape of its setting. View every
                                             release, its
                                             location and starting price.</p><a data-testid="home-launch-cue"
-                                            class="fold-cue launch-scroll__cue" href="https://www.emaar.com/en#launch-first"
+                                            class="fold-cue launch-scroll__cue" href="#"
                                             data-fold-cue="true"><span class="fold-cue__label">Scroll to explore</span><span
                                                 class="fold-cue__track" aria-hidden="true"><span
                                                     class="fold-cue__trace"></span></span></a>
@@ -1471,12 +1471,9 @@
                                         <video class="dest-mosaic__video-element" muted loop autoplay playsinline
                                             preload="auto" poster="{{ asset('assets/frontend/images/abc.png') }}"
                                             aria-label="Emaar brand film 2026">
-
                                             <source
                                                 src="{{ asset('assets/frontend/videos/emaar_brand_2026_web_dad223430b.mp4') }}"
                                                 type="video/mp4">
-
-
                                         </video>
 
                                     </figure>
