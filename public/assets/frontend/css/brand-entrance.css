@@ -1,0 +1,53 @@
+:root {
+    --brand-entrance-background: #faf9f6;
+    --brand-entrance-logo-width: clamp(340px, 48vw, 580px);
+}
+
+html[data-brand-entrance="pending"]::before,
+.brand-entrance-background {
+    position: fixed;
+    inset: 0;
+    z-index: 2147483646;
+    background-color: var(--brand-entrance-background);
+    background-image: url("../images/banner-poster.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+html[data-brand-entrance="pending"]::before {
+    content: "";
+}
+
+.brand-entrance-logo {
+    position: fixed;
+    z-index: 2147483647;
+    display: block;
+    width: var(--brand-entrance-logo-width);
+    height: auto;
+    max-width: none;
+    max-height: none;
+    transform: translate(-50%, -50%);
+    transform-origin: center;
+    pointer-events: none;
+}
+
+@media (max-width: 599px) {
+    :root {
+        --brand-entrance-logo-width: min(80vw, 420px);
+    }
+}
+
+html[data-brand-entrance] .site-header {
+    transform: none !important;
+}
+
+html[data-brand-entrance]:not([data-brand-entrance="seated"]) .site-header,
+html[data-brand-entrance]:not([data-brand-entrance="seated"]) [data-mobile-dock] {
+    visibility: hidden !important;
+    opacity: 0 !important;
+}
+
+html[data-brand-entrance="seated"] .site-header {
+    opacity: 1 !important;
+}

@@ -332,12 +332,13 @@
                     <img
                         src="{{ asset('storage/'.$siteSettings->logo) }}"
                         alt="{{ $siteSettings->site_name ?? config('app.name') }}"
-                        class="site-logo">
+                        class="site-logo" fetchpriority="high">
                     @else
                     <img
                         src="{{ asset('assets/frontend/images/LOGO gold.png') }}"
+
                         alt="{{ $siteSettings?->site_name ?? 'Sumiram Sai Realtors' }}"
-                        class="site-logo">
+                        class="site-logo" fetchpriority="high">
                     @endif
 
                 </a>
@@ -540,5 +541,4 @@
             </div>
         </div>
     </header>
-	
-	
+
