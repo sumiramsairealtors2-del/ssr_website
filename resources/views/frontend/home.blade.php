@@ -513,6 +513,7 @@
                     </div>
                     <script async src="{{ asset('assets/frontend/js/home-hero.js') }}"></script>
                 </section>
+
                 <section data-testid="home-launch" id="launching"
                     class="launch-scroll launch-scroll--cover launch-scroll--flip is-shutter is-open" aria-label="Launching"
                     style="position: sticky; top: -2188px; z-index: 11; --zoom: 0; --through: 0; --wipe: 0.7863; --rise: 1.0000; --enter: 1.000; --cover: 0.000;">
@@ -523,27 +524,25 @@
                                 <div class="launch-flip__veil" aria-hidden="true"></div>
                                 <div class="launch-flip__stage" data-launch-flip-stage="true">
                                     <div class="launch-scroll__intro-inner" data-launch-flip-source="true">
-                                        <p class="launch-scroll__kicker">New Launches</p>
+                                        <p class="launch-scroll__kicker">Our Flagship Projects</p>
                                         <h2 data-testid="home-launch-heading" class="launch-scroll__heading"
                                             data-choreo="true" data-choreo-ready="1"
                                             aria-label="Unveil the Latest in Exceptional Living" style="--scene: 0.8157;">
                                             <span class="choreo-word" aria-hidden="true"><span class="choreo-char"
-                                                    style="--i: 0.0000;">U</span><span class="choreo-char"
-                                                    style="--i: 0.6818;">n</span><span class="choreo-char"
-                                                    style="--i: 1.3636;">v</span><span class="choreo-char"
-                                                    style="--i: 2.0455;">e</span><span class="choreo-char"
-                                                    style="--i: 2.7273;">i</span><span class="choreo-char"
-                                                    style="--i: 3.4091;">l</span></span> <span class="choreo-word"
+                                                    style="--i: 0.0000;">T</span><span class="choreo-char"
+                                                    style="--i: 0.6818;">h</span><span class="choreo-char"
+                                                    style="--i: 3.4091;">e</span></span> <span class="choreo-word"
                                                 aria-hidden="true"><span class="choreo-char"
-                                                    style="--i: 4.0909;">t</span><span class="choreo-char"
-                                                    style="--i: 4.7727;">h</span><span class="choreo-char"
+                                                    style="--i: 4.0909;">K</span><span class="choreo-char"
+                                                    style="--i: 4.7727;">o</span><span class="choreo-char"
+                                                    style="--i: 4.7727;">r</span><span class="choreo-char"
                                                     style="--i: 5.4545;">e</span></span> <span class="choreo-word"
                                                 aria-hidden="true"><span class="choreo-char"
-                                                    style="--i: 6.1364;">L</span><span class="choreo-char"
-                                                    style="--i: 6.8182;">a</span><span class="choreo-char"
-                                                    style="--i: 7.5000;">t</span><span class="choreo-char"
-                                                    style="--i: 8.1818;">e</span><span class="choreo-char"
-                                                    style="--i: 8.8636;">s</span><span class="choreo-char"
+                                                    style="--i: 6.1364;">V</span><span class="choreo-char"
+                                                    style="--i: 6.8182;">i</span><span class="choreo-char"
+                                                    style="--i: 7.5000;">l</span><span class="choreo-char"
+                                                    style="--i: 8.1818;">l</span><span class="choreo-char"
+                                                    style="--i: 8.8636;">e</span><span class="choreo-char"
                                                     style="--i: 9.5455;">t</span></span>
                                             <span class="choreo-word" aria-hidden="true"><span class="choreo-char"
                                                     style="--i: 10.2273;">i</span><span class="choreo-char"
@@ -587,108 +586,109 @@
                         <article id="launch-first" class="launch-scroll__panel is-inview" data-launch-panel="true"
                             data-testid="home-launch-item" style="--copy-rise: 0.7863; --panel-in: 0.7863;">
                             <div class="launch-scroll__frame" style="--grad-end: 106px;">
-                                <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
+                                <div class="launch-scroll__visual"><video autoplay muted loop playsinline preload="auto"
                                         aria-label="Valia residences film" data-launch-video="true"
-                                        poster="/cms-media/uploads/valia_poster_800_bddfeea782.webp"
-                                        src="{{ asset('assets/frontend/videos/valia_89d943758d.mp4') }}"></video></div>
+                                        poster="{{ asset('assets/frontend/images/The koru ville website banner image.webp') }}">
+                                        <source src="{{ asset('assets/frontend/videos/valia_89d943758d.mp4') }}"
+                                            type="video/mp4">
+                                    </video></div>
                                 <div class="launch-scroll__scrim"></div>
                                 <div class="launch-scroll__copy">
                                     <p class="launch-scroll__index">01 / 03</p>
-                                    <h3 class="launch-scroll__name">Valia</h3>
-                                    <p class="launch-scroll__place">Dubai Creek Harbour</p>
-                                    <p class="launch-scroll__homes">Apartments<i aria-hidden="true">/</i>1–4 bedrooms</p>
+                                    <h3 class="launch-scroll__name">The Koru Ville</h3>
+                                    <p class="launch-scroll__place"> Kilawali, Jim Corbett, Uttarakhand</p>
+                                    <!-- <p class="launch-scroll__homes">Apartments<i aria-hidden="true">/</i>1–4 bedrooms</p> -->
                                     <dl class="launch-scroll__facts">
                                         <div>
                                             <dt>From</dt>
-                                            <dd class="launch-scroll__price">AED 1.96M</dd>
+                                            <dd class="launch-scroll__price">Starting Price: ₹ 34990/ Sq.Yd*</dd>
                                         </div>
                                     </dl>
                                     <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
                                             data-testid="home-launch-explore-link"
-                                            class="launch-scroll__act launch-scroll__act--explore"
-                                            href="https://www.emaar.com/en/properties/valia-at-dubai-creek-harbour"><span
+                                            class="launch-scroll__act launch-scroll__act--explore" href="#"><span
                                                 class="launch-scroll__act-l">Explore<span class="visually-hidden">
-                                                    <!-- -->Valia</span></span><span class="launch-scroll__act-a"
+                                                    <!-- -->The Koru Ville</span></span><span class="launch-scroll__act-a"
                                                 aria-hidden="true">→</span></a><button
                                             data-testid="home-launch-register-trigger" type="button"
                                             class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
                                             data-project="Valia" fdprocessedid="z3hy0k">Register<span
-                                                class="visually-hidden"> <!-- -->in Valia</span></button></div>
+                                                class="visually-hidden"> <!-- -->The Koru Ville</span></button></div>
                                 </div>
                             </div>
                         </article>
                         <article class="launch-scroll__panel" data-launch-panel="true" data-testid="home-launch-item"
                             style="--copy-rise: 0.0000; --panel-in: 0.0000;">
                             <div class="launch-scroll__frame" style="--grad-end: 200px;">
-                                <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
-                                        aria-label="Golf Fields residences film" data-launch-video="true"
-                                        poster="/cms-media/uploads/golf_fields_poster_800_6ab3858dd2.webp"
-                                        src="https://www.emaar.com/cms-media/uploads/golf_fields_a263541ff6.mp4"></video>
+                                <div class="launch-scroll__visual"><video autoplay muted loop playsinline preload="auto"
+                                        aria-label="Valia residences film" data-launch-video="true"
+                                        poster="{{ asset('assets/frontend/images/The_HanuDharaa_banner.webp') }}">
+                                        <source src="{{ asset('assets/frontend/videos/golf_fields_a263541ff6.mp4') }}"
+                                            type="video/mp4">
+                                    </video>
                                 </div>
                                 <div class="launch-scroll__scrim"></div>
                                 <div class="launch-scroll__copy">
                                     <p class="launch-scroll__index">02 / 03</p>
-                                    <h3 class="launch-scroll__name">Golf Fields</h3>
-                                    <p class="launch-scroll__place">Emaar South</p>
-                                    <p class="launch-scroll__homes">Apartments &amp; Townhouses<i
-                                            aria-hidden="true">/</i>1–3
-                                        bedrooms<!-- --></p>
+                                    <h3 class="launch-scroll__name">The Hanudharaa Dholera</h3>
+                                    <p class="launch-scroll__place">Kotda, Dholera, Gujarat</p>
+                                    <!-- <p class="launch-scroll__homes">Apartments &amp; Townhouses<i
+                                                    aria-hidden="true">/</i>1–3
+                                                bedrooms</p> -->
                                     <dl class="launch-scroll__facts">
                                         <div>
                                             <dt>From</dt>
-                                            <dd class="launch-scroll__price">AED 1.26M</dd>
+                                            <dd class="launch-scroll__price">Starting Price: ₹ 9999*/ Sq.yd.</dd>
                                         </div>
                                     </dl>
                                     <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
                                             data-testid="home-launch-explore-link"
-                                            class="launch-scroll__act launch-scroll__act--explore"
-                                            href="https://www.emaar.com/en/properties/golf-fields-at-emaar-south"><span
+                                            class="launch-scroll__act launch-scroll__act--explore" href="#"><span
                                                 class="launch-scroll__act-l">Explore<span class="visually-hidden">
-                                                    <!-- -->Golf
-                                                    Fields</span></span><span class="launch-scroll__act-a"
-                                                aria-hidden="true">→</span></a><button
+                                                    <!-- -->The Hanudharaa Dholera</span></span><span
+                                                class="launch-scroll__act-a" aria-hidden="true">→</span></a><button
                                             data-testid="home-launch-register-trigger" type="button"
                                             class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
                                             data-project="Golf Fields" fdprocessedid="rqull">Register<span
-                                                class="visually-hidden"> <!-- -->in
-                                                Golf Fields</span></button></div>
+                                                class="visually-hidden"> in
+                                                The Hanudharaa Dholera</span></button></div>
                                 </div>
                             </div>
                         </article>
-                        <article class="launch-scroll__panel" data-launch-panel="true" data-testid="home-launch-item"
-                            style="--copy-rise: 0.0000; --panel-in: 0.0000;">
-                            <div class="launch-scroll__frame" style="--grad-end: 116px;">
-                                <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
-                                        aria-label="Fior 1 residences film" data-launch-video="true"
-                                        data-video-src="/cms-media/uploads/fior_7b9b5f5487.mp4"
-                                        poster="/cms-media/uploads/fior_poster_800_a938a66a97.webp"></video></div>
-                                <div class="launch-scroll__scrim"></div>
-                                <div class="launch-scroll__copy">
-                                    <p class="launch-scroll__index">03 / 03</p>
-                                    <h3 class="launch-scroll__name">Fior 1</h3>
-                                    <p class="launch-scroll__place">Rashid Yachts &amp; Marina</p>
-                                    <p class="launch-scroll__homes">Apartments<i aria-hidden="true">/</i>1–3 bedrooms</p>
-                                    <dl class="launch-scroll__facts">
-                                        <div>
-                                            <dt>From</dt>
-                                            <dd class="launch-scroll__price">AED 2.2M</dd>
+                        <!-- <article class="launch-scroll__panel" data-launch-panel="true" data-testid="home-launch-item"
+                                    style="--copy-rise: 0.0000; --panel-in: 0.0000;">
+                                    <div class="launch-scroll__frame" style="--grad-end: 116px;">
+                                        <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
+                                                aria-label="Fior 1 residences film" data-launch-video="true"
+                                                data-video-src="/cms-media/uploads/fior_7b9b5f5487.mp4"
+                                                poster="/cms-media/uploads/fior_poster_800_a938a66a97.webp"></video></div>
+                                        <div class="launch-scroll__scrim"></div>
+                                        <div class="launch-scroll__copy">
+                                            <p class="launch-scroll__index">03 / 03</p>
+                                            <h3 class="launch-scroll__name">Fior 1</h3>
+                                            <p class="launch-scroll__place">Rashid Yachts &amp; Marina</p>
+                                            <p class="launch-scroll__homes">Apartments<i aria-hidden="true">/</i>1–3 bedrooms</p>
+                                            <dl class="launch-scroll__facts">
+                                                <div>
+                                                    <dt>From</dt>
+                                                    <dd class="launch-scroll__price">AED 2.2M</dd>
+                                                </div>
+                                            </dl>
+                                            <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
+                                                    data-testid="home-launch-explore-link"
+                                                    class="launch-scroll__act launch-scroll__act--explore"
+                                                    href="https://www.emaar.com/en/properties/fior-1-at-rashid-yachts-and-marina"><span
+                                                        class="launch-scroll__act-l">Explore<span class="visually-hidden">
+                                                           Fior
+                                                            1</span></span><span class="launch-scroll__act-a"
+                                                        aria-hidden="true">→</span></a><button
+                                                    data-testid="home-launch-register-trigger" type="button"
+                                                    class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
+                                                    data-project="Fior 1" fdprocessedid="wfb21">Register<span
+                                                        class="visually-hidden"> in Fior 1</span></button></div>
                                         </div>
-                                    </dl>
-                                    <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
-                                            data-testid="home-launch-explore-link"
-                                            class="launch-scroll__act launch-scroll__act--explore"
-                                            href="https://www.emaar.com/en/properties/fior-1-at-rashid-yachts-and-marina"><span
-                                                class="launch-scroll__act-l">Explore<span class="visually-hidden">
-                                                    <!-- -->Fior
-                                                    1</span></span><span class="launch-scroll__act-a"
-                                                aria-hidden="true">→</span></a><button
-                                            data-testid="home-launch-register-trigger" type="button"
-                                            class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
-                                            data-project="Fior 1" fdprocessedid="wfb21">Register<span
-                                                class="visually-hidden"> <!-- -->in Fior 1</span></button></div>
-                                </div>
-                            </div>
-                        </article>
+                                    </div>
+                                </article> -->
                     </div>
                     <div class="launch-scroll__rail is-active" data-launch-rail="true" aria-hidden="true"><button
                             type="button" class="launch-scroll__dot" data-launch-dot="0" aria-label="Launch 1"
@@ -1071,12 +1071,13 @@
                         </div>
                     </div>
                 </section>
+
                 <div data-testid="home-life-cover-stack" class="cover-stack is-shutter" data-cover-stack="true"
                     style="position: sticky; top: -3369px; z-index: 13; --enter: 0.000; --cover: 0.000;">
                     <section data-testid="home-life-intro" class="life-intro" data-life-intro="true"
                         aria-labelledby="life-intro-heading" style="--rise: 0.0000;">
                         <div class="life-intro__inner">
-                            <p class="life-intro__kicker">Emaar Communities</p>
+                            <p class="life-intro__kicker">Commercial & Residential Properties</p>
                             <h2 data-testid="home-life-intro-heading" class="life-intro__heading" id="life-intro-heading"
                                 data-choreo="true" data-choreo-ready="1" aria-label="A World Built Around Life"
                                 style="--scene: 0.0000;">
@@ -1104,11 +1105,11 @@
                                         style="--i: 20.0000;">e</span></span>
                             </h2>
                             <span class="life-intro__rule" aria-hidden="true"></span>
-                            <p class="life-intro__lede">Emaar shapes skylines and creates places that people experience,
+                            <p class="life-intro__lede">Sumiramsairealtors shapes skylines and creates places that people
+                                experience,
                                 enjoy and call
-                                home.</p><a data-testid="home-life-intro-cue" class="fold-cue life-intro__cue"
-                                href="https://www.emaar.com/en#featured" data-fold-cue="true"><span
-                                    class="fold-cue__label">Scroll to
+                                home.</p><a data-testid="home-life-intro-cue" class="fold-cue life-intro__cue" href="#"
+                                data-fold-cue="true"><span class="fold-cue__label">Scroll to
                                     explore</span><span class="fold-cue__track" aria-hidden="true"><span
                                         class="fold-cue__trace"></span></span></a>
                         </div>
@@ -1183,17 +1184,17 @@
                                         </div>
                                     </div>
                                     <div class="comm-collage__panel">
-                                        <p class="comm-collage__eyebrow">Waterfront City</p>
-                                        <h3 class="comm-collage__name">Dubai Creek Harbour</h3>
-                                        <p class="comm-collage__blurb">Set beside Dubai Creek and its wildlife sanctuary,
-                                            homes overlook the
-                                            marina, flamingo lagoons and an evolving skyline. The promenade, waterfront
-                                            dining and Creek Beach
-                                            are a short walk away.</p>
+                                        <p class="comm-collage__eyebrow" style="color:black;">The Koru Ville</p>
+                                        <h3 class="comm-collage__name">Resort Style Plots Near Jim Corbett at The Koru Ville
+                                        </h3>
+                                        <p class="comm-collage__blurb">The Koru Ville is a resort-themed plotted township in
+                                            a peaceful setting of Kilawali village near Kashipur-Ramnagar corridor. It is
+                                            just a walking distance from Tumaria Dam, which makes it an outstanding
+                                            residential hub for people who are interested in second home ownership near Jim
+                                            Corbett. </p>
                                         <div class="comm-collage__actions"><a data-testid="home-collage-item-link"
-                                                class="comm-collage__more"
-                                                href="https://www.emaar.com/en/our-communities/dubai-creek-harbour"><span
-                                                    class="comm-collage__more-line" aria-hidden="true"></span>Discover
+                                                class="comm-collage__more" href="#"><span class="comm-collage__more-line"
+                                                    aria-hidden="true"></span>Discover
                                                 More</a></div>
                                     </div>
                                 </article>
@@ -1263,17 +1264,20 @@
                                         </div>
                                     </div>
                                     <div class="comm-collage__panel">
-                                        <p class="comm-collage__eyebrow">Park Living</p>
-                                        <h3 class="comm-collage__name">Dubai Hills Estate</h3>
-                                        <p class="comm-collage__blurb">Between Downtown Dubai and the desert, family homes
-                                            sit among parks,
-                                            schools and an 18-hole championship golf course, with Dubai Hills Mall close at
-                                            hand. Here, the
-                                            landscape is the defining landmark.</p>
+                                        <p class="comm-collage__eyebrow">The Hanudharaa Dholera</p>
+                                        <h3 class="comm-collage__name">The Hanudharaa — Freehold Residential Plots, Kotda,
+                                            Dholera Smart City</h3>
+                                        <p class="comm-collage__blurb">The Hanudharaa is a gated plots township offering
+                                            residential plots in Dholera Smart City, located in Kotda village along the
+                                            Ahmedabad–Bhavnagar Highway. Positioned on the outer edge of the Dholera Special
+                                            Investment Region (SIR), this township gives buyers direct access to one of
+                                            India's most infrastructure-backed land investment corridors, backed by
+                                            confirmed semiconductor investment from Tata Electronics, an operational
+                                            six-lane expressway, and an upcoming international airport approximately 45
+                                            minutes away.</p>
                                         <div class="comm-collage__actions"><a data-testid="home-collage-item-link"
-                                                class="comm-collage__more"
-                                                href="https://www.emaar.com/en/our-communities/dubai-hills-estate"><span
-                                                    class="comm-collage__more-line" aria-hidden="true"></span>Discover
+                                                class="comm-collage__more" href="#"><span class="comm-collage__more-line"
+                                                    aria-hidden="true"></span>Discover
                                                 More</a></div>
                                     </div>
                                 </article>
@@ -1343,23 +1347,22 @@
                                         </div>
                                     </div>
                                     <div class="comm-collage__panel">
-                                        <p class="comm-collage__eyebrow">Mansion Living</p>
-                                        <h3 class="comm-collage__name">The Oasis By Emaar</h3>
-                                        <p class="comm-collage__blurb">Private villas and mansions are set among still
-                                            lagoons, landscaped
-                                            groves and shaded walkways. Generous plots and low-density planning offer space
-                                            and privacy away
-                                            from the city’s busier districts.</p>
+                                        <p class="comm-collage__eyebrow">Galactic City Greater Noida</p>
+                                        <h3 class="comm-collage__name">Galactic City — Where Business Meets the Future</h3>
+                                        <p class="comm-collage__blurb">Situated at Plot No. 6, Noida–Greater Noida Road,
+                                            Knowledge Park V, Tusiana Village, Greater Noida, Uttar Pradesh – 201306,
+                                            Galactic City occupies a prime position on a 130-metre-wide highway. The project
+                                            encompasses 20 acres of meticulously planned commercial and IT space, making it
+                                            one of the most ambitious mixed-use developments in this part of NCR.</p>
                                         <div class="comm-collage__actions"><a data-testid="home-collage-item-link"
-                                                class="comm-collage__more"
-                                                href="https://www.emaar.com/en/our-communities/the-oasis"><span
-                                                    class="comm-collage__more-line" aria-hidden="true"></span>Discover
+                                                class="comm-collage__more" href="# "><span class="comm-collage__more-line"
+                                                    aria-hidden="true"></span>Discover
                                                 More</a></div>
                                     </div>
                                 </article>
                             </div>
                             <div class="comm-collage__foot"><a data-testid="home-collage-all-link" class="comm-collage__all"
-                                    href="https://www.emaar.com/en/our-communities">View All Communities</a></div>
+                                    href="#">View All Projects</a></div>
                         </div>
                         <div data-testid="home-collage-rail" class="comm-collage__rail" data-collage-rail="true"
                             aria-label="Communities"><button data-testid="home-collage-dot" type="button"
@@ -1377,7 +1380,7 @@
                     <section data-testid="home-dest-intro" class="dest-mosaic__intro" data-dest-intro="true"
                         aria-labelledby="dest-intro-heading" style="--rise: 0.0000;">
                         <div class="dest-mosaic__copy">
-                            <p class="dest-mosaic__kicker">Emaar Properties</p>
+                            <p class="dest-mosaic__kicker">Sumiramsairealtors Properties</p>
                             <h2 data-testid="home-dest-intro-heading" class="dest-mosaic__heading" id="dest-intro-heading"
                                 data-choreo="true" data-choreo-ready="1" aria-label="More than A Destination"
                                 style="--scene: 0.0000;">
@@ -1404,13 +1407,13 @@
                                         style="--i: 18.0000;">o</span><span class="choreo-char"
                                         style="--i: 19.0000;">n</span></span>
                             </h2><span class="dest-mosaic__rule" aria-hidden="true"></span>
-                            <p class="dest-mosaic__lede">Emaar creates destinations people return to, defined as much by the
+                            <p class="dest-mosaic__lede">Sumiramsairealtors creates destinations people return to, defined
+                                as much by the
                                 experiences
                                 they offer as by the landmarks within them.</p><a data-testid="home-dest-intro-cue"
-                                class="fold-cue dest-mosaic__cue" href="https://www.emaar.com/en#destinations"
-                                data-fold-cue="true"><span class="fold-cue__label">Scroll to explore</span><span
-                                    class="fold-cue__track" aria-hidden="true"><span
-                                        class="fold-cue__trace"></span></span></a>
+                                class="fold-cue dest-mosaic__cue" href="#" data-fold-cue="true"><span
+                                    class="fold-cue__label">Scroll to explore</span><span class="fold-cue__track"
+                                    aria-hidden="true"><span class="fold-cue__trace"></span></span></a>
                         </div>
                     </section>
                     <section data-testid="home-dest-mosaic" id="destinations" class="dest-mosaic dest-mosaic--cover"
@@ -1428,8 +1431,7 @@
                                                 src="./Leading Real Estate Property Developer in Dubai, UAE _ Emaar Properties_files/Hospitality.jpeg">
                                             <figcaption class="dest-mosaic__label">Emaar Hospitality</figcaption><a
                                                 data-testid="home-dest-mosaic-item-link" class="dest-mosaic__link"
-                                                aria-label="Emaar Hospitality"
-                                                href="https://www.emaar.com/en/other-emaar-businesses/emaar-hospitality"></a>
+                                                aria-label="Emaar Hospitality" href="#"></a>
                                         </figure>
                                         <figure data-testid="home-dest-mosaic-item"
                                             class="dest-mosaic__tile dest-mosaic__tile--b"><img alt="Emaar Malls"
@@ -1439,8 +1441,7 @@
                                                 src="./Leading Real Estate Property Developer in Dubai, UAE _ Emaar Properties_files/Emaar-Malls.jpeg">
                                             <figcaption class="dest-mosaic__label">Emaar Malls</figcaption><a
                                                 data-testid="home-dest-mosaic-item-link" class="dest-mosaic__link"
-                                                aria-label="Emaar Malls"
-                                                href="https://www.emaar.com/en/other-emaar-businesses/emaar-malls"></a>
+                                                aria-label="Emaar Malls" href="#"></a>
                                         </figure>
                                         <div class="dest-mosaic__slot" data-dest-slot="true"></div>
                                         <figure data-testid="home-dest-mosaic-item"
@@ -1451,8 +1452,7 @@
                                                 src="./Leading Real Estate Property Developer in Dubai, UAE _ Emaar Properties_files/deck_e_properties_6d02cfcbeb.jpeg">
                                             <figcaption class="dest-mosaic__label">Emaar Properties</figcaption><a
                                                 data-testid="home-dest-mosaic-item-link" class="dest-mosaic__link"
-                                                aria-label="Emaar Properties"
-                                                href="https://www.emaar.com/en/about-emaar"></a>
+                                                aria-label="Emaar Properties" href="#"></a>
                                         </figure>
                                         <figure data-testid="home-dest-mosaic-item"
                                             class="dest-mosaic__tile dest-mosaic__tile--d"><img alt="Emaar Entertainment"
@@ -1462,15 +1462,25 @@
                                                 src="./Leading Real Estate Property Developer in Dubai, UAE _ Emaar Properties_files/deck_e_entertainment_433ce7ef39.jpeg">
                                             <figcaption class="dest-mosaic__label">Emaar Entertainment</figcaption><a
                                                 data-testid="home-dest-mosaic-item-link" class="dest-mosaic__link"
-                                                aria-label="Emaar Entertainment"
-                                                href="https://www.emaar.com/en/other-emaar-businesses/emaar-entertainment"></a>
+                                                aria-label="Emaar Entertainment" href="#"></a>
                                         </figure>
                                     </div>
-                                    <figure class="dest-mosaic__video"><video muted="" loop="" playsinline="" preload="none"
-                                            data-poster="/cms-media/uploads/dest-center-poster.webp"
-                                            aria-label="Emaar brand film 2026" data-dest-video="true"
-                                            data-video-src="/cms-media/uploads/emaar_brand_2026_web_dad223430b.mp4"></video>
+
+                                    <figure class="dest-mosaic__video">
+
+                                        <video class="dest-mosaic__video-element" muted loop autoplay playsinline
+                                            preload="auto" poster="{{ asset('assets/frontend/images/abc.png') }}"
+                                            aria-label="Emaar brand film 2026">
+
+                                            <source
+                                                src="{{ asset('assets/frontend/videos/emaar_brand_2026_web_dad223430b.mp4') }}"
+                                                type="video/mp4">
+
+
+                                        </video>
+
                                     </figure>
+
                                 </div>
                             </div>
                         </div>

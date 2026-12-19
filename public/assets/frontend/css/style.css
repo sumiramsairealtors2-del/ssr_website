@@ -11,13 +11,6 @@
     object-fit: contain;
 }
 
-.site-header [data-testid="site-header-nav"] > a,
-.site-header [data-header-actions] > a,
-.site-header [data-testid="lang-switch-trigger"],
-[data-mobile-dock] [data-nav-key] .-CPSAa_label {
-    font-size: 10px;
-}
-
 /* ... Abouts founder start ............*/
 .AEBIJa_ab-founders {
     display: flex;
@@ -77,3 +70,261 @@
     }
 }
 /* ... Abouts founder end ............*/
+/* ... home image right or left side text start ............*/
+
+/* =====================================
+   COMMUNITY COLLAGE SECTION
+===================================== */
+
+.comm-collage {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.comm-collage__shell {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.comm-collage__blocks {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+
+.comm-collage__block {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    align-items: center;
+    gap: 55px;
+    width: 100%;
+    position: relative;
+}
+
+.comm-collage__block--flip {
+    grid-template-columns: 0.8fr 1fr;
+}
+
+.comm-collage__block--flip .comm-collage__stage {
+    order: 2;
+}
+
+.comm-collage__block--flip .comm-collage__panel {
+    order: 1;
+}
+
+/* Image collage */
+
+.comm-collage__stage {
+    width: 100%;
+    min-width: 0;
+}
+
+.comm-collage__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 200px 200px;
+    gap: 12px;
+    width: 100%;
+}
+
+.comm-collage__tile {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+    border-radius: 8px;
+}
+
+.comm-collage__tile img,
+.comm-collage__tile video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.comm-collage__tile--a {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.comm-collage__tile--b {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.comm-collage__tile--c {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.comm-collage__tile--video {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+/* =====================================
+   TEXT CONTENT - MAIN FIX
+===================================== */
+
+.comm-collage__panel {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+
+    color: #222;
+    z-index: 5;
+    overflow: visible;
+
+    padding: 25px 10px;
+}
+
+.comm-collage__eyebrow {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    color: #9b8056;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    margin: 0 0 15px;
+}
+
+.comm-collage__name {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    color: #171717 !important;
+    font-size: clamp(28px, 3vw, 45px);
+    line-height: 1.2;
+    font-weight: 600;
+
+    margin: 0 0 20px;
+}
+
+.comm-collage__blurb {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    color: #555 !important;
+    font-size: 16px;
+    line-height: 1.8;
+    font-weight: 400;
+
+    margin: 0 0 25px;
+    max-width: 550px;
+}
+
+.comm-collage__actions {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    margin-top: 20px;
+}
+
+.comm-collage__more {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #171717 !important;
+    text-decoration: none !important;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.comm-collage__more-line {
+    display: inline-block;
+    width: 35px;
+    height: 1px;
+    background: #171717;
+}
+
+/* Footer */
+
+.comm-collage__foot {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.comm-collage__all {
+    color: #171717;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Video controls */
+
+.comm-collage__ctrl {
+    position: absolute;
+    z-index: 3;
+    cursor: pointer;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .comm-collage__block,
+    .comm-collage__block--flip {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .comm-collage__block--flip .comm-collage__stage,
+    .comm-collage__block--flip .comm-collage__panel {
+        order: unset;
+    }
+
+    .comm-collage__panel {
+        padding: 20px 5px;
+    }
+
+    .comm-collage__name {
+        font-size: 30px;
+    }
+
+    .comm-collage__blurb {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .comm-collage__shell {
+        padding: 25px 15px;
+    }
+
+    .comm-collage__grid {
+        grid-template-rows: 140px 140px;
+        gap: 8px;
+    }
+
+    .comm-collage__name {
+        font-size: 26px;
+    }
+
+    .comm-collage__panel {
+        padding: 15px 0;
+    }
+}
+
+/* ... home image right or left side text  end ............*/
