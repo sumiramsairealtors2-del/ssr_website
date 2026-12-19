@@ -11,6 +11,13 @@
     object-fit: contain;
 }
 
+.site-header [data-testid="site-header-nav"] > a,
+.site-header [data-header-actions] > a,
+.site-header [data-testid="lang-switch-trigger"],
+[data-mobile-dock] [data-nav-key] .-CPSAa_label {
+    font-size: 10px;
+}
+
 /* ... Abouts founder start ............*/
 .AEBIJa_ab-founders {
     display: flex;

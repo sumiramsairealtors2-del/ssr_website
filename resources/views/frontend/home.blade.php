@@ -2,6 +2,10 @@
 
 @section('title', 'Home | Sumiram Sai Realtors')
 
+@push('frontend-head')
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/home-hero.css') }}">
+@endpush
+
 @section('content')
 
 <section class="home-section">
@@ -377,7 +381,7 @@
         </svg>
         <div data-testid="home-page" class="page" data-page="true" data-discover-v3-bound="">
             <section data-testid="home-hero" id="top" class="hero-shutter is-shutter" aria-label="Property search"
-                style="position: sticky; top: 0px; z-index: 10; --cover: 0.625; transform: translate3d(0px, -100.3px, 0px); visibility: hidden;">
+                style="position: sticky; top: 0px; z-index: 10;">
                 <h1 data-testid="home-hero-title" class="sr-only">Emaar</h1>
                 <div class="hero-shutter__scene">
                     <div class="hero-shutter__layer hero-shutter__layer--video"
@@ -412,10 +416,11 @@
                             loop
                             playsinline
                             preload="auto"
+                            poster="{{ asset('assets/frontend/images/banner-poster.jpg') }}"
                             aria-hidden="true">
 
                             <source
-                                src="{{ asset('assets/frontend/videos/banner.mp4') }}"
+                                src="{{ asset('assets/frontend/videos/bannerc164.mp4') }}"
                                 type="video/mp4">
 
                         </video>
@@ -524,6 +529,7 @@
                         </div>
                     </div>
                 </div>
+                <script async src="{{ asset('assets/frontend/js/home-hero.js') }}"></script>
             </section>
             <section data-testid="home-launch" id="launching"
                 class="launch-scroll launch-scroll--cover launch-scroll--flip is-shutter is-open" aria-label="Launching"
@@ -749,6 +755,7 @@
                     </div><span class="more-launches__rule" aria-hidden="true"></span>
                 </div>
                 <div class="more-launches__rail">
+                    <p class="more-launches__say" data-hero-search-results role="status" hidden></p>
                     <ul data-testid="home-more-launches-list" class="more-launches__track" id="more-launches-track"
                         data-launches-track="true" tabindex="0" aria-label="More new launches">
                         <li data-testid="home-more-launches-item" class="more-launches__card" style="--delay:0">
