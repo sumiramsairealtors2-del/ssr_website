@@ -326,5 +326,68 @@
         padding: 15px 0;
     }
 }
-
 /* ... home image right or left side text  end ............*/
+/* ... home More than A Destination  start ............*/
+.dest-mosaic {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.dest-mosaic__track {
+    width: 100%;
+    position: relative;
+}
+
+.dest-mosaic__pin {
+    position: relative;
+    width: 100%;
+}
+
+.dest-mosaic__scene {
+    position: relative;
+    width: 100%;
+    min-height: 700px;
+    overflow: hidden;
+}
+
+.dest-mosaic__grid {
+    position: relative;
+    width: 100%;
+    height: 700px;
+}
+
+.dest-mosaic__tile {
+    position: absolute;
+    overflow: hidden;
+    margin: 0;
+}
+
+.dest-mosaic__tile img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.dest-mosaic__video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    margin: 0;
+    overflow: hidden;
+}
+
+.dest-mosaic__video-element {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.dest-mosaic__grid {
+    z-index: 1;
+}
+/* ... home More than A Destination  end ............*/

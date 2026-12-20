@@ -1426,9 +1426,7 @@
                                         <figure data-testid="home-dest-mosaic-item"
                                             class="dest-mosaic__tile dest-mosaic__tile--a"><img alt="Emaar Hospitality"
                                                 loading="lazy" width="1201" height="1201" decoding="async" data-nimg="1"
-                                                style="color:transparent" sizes="(max-aspect-ratio: 9/10) 53vw, 18vw"
-                                                srcset="/_next/image?url=%2Fcms-media%2Fuploads%2FHospitality.webp&amp;w=128&amp;q=75 128w, /_next/image?url=%2Fcms-media%2Fuploads%2FHospitality.webp&amp;w=256&amp;q=75 256w, /_next/image?url=%2Fcms-media%2Fuploads%2FHospitality.webp&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fcms-media%2Fuploads%2FHospitality.webp&amp;w=512&amp;q=75 512w, /_next/image?url=%2Fcms-media%2Fuploads%2FHospitality.webp&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fcms-media%2Fuploads%2FHospitality.webp&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fcms-media%2Fuploads%2FHospitality.webp&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fcms-media%2Fuploads%2FHospitality.webp&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fcms-media%2Fuploads%2FHospitality.webp&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fcms-media%2Fuploads%2FHospitality.webp&amp;w=1600&amp;q=75 1600w, /_next/image?url=%2Fcms-media%2Fuploads%2FHospitality.webp&amp;w=2560&amp;q=75 2560w"
-                                                src="./Leading Real Estate Property Developer in Dubai, UAE _ Emaar Properties_files/Hospitality.jpeg">
+                                                src="{{ asset('assets/frontend/images/destinations/Hospitality.jpeg') }}">
                                             <figcaption class="dest-mosaic__label">Emaar Hospitality</figcaption><a
                                                 data-testid="home-dest-mosaic-item-link" class="dest-mosaic__link"
                                                 aria-label="Emaar Hospitality" href="#"></a>
@@ -1436,9 +1434,7 @@
                                         <figure data-testid="home-dest-mosaic-item"
                                             class="dest-mosaic__tile dest-mosaic__tile--b"><img alt="Emaar Malls"
                                                 loading="lazy" width="1201" height="1201" decoding="async" data-nimg="1"
-                                                style="color:transparent" sizes="(max-aspect-ratio: 9/10) 53vw, 18vw"
-                                                srcset="/_next/image?url=%2Fcms-media%2Fuploads%2FEmaar-Malls.webp&amp;w=128&amp;q=75 128w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar-Malls.webp&amp;w=256&amp;q=75 256w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar-Malls.webp&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar-Malls.webp&amp;w=512&amp;q=75 512w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar-Malls.webp&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar-Malls.webp&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar-Malls.webp&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar-Malls.webp&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar-Malls.webp&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar-Malls.webp&amp;w=1600&amp;q=75 1600w, /_next/image?url=%2Fcms-media%2Fuploads%2FEmaar-Malls.webp&amp;w=2560&amp;q=75 2560w"
-                                                src="./Leading Real Estate Property Developer in Dubai, UAE _ Emaar Properties_files/Emaar-Malls.jpeg">
+                                                src="{{ asset('assets/frontend/images/destinations/Emaar-Malls.jpeg') }}">
                                             <figcaption class="dest-mosaic__label">Emaar Malls</figcaption><a
                                                 data-testid="home-dest-mosaic-item-link" class="dest-mosaic__link"
                                                 aria-label="Emaar Malls" href="#"></a>
@@ -1447,9 +1443,7 @@
                                         <figure data-testid="home-dest-mosaic-item"
                                             class="dest-mosaic__tile dest-mosaic__tile--c"><img alt="Emaar Properties"
                                                 loading="lazy" width="1200" height="1600" decoding="async" data-nimg="1"
-                                                style="color:transparent" sizes="(max-aspect-ratio: 9/10) 53vw, 18vw"
-                                                srcset="/_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_properties_6d02cfcbeb.jpg&amp;w=128&amp;q=75 128w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_properties_6d02cfcbeb.jpg&amp;w=256&amp;q=75 256w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_properties_6d02cfcbeb.jpg&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_properties_6d02cfcbeb.jpg&amp;w=512&amp;q=75 512w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_properties_6d02cfcbeb.jpg&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_properties_6d02cfcbeb.jpg&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_properties_6d02cfcbeb.jpg&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_properties_6d02cfcbeb.jpg&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_properties_6d02cfcbeb.jpg&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_properties_6d02cfcbeb.jpg&amp;w=1600&amp;q=75 1600w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_properties_6d02cfcbeb.jpg&amp;w=2560&amp;q=75 2560w"
-                                                src="./Leading Real Estate Property Developer in Dubai, UAE _ Emaar Properties_files/deck_e_properties_6d02cfcbeb.jpeg">
+                                                src="{{ asset('assets/frontend/images/destinations/deck_e_properties_6d02cfcbeb.jpeg') }}">
                                             <figcaption class="dest-mosaic__label">Emaar Properties</figcaption><a
                                                 data-testid="home-dest-mosaic-item-link" class="dest-mosaic__link"
                                                 aria-label="Emaar Properties" href="#"></a>
@@ -1457,9 +1451,7 @@
                                         <figure data-testid="home-dest-mosaic-item"
                                             class="dest-mosaic__tile dest-mosaic__tile--d"><img alt="Emaar Entertainment"
                                                 loading="lazy" width="1200" height="1800" decoding="async" data-nimg="1"
-                                                style="color:transparent" sizes="(max-aspect-ratio: 9/10) 53vw, 18vw"
-                                                srcset="/_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_entertainment_433ce7ef39.jpg&amp;w=128&amp;q=75 128w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_entertainment_433ce7ef39.jpg&amp;w=256&amp;q=75 256w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_entertainment_433ce7ef39.jpg&amp;w=384&amp;q=75 384w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_entertainment_433ce7ef39.jpg&amp;w=512&amp;q=75 512w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_entertainment_433ce7ef39.jpg&amp;w=640&amp;q=75 640w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_entertainment_433ce7ef39.jpg&amp;w=750&amp;q=75 750w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_entertainment_433ce7ef39.jpg&amp;w=828&amp;q=75 828w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_entertainment_433ce7ef39.jpg&amp;w=1080&amp;q=75 1080w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_entertainment_433ce7ef39.jpg&amp;w=1200&amp;q=75 1200w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_entertainment_433ce7ef39.jpg&amp;w=1600&amp;q=75 1600w, /_next/image?url=%2Fcms-media%2Fuploads%2Fdeck_e_entertainment_433ce7ef39.jpg&amp;w=2560&amp;q=75 2560w"
-                                                src="./Leading Real Estate Property Developer in Dubai, UAE _ Emaar Properties_files/deck_e_entertainment_433ce7ef39.jpeg">
+                                                src="{{ asset('assets/frontend/images/destinations/deck_e_entertainment_433ce7ef39.jpeg') }}">
                                             <figcaption class="dest-mosaic__label">Emaar Entertainment</figcaption><a
                                                 data-testid="home-dest-mosaic-item-link" class="dest-mosaic__link"
                                                 aria-label="Emaar Entertainment" href="#"></a>
@@ -1468,7 +1460,7 @@
 
                                     <figure class="dest-mosaic__video">
 
-                                        <video class="dest-mosaic__video-element" muted loop autoplay playsinline
+                                        <video class="dest-mosaic__video-element" data-dest-video muted loop autoplay playsinline
                                             preload="auto" poster="{{ asset('assets/frontend/images/abc.png') }}"
                                             aria-label="Emaar brand film 2026">
                                             <source
@@ -1482,7 +1474,7 @@
                             </div>
                         </div>
                     </section>
-                </div>
+                </div> 
                 <section data-testid="home-legacy-vision" id="legacy" class="legacy-vision is-shutter"
                     aria-label="A legacy built on vision" data-legacy="true"
                     style="--scene: 0.0000; position: sticky; top: 0px; z-index: 15; --enter: 0.000; --cover: 0.000;">
@@ -1491,8 +1483,8 @@
                             <div class="legacy-vision__inner">
                                 <h2 data-testid="home-legacy-vision-heading" class="legacy-vision__heading"
                                     data-choreo="true" data-legacy-rise="true" style="--i: 0; --scene: 0.0000;"
-                                    data-choreo-ready="1" aria-label="A Legacy Built on Vision"><span class="choreo-word"
-                                        aria-hidden="true"><span class="choreo-char" style="--i: 0.0000;">A</span></span>
+                                    data-choreo-ready="1" aria-label="A Legacy Built on Vision"><span class="choreo-word" 
+                                         aria-hidden="true"><span class="choreo-char" style="--i: 0.0000;">A</span></span>
                                     <span class="choreo-word" aria-hidden="true"><span class="choreo-char"
                                             style="--i: 1.0000;">L</span><span class="choreo-char"
                                             style="--i: 2.0000;">e</span><span class="choreo-char"
