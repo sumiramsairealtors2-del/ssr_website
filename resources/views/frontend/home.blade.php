@@ -15,7 +15,8 @@
             class="mIo1JG_megaRoot pointer-events-none fixed inset-0 z-[calc(var(--z-header)-1)]" data-skin="home">
             <div data-testid="site-header-mega-scrim"
                 class="mIo1JG_scrim pointer-events-auto absolute bottom-0 start-0 end-0 top-[var(--em-header-height)] bg-[rgba(var(--em-rgb-veil),0.42)]"
-                aria-hidden="true"></div>
+                aria-hidden="true">
+            </div>
             <div data-testid="site-header-mega-panel" role="region" aria-label="New Launches" data-mega-panel="launches"
                 hidden=""
                 class="mIo1JG_panel pointer-events-auto absolute start-0 end-0 top-[var(--em-header-height)] border-b border-[rgba(var(--em-rgb-sand),0.18)] bg-[rgba(16,15,13,0.93)] text-ink-on-inverse shadow-modal backdrop-blur-[28px] backdrop-saturate-[1.25]">
@@ -634,8 +635,8 @@
                                     <h3 class="launch-scroll__name">The Hanudharaa Dholera</h3>
                                     <p class="launch-scroll__place">Kotda, Dholera, Gujarat</p>
                                     <!-- <p class="launch-scroll__homes">Apartments &amp; Townhouses<i
-                                                                aria-hidden="true">/</i>1–3
-                                                            bedrooms</p> -->
+                                                                        aria-hidden="true">/</i>1–3
+                                                                    bedrooms</p> -->
                                     <dl class="launch-scroll__facts">
                                         <div>
                                             <dt>From</dt>
@@ -657,39 +658,39 @@
                             </div>
                         </article>
                         <!-- <article class="launch-scroll__panel" data-launch-panel="true" data-testid="home-launch-item"
-                                                style="--copy-rise: 0.0000; --panel-in: 0.0000;">
-                                                <div class="launch-scroll__frame" style="--grad-end: 116px;">
-                                                    <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
-                                                            aria-label="Fior 1 residences film" data-launch-video="true"
-                                                            data-video-src="/cms-media/uploads/fior_7b9b5f5487.mp4"
-                                                            poster="/cms-media/uploads/fior_poster_800_a938a66a97.webp"></video></div>
-                                                    <div class="launch-scroll__scrim"></div>
-                                                    <div class="launch-scroll__copy">
-                                                        <p class="launch-scroll__index">03 / 03</p>
-                                                        <h3 class="launch-scroll__name">Fior 1</h3>
-                                                        <p class="launch-scroll__place">Rashid Yachts &amp; Marina</p>
-                                                        <p class="launch-scroll__homes">Apartments<i aria-hidden="true">/</i>1–3 bedrooms</p>
-                                                        <dl class="launch-scroll__facts">
-                                                            <div>
-                                                                <dt>From</dt>
-                                                                <dd class="launch-scroll__price">AED 2.2M</dd>
+                                                        style="--copy-rise: 0.0000; --panel-in: 0.0000;">
+                                                        <div class="launch-scroll__frame" style="--grad-end: 116px;">
+                                                            <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
+                                                                    aria-label="Fior 1 residences film" data-launch-video="true"
+                                                                    data-video-src="/cms-media/uploads/fior_7b9b5f5487.mp4"
+                                                                    poster="/cms-media/uploads/fior_poster_800_a938a66a97.webp"></video></div>
+                                                            <div class="launch-scroll__scrim"></div>
+                                                            <div class="launch-scroll__copy">
+                                                                <p class="launch-scroll__index">03 / 03</p>
+                                                                <h3 class="launch-scroll__name">Fior 1</h3>
+                                                                <p class="launch-scroll__place">Rashid Yachts &amp; Marina</p>
+                                                                <p class="launch-scroll__homes">Apartments<i aria-hidden="true">/</i>1–3 bedrooms</p>
+                                                                <dl class="launch-scroll__facts">
+                                                                    <div>
+                                                                        <dt>From</dt>
+                                                                        <dd class="launch-scroll__price">AED 2.2M</dd>
+                                                                    </div>
+                                                                </dl>
+                                                                <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
+                                                                        data-testid="home-launch-explore-link"
+                                                                        class="launch-scroll__act launch-scroll__act--explore"
+                                                                        href="https://www.emaar.com/en/properties/fior-1-at-rashid-yachts-and-marina"><span
+                                                                            class="launch-scroll__act-l">Explore<span class="visually-hidden">
+                                                                               Fior
+                                                                                1</span></span><span class="launch-scroll__act-a"
+                                                                            aria-hidden="true">→</span></a><button
+                                                                        data-testid="home-launch-register-trigger" type="button"
+                                                                        class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
+                                                                        data-project="Fior 1" fdprocessedid="wfb21">Register<span
+                                                                            class="visually-hidden"> in Fior 1</span></button></div>
                                                             </div>
-                                                        </dl>
-                                                        <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
-                                                                data-testid="home-launch-explore-link"
-                                                                class="launch-scroll__act launch-scroll__act--explore"
-                                                                href="https://www.emaar.com/en/properties/fior-1-at-rashid-yachts-and-marina"><span
-                                                                    class="launch-scroll__act-l">Explore<span class="visually-hidden">
-                                                                       Fior
-                                                                        1</span></span><span class="launch-scroll__act-a"
-                                                                    aria-hidden="true">→</span></a><button
-                                                                data-testid="home-launch-register-trigger" type="button"
-                                                                class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
-                                                                data-project="Fior 1" fdprocessedid="wfb21">Register<span
-                                                                    class="visually-hidden"> in Fior 1</span></button></div>
-                                                    </div>
-                                                </div>
-                                            </article> -->
+                                                        </div>
+                                                    </article> -->
                     </div>
                     <div class="launch-scroll__rail is-active" data-launch-rail="true" aria-hidden="true"><button
                             type="button" class="launch-scroll__dot" data-launch-dot="0" aria-label="Launch 1"
@@ -1419,8 +1420,8 @@
                     </section>
 
                     <!-- ==========================================
-             EMAAR DESTINATION MOSAIC SECTION
-        ========================================== -->
+                     EMAAR DESTINATION MOSAIC SECTION
+                ========================================== -->
 
 
                     <section id="destinations" class="dest-mosaic" data-dest-mosaic="true">
@@ -1526,8 +1527,8 @@
                                             style="--i: 19.0000;">n</span></span>
                                 </h2>
                                 <p class="legacy-vision__lede" data-legacy-rise="true" style="--i:1">Across residential,
-                                    commercial,
-                                     and etc, our portfolio brings together destinations and experiences
+                                    commercial
+                                    and etc, our portfolio brings together destinations and experiences
                                     created to stand the
                                     test of time.</p>
                                 <div class="legacy-vision__rule" data-legacy-rise="true" style="--i:2" aria-hidden="true">
@@ -1582,6 +1583,88 @@
                         </div>
                     </div>
                 </section>
+
+<section id="why-choose-us" class="wcu" data-wcu="true" aria-labelledby="wcu-heading">
+    <div class="wcu__container">
+
+        <!-- Heading -->
+        <header class="wcu__head">
+            <h2 id="wcu-heading" class="wcu__title" data-wcu-rise="true" style="--i:0">Why Choose Us as Your Real Estate Consultant</h2>
+            <p class="wcu__lede" data-wcu-rise="true" style="--i:1">Real estate decisions involve serious money — we make sure every step is clear, verified, and in your interest.</p>
+        </header>
+
+        <div class="wcu__grid">
+
+            <!-- Card 1 -->
+            <article class="wcu-card" data-wcu-rise="true" style="--i:0">
+                <div class="wcu-card__media">
+                    <img class="wcu-card__img wcu-card__img--default" src="{{ asset('image/awards/Luxury Property Sales.png') }}" alt="Property Sales Logo" title="Property Sales Logo" width="210" height="210">
+                    <img class="wcu-card__img wcu-card__img--hover" src="{{ asset('image/awards/golden/Luxury Property Sales.png') }}" alt="Property Sales Logo" title="Property Sales Logo" width="210" height="210">
+                </div>
+                <div class="wcu-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9.5L12 3l9 6.5V21H3V9.5z"/><path d="M9 21V12h6v9"/></svg></div>
+                <h3 class="wcu-card__title">Luxury Property Sales</h3>
+                <p class="wcu-card__desc">We work with serious buyers looking for premium residential flats and commercial properties across Noida's most in-demand sectors, as well as select locations in Gujarat and Uttarakhand. Every listing we present is independently verified for pricing, legal status, and builder credibility — so you are never walking into a transaction blind.</p>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="wcu-card" data-wcu-rise="true" style="--i:1">
+                <div class="wcu-card__media">
+                    <img class="wcu-card__img wcu-card__img--default" src="{{ asset('image/awards/InvestmentAdvisory.png') }}" alt="InvestmentAdvisory Logo" title="InvestmentAdvisory Logo" width="210" height="210">
+                    <img class="wcu-card__img wcu-card__img--hover" src="{{ asset('image/awards/golden/InvestmentAdvisory.png') }}" alt="InvestmentAdvisory Logo" title="InvestmentAdvisory Logo" width="210" height="210">
+                </div>
+                <div class="wcu-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 3"/></svg></div>
+                <h3 class="wcu-card__title">Investment Advisory</h3>
+                <p class="wcu-card__desc">Finding a property is straightforward. Finding one that genuinely delivers returns is not. Our investment advisory focuses on RERA-approved commercial and residential projects in Noida NCR, Gujarat, and Uttarakhand — where the location, developer track record, and demand fundamentals are strong, not just the brochure.</p>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="wcu-card" data-wcu-rise="true" style="--i:2">
+                <div class="wcu-card__media">
+                    <img class="wcu-card__img wcu-card__img--default" src="{{ asset('image/awards/MarketValuation.png') }}" alt="MarketValuationLogo" title="MarketValuationLogo" width="210" height="210">
+                    <img class="wcu-card__img wcu-card__img--hover" src="{{ asset('image/awards/golden/MarketValuation.png') }}" alt="MarketValuationLogo" title="MarketValuationLogo" width="210" height="210">
+                </div>
+                <div class="wcu-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="1"/><path d="M16 7V5a4 4 0 0 0-8 0v2"/></svg></div>
+                <h3 class="wcu-card__title">Market Valuation</h3>
+                <p class="wcu-card__desc">Before you buy any property in Noida, Gujarat, or Uttarakhand, you need to know what it is actually worth at the current market rate — not what the developer claims, and not an outdated estimate. We provide honest, ground-level valuations for retail shops, office spaces, flats, and plots based on current transaction data in the area.</p>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="wcu-card" data-wcu-rise="true" style="--i:0">
+                <div class="wcu-card__media">
+                    <img class="wcu-card__img wcu-card__img--default" src="{{ asset('image/awards/Dedicated Consultant.png') }}" alt="Dedicated Consultant Logo" title="Dedicated Consultant Logo" width="210" height="210">
+                    <img class="wcu-card__img wcu-card__img--hover" src="{{ asset('image/awards/golden/Dedicated Consultant.png') }}" alt="Dedicated Consultant Logo" title="Dedicated Consultant Logo" width="210" height="210">
+                </div>
+                <div class="wcu-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+                <h3 class="wcu-card__title">Dedicated Consultant</h3>
+                <p class="wcu-card__desc">From your first site visit to possession day, one consultant handles your case — not a rotating team. This means the person advising you already understands your budget, your timeline, and what matters most to you, without you having to repeat yourself at every meeting.</p>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="wcu-card" data-wcu-rise="true" style="--i:1">
+                <div class="wcu-card__media">
+                    <img class="wcu-card__img wcu-card__img--default" src="{{ asset('image/awards/Legal & Compliance.png') }}" alt="Legal &amp; Compliance Logo" title="Legal &amp; Compliance Logo" width="210" height="210">
+                    <img class="wcu-card__img wcu-card__img--hover" src="{{ asset('image/awards/golden/Legal & Compliance.png') }}" alt="Legal &amp; Compliance Logo" title="Legal &amp; Compliance Logo" width="210" height="210">
+                </div>
+                <div class="wcu-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 17H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5"/><path d="M17 21a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M21 21l-2-2"/></svg></div>
+                <h3 class="wcu-card__title">Legal &amp; Compliance</h3>
+                <p class="wcu-card__desc">Property transactions involve RERA registration checks, title verification, builder-buyer agreement review, and registry documentation — all of which carry real financial risk if handled carelessly. Our team manages every legal and compliance step for both residential and commercial transactions, keeping your deal clean and documented from start to finish.</p>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="wcu-card" data-wcu-rise="true" style="--i:2">
+                <div class="wcu-card__media">
+                    <img class="wcu-card__img wcu-card__img--default" src="{{ asset('image/awards/Commercial_Leasing.png') }}" alt="Commercial_Leasing Logo" title="Commercial_Leasing Logo" width="210" height="210">
+                    <img class="wcu-card__img wcu-card__img--hover" src="{{ asset('image/awards/golden/commercialleasing_hover.png') }}" alt="Commercial_Leasing Logo" title="Commercial_Leasing Logo" width="210" height="210">
+                </div>
+                <div class="wcu-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <h3 class="wcu-card__title">Commercial Leasing</h3>
+                <p class="wcu-card__desc">We help businesses and investors find reliable tenants for commercial shops, office spaces, and retail units across Noida NCR, Gujarat, and Uttarakhand. For residential properties, we match verified tenants with flats and apartments in key sectors. Every leasing assignment — commercial or residential — is handled with proper documentation, agreement drafting, and legal support from start to finish.</p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
                 <section data-testid="home-press" id="beyond" class="press-latest is-shutter"
                     aria-labelledby="press-latest-title"
                     style="position: sticky; top: 0px; z-index: 16; --enter: 0.000; --cover: 0.000; transform: translate3d(0px, 0px, 0px);">
@@ -1799,15 +1882,15 @@
                     style="--scene: 0.0000; z-index: 18; --enter: 0.000;">
                     <div class="converse__media" aria-hidden="true">
                         <div class="converse__stage"><video class="converse__video" muted="" loop="" playsinline=""
-                                preload="none" data-poster="/cms-media/uploads/address_downtown_800_131fc0dcc0.webp"
-                                data-video-src="/cms-media/uploads/converse_74b876e654.mp4"></video>
+                                preload="auto" data-poster="{{ asset('assets/frontend/images/abc.png') }}"
+                                data-video-src="{{ asset('assets/frontend/videos/converse_74b876e654.mp4') }}"></video>
                             <div class="converse__slide converse__slide--ais-active"
-                                data-bg="/cms-media/uploads/address_downtown_fb2ee073f9.webp"></div>
+                                data-bg="{{ asset('assets/frontend/images/abc.png') }}"></div>
                             <div class="converse__slide converse__slide--b"
-                                data-bg="/cms-media/uploads/skyline_5bd2900ed5.webp"></div>
+                                data-bg="{{ asset('assets/frontend/images/abc.png') }}"></div>
                             <div class="converse__slide converse__slide--c"
-                                data-bg="/cms-media/uploads/dch_01_b5ee6c31f9.webp"></div>
-                        </div>
+                                data-bg="{{ asset('assets/frontend/images/abc.png') }}"></div>
+                        </div>  
                         <div class="converse__wash"></div>
                     </div>
                     <div class="converse__inner">

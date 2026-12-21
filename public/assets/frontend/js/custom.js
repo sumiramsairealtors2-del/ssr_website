@@ -287,3 +287,118 @@
         init();
     }
 })();
+(function () {
+    'use strict';
+
+    function init() {
+        var root = document.querySelector('[data-wcu="true"]');
+        if (!root) return;
+
+        var items = root.querySelectorAll('[data-wcu-rise]');
+        if (!items.length) return;
+
+        function showAll() {
+            items.forEach(function (el) { el.classList.add('is-visible'); });
+        }
+
+        // No IntersectionObserver: leave everything visible
+        if (!('IntersectionObserver' in window)) {
+            showAll();
+            return;
+        }
+
+        root.classList.add('is-armed');
+
+        var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('is-visible');
+                io.unobserve(entry.target);
+            });
+        }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
+
+        items.forEach(function (el) { io.observe(el); });
+
+        // Fail-safe: reveal everything after 2.5s no matter what
+        setTimeout(showAll, 2500);
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+    } else {
+        init();
+    }
+})();
+(function () {
+  var section = document.getElementById('converse');
+  if (!section) return;
+
+  /* 1. Split heading into animated letters (replaces the hard-coded spans) */
+  var heading = section.querySelector('.converse__heading');
+  var text = heading.getAttribute('aria-label');
+  heading.textContent = '';
+  var i = 0;
+  text.split(' ').forEach(function (word, w, words) {
+    var wordEl = document.createElement('span');
+    wordEl.className = 'choreo-word';
+    wordEl.setAttribute('aria-hidden', 'true');
+    word.split('').forEach(function (ch) {
+      var c = document.createElement('span');
+      c.className = 'choreo-char';
+      c.style.setProperty('--i', i++);
+      c.textContent = ch;
+      wordEl.appendChild(c);
+    });
+    heading.appendChild(wordEl);
+    if (w < words.length - 1) heading.appendChild(document.createTextNode(' '));
+  });
+
+  /* 2. Lazy-load background images */
+  var slides = section.querySelectorAll('.converse__slide');
+  slides.forEach(function (s) {
+    s.style.backgroundImage = "url('" + s.dataset.bg + "')";
+  });
+
+  /* 3. Crossfade slides */
+  var current = 0;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (slides.length > 1 && !reduce) {
+    setInterval(function () {
+      slides[current].classList.remove('converse__slide--ais-active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('converse__slide--ais-active');
+    }, 5000);
+  }
+
+  /* 4. Video: load and play only when section is on screen */
+  var video = section.querySelector('.converse__video');
+  var videoLoaded = false;
+  function loadVideo() {
+    if (videoLoaded) return;
+    videoLoaded = true;
+    video.poster = video.dataset.poster;
+    video.src = video.dataset.videoSrc;
+    video.addEventListener('canplay', function () {
+      video.classList.add('is-playing');
+      video.play().catch(function () {});
+    }, { once: true });
+    video.load();
+  }
+
+  /* 5. Reveal text on scroll + trigger video loading */
+  var revealEls = section.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add('is-visible');
+          if (!reduce) loadVideo();
+        }
+      });
+    }, { threshold: 0.2 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+    loadVideo();
+  }
+})();
