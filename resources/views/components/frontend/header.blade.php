@@ -269,6 +269,7 @@
     <script src="{{ asset('assets/frontend/js/12p8z8mhq9jgo.js.download') }}"></script>
     <script src="{{ asset('assets/frontend/js/2z2-0w3aa1721.js.download') }}"></script>
     <script src="{{ asset('assets/frontend/js/1ibu5w_gga4p_.js.download') }}"></script>
+    <script src="{{ asset('assets/frontend/js/custom.js') }}"></script>
 </head>
 
 <body class="Q1ZeMW_variable antialiased addr-search-page min-h-full flex flex-col font-sans">

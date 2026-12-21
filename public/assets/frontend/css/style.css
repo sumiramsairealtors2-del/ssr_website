@@ -328,66 +328,351 @@
 }
 /* ... home image right or left side text  end ............*/
 /* ... home More than A Destination  start ............*/
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+
 .dest-mosaic {
+    --dm-gap: 8px;
+    --dm-side: clamp(220px, 16.3vw, 330px);
+    --dm-pad-top: 24px;
+    --dm-pad-bottom: 62px;
+
     position: relative;
-    width: 100%;
-    overflow: hidden;
+    background: #000;
+    color: #fff;
 }
 
 .dest-mosaic__track {
-    width: 100%;
     position: relative;
+    height: 260vh;
 }
 
 .dest-mosaic__pin {
-    position: relative;
-    width: 100%;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow: hidden;
+    background: #000;
 }
 
 .dest-mosaic__scene {
     position: relative;
-    width: 100%;
-    min-height: 700px;
-    overflow: hidden;
-}
-
-.dest-mosaic__grid {
-    position: relative;
-    width: 100%;
-    height: 700px;
-}
-
-.dest-mosaic__tile {
-    position: absolute;
-    overflow: hidden;
-    margin: 0;
-}
-
-.dest-mosaic__tile img {
-    width: 100%;
     height: 100%;
-    display: block;
-    object-fit: cover;
+    padding: var(--dm-pad-top) var(--dm-gap) var(--dm-pad-bottom);
+    box-sizing: border-box;
 }
 
+/* ---------- CENTER VIDEO ----------
+   Default = final position (same as reference image).
+   JS only animates it when .is-ready is present. */
 .dest-mosaic__video {
     position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 0;
+    top: var(--dm-pad-top);
+    bottom: var(--dm-pad-bottom);
+    left: calc(var(--dm-gap) * 2 + var(--dm-side));
+    right: calc(var(--dm-gap) * 2 + var(--dm-side));
     margin: 0;
+    z-index: 1;
     overflow: hidden;
+    background: #000;
 }
 
 .dest-mosaic__video-element {
     width: 100%;
     height: 100%;
-    display: block;
     object-fit: cover;
+    display: block;
 }
 
+/* ---------- GRID ---------- */
 .dest-mosaic__grid {
-    z-index: 1;
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: grid;
+    grid-template-columns: var(--dm-side) minmax(0, 1fr) var(--dm-side);
+    grid-template-rows: 1fr 1fr;
+    gap: var(--dm-gap);
+    pointer-events: none;
+}
+
+.dest-mosaic__tile--a { grid-column: 1; grid-row: 1; }
+.dest-mosaic__tile--b { grid-column: 1; grid-row: 2; }
+.dest-mosaic__tile--c { grid-column: 3; grid-row: 1; }
+.dest-mosaic__tile--d { grid-column: 3; grid-row: 2; }
+
+.dest-mosaic__slot {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    position: relative;
+}
+
+.dest-mosaic__slot::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 1px;
+    background: rgba(255, 255, 255, .85);
+}
+
+/* ---------- TILES (visible by default) ---------- */
+.dest-mosaic__tile {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    background: #111;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Hidden only when the scroll animation is active */
+.dest-mosaic.is-ready .dest-mosaic__tile {
+    opacity: 0;
+    will-change: transform, opacity;
+}
+
+.dest-mosaic.is-ready .dest-mosaic__video {
+    will-change: left, top, width, height;
+}
+
+.dest-mosaic__tile img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .8s ease;
+}
+
+.dest-mosaic__tile:hover img {
+    transform: scale(1.05);
+}
+
+.dest-mosaic__tile::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, .65) 0%, rgba(0, 0, 0, 0) 45%);
+    pointer-events: none;
+}
+
+.dest-mosaic__label {
+    position: absolute;
+    left: 22px;
+    bottom: 22px;
+    z-index: 3;
+    font-family: 'Marcellus', Optima, Candara, 'Palatino Linotype', serif;
+    font-size: clamp(18px, 1.45vw, 27px);
+    line-height: 1.2;
+    letter-spacing: .01em;
+    color: #fff;
+}
+
+.dest-mosaic__label::before {
+    content: "";
+    display: block;
+    width: 34px;
+    height: 1px;
+    background: #fff;
+    margin-bottom: 14px;
+}
+
+/* ---------- TABLET / MOBILE ---------- */
+@media (max-width: 991px) {
+    .dest-mosaic__track { height: auto; }
+
+    .dest-mosaic__pin {
+        position: relative;
+        height: auto;
+        overflow: visible;
+    }
+
+    .dest-mosaic__scene {
+        height: auto;
+        padding: 16px var(--dm-gap);
+    }
+
+    .dest-mosaic__video {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        height: 56vw;
+        margin-bottom: var(--dm-gap);
+    }
+
+    .dest-mosaic__grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: none;
+        grid-auto-rows: 52vw;
+    }
+
+    .dest-mosaic__slot { display: none; }
+
+    .dest-mosaic__tile--a,
+    .dest-mosaic__tile--b,
+    .dest-mosaic__tile--c,
+    .dest-mosaic__tile--d {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .dest-mosaic__label { left: 14px; bottom: 14px; }
 }
 /* ... home More than A Destination  end ............*/
+/* ... home counter  start ............*/
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+
+.legacy-vision {
+    position: relative;
+    z-index: 15;
+    background: #000;
+    color: #fff;
+}
+
+.legacy-vision__track { position: relative; }
+
+.legacy-vision__pin {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 96px 24px;
+    box-sizing: border-box;
+}
+
+.legacy-vision__inner {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.legacy-vision__heading {
+    margin: 0 0 28px;
+    font-family: 'Marcellus', Optima, Candara, 'Palatino Linotype', serif;
+    font-weight: 400;
+    font-size: clamp(34px, 5vw, 76px);
+    line-height: 1.1;
+    letter-spacing: .01em;
+}
+
+.legacy-vision__lede {
+    max-width: 760px;
+    margin: 0 auto;
+    font-size: clamp(16px, 1.25vw, 20px);
+    line-height: 1.7;
+    color: rgba(255, 255, 255, .78);
+}
+
+.legacy-vision__rule {
+    width: 64px;
+    height: 1px;
+    margin: 48px auto;
+    background: rgba(255, 255, 255, .7);
+}
+
+.legacy-vision__stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+}
+
+.legacy-vision__stat { margin: 0; }
+
+.legacy-vision__stat dt { margin: 0; }
+
+.legacy-vision__stat dd {
+    margin: 12px 0 0;
+    font-size: clamp(13px, 1vw, 16px);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, .7);
+}
+
+/* ---------- Counter: ghost reserves width, live sits on top ---------- */
+.legacy-vision__num {
+    position: relative;
+    display: inline-block;
+    font-family: 'Marcellus', Optima, Candara, 'Palatino Linotype', serif;
+    font-size: clamp(40px, 4.6vw, 72px);
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+
+.legacy-vision__num-ghost {
+    visibility: hidden;
+    white-space: nowrap;
+}
+
+.legacy-vision__num-live {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* ---------- Heading letters ---------- */
+.choreo-word { display: inline-block; white-space: nowrap; }
+
+.choreo-char { display: inline-block; }
+
+/* ---------- Animations (only when JS armed them) ---------- */
+.legacy-vision.is-armed [data-legacy-rise] {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0);
+    transition: opacity .9s ease, transform .9s cubic-bezier(.22, .61, .36, 1);
+    transition-delay: calc(var(--i, 0) * 140ms);
+}
+
+.legacy-vision.is-armed.is-in [data-legacy-rise] {
+    opacity: 1;
+    transform: none;
+}
+
+.legacy-vision.is-armed .choreo-char {
+    opacity: 0;
+    transform: translate3d(0, .5em, 0);
+    transition: opacity .7s ease, transform .7s cubic-bezier(.22, .61, .36, 1);
+    transition-delay: calc(var(--i) * 28ms + 150ms);
+}
+
+.legacy-vision.is-armed.is-in .choreo-char {
+    opacity: 1;
+    transform: none;
+}
+
+/* the heading itself shouldn't fade as a block, only its letters */
+.legacy-vision.is-armed .legacy-vision__heading[data-choreo-ready] {
+    opacity: 1;
+    transform: none;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 991px) {
+    .legacy-vision__stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 44px;
+    }
+}
+
+@media (max-width: 575px) {
+    .legacy-vision__pin { padding: 72px 16px; }
+    .legacy-vision__rule { margin: 36px auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .legacy-vision.is-armed [data-legacy-rise],
+    .legacy-vision.is-armed .choreo-char {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+}
+/* ... home counter  end ............*/

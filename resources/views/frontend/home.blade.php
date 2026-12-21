@@ -4,6 +4,7 @@
 
 @push('frontend-head')
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/home-hero.css') }}">
+
 @endpush
 
 @section('content')
@@ -382,7 +383,7 @@
             <div data-testid="home-page" class="page" data-page="true" data-discover-v3-bound="">
                 <section data-testid="home-hero" id="top" class="hero-shutter is-shutter" aria-label="Property search"
                     style="position: sticky; top: 0px; z-index: 10;">
-                    
+
                     <div class="hero-shutter__scene">
                         <div class="hero-shutter__layer hero-shutter__layer--video" data-depth-scroll="1"
                             data-depth-mouse="12">
@@ -573,8 +574,8 @@
                                             each responding to the character, light and landscape of its setting. View every
                                             release, its
                                             location and starting price.</p><a data-testid="home-launch-cue"
-                                            class="fold-cue launch-scroll__cue" href="#"
-                                            data-fold-cue="true"><span class="fold-cue__label">Scroll to explore</span><span
+                                            class="fold-cue launch-scroll__cue" href="#" data-fold-cue="true"><span
+                                                class="fold-cue__label">Scroll to explore</span><span
                                                 class="fold-cue__track" aria-hidden="true"><span
                                                     class="fold-cue__trace"></span></span></a>
                                     </div>
@@ -633,8 +634,8 @@
                                     <h3 class="launch-scroll__name">The Hanudharaa Dholera</h3>
                                     <p class="launch-scroll__place">Kotda, Dholera, Gujarat</p>
                                     <!-- <p class="launch-scroll__homes">Apartments &amp; Townhouses<i
-                                                    aria-hidden="true">/</i>1–3
-                                                bedrooms</p> -->
+                                                                aria-hidden="true">/</i>1–3
+                                                            bedrooms</p> -->
                                     <dl class="launch-scroll__facts">
                                         <div>
                                             <dt>From</dt>
@@ -656,39 +657,39 @@
                             </div>
                         </article>
                         <!-- <article class="launch-scroll__panel" data-launch-panel="true" data-testid="home-launch-item"
-                                    style="--copy-rise: 0.0000; --panel-in: 0.0000;">
-                                    <div class="launch-scroll__frame" style="--grad-end: 116px;">
-                                        <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
-                                                aria-label="Fior 1 residences film" data-launch-video="true"
-                                                data-video-src="/cms-media/uploads/fior_7b9b5f5487.mp4"
-                                                poster="/cms-media/uploads/fior_poster_800_a938a66a97.webp"></video></div>
-                                        <div class="launch-scroll__scrim"></div>
-                                        <div class="launch-scroll__copy">
-                                            <p class="launch-scroll__index">03 / 03</p>
-                                            <h3 class="launch-scroll__name">Fior 1</h3>
-                                            <p class="launch-scroll__place">Rashid Yachts &amp; Marina</p>
-                                            <p class="launch-scroll__homes">Apartments<i aria-hidden="true">/</i>1–3 bedrooms</p>
-                                            <dl class="launch-scroll__facts">
-                                                <div>
-                                                    <dt>From</dt>
-                                                    <dd class="launch-scroll__price">AED 2.2M</dd>
+                                                style="--copy-rise: 0.0000; --panel-in: 0.0000;">
+                                                <div class="launch-scroll__frame" style="--grad-end: 116px;">
+                                                    <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
+                                                            aria-label="Fior 1 residences film" data-launch-video="true"
+                                                            data-video-src="/cms-media/uploads/fior_7b9b5f5487.mp4"
+                                                            poster="/cms-media/uploads/fior_poster_800_a938a66a97.webp"></video></div>
+                                                    <div class="launch-scroll__scrim"></div>
+                                                    <div class="launch-scroll__copy">
+                                                        <p class="launch-scroll__index">03 / 03</p>
+                                                        <h3 class="launch-scroll__name">Fior 1</h3>
+                                                        <p class="launch-scroll__place">Rashid Yachts &amp; Marina</p>
+                                                        <p class="launch-scroll__homes">Apartments<i aria-hidden="true">/</i>1–3 bedrooms</p>
+                                                        <dl class="launch-scroll__facts">
+                                                            <div>
+                                                                <dt>From</dt>
+                                                                <dd class="launch-scroll__price">AED 2.2M</dd>
+                                                            </div>
+                                                        </dl>
+                                                        <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
+                                                                data-testid="home-launch-explore-link"
+                                                                class="launch-scroll__act launch-scroll__act--explore"
+                                                                href="https://www.emaar.com/en/properties/fior-1-at-rashid-yachts-and-marina"><span
+                                                                    class="launch-scroll__act-l">Explore<span class="visually-hidden">
+                                                                       Fior
+                                                                        1</span></span><span class="launch-scroll__act-a"
+                                                                    aria-hidden="true">→</span></a><button
+                                                                data-testid="home-launch-register-trigger" type="button"
+                                                                class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
+                                                                data-project="Fior 1" fdprocessedid="wfb21">Register<span
+                                                                    class="visually-hidden"> in Fior 1</span></button></div>
+                                                    </div>
                                                 </div>
-                                            </dl>
-                                            <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
-                                                    data-testid="home-launch-explore-link"
-                                                    class="launch-scroll__act launch-scroll__act--explore"
-                                                    href="https://www.emaar.com/en/properties/fior-1-at-rashid-yachts-and-marina"><span
-                                                        class="launch-scroll__act-l">Explore<span class="visually-hidden">
-                                                           Fior
-                                                            1</span></span><span class="launch-scroll__act-a"
-                                                        aria-hidden="true">→</span></a><button
-                                                    data-testid="home-launch-register-trigger" type="button"
-                                                    class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
-                                                    data-project="Fior 1" fdprocessedid="wfb21">Register<span
-                                                        class="visually-hidden"> in Fior 1</span></button></div>
-                                        </div>
-                                    </div>
-                                </article> -->
+                                            </article> -->
                     </div>
                     <div class="launch-scroll__rail is-active" data-launch-rail="true" aria-hidden="true"><button
                             type="button" class="launch-scroll__dot" data-launch-dot="0" aria-label="Launch 1"
@@ -1416,65 +1417,82 @@
                                     aria-hidden="true"><span class="fold-cue__trace"></span></span></a>
                         </div>
                     </section>
-                    <section data-testid="home-dest-mosaic" id="destinations" class="dest-mosaic dest-mosaic--cover"
-                        data-dest-mosaic="true"
-                        style="--slot-t: 28.721; --slot-l: 17.723; --slot-w: 64.552; --slot-h: 42.162; --lock: -3339.44px; --p: 0.0000;">
+
+                    <!-- ==========================================
+             EMAAR DESTINATION MOSAIC SECTION
+        ========================================== -->
+
+
+                    <section id="destinations" class="dest-mosaic" data-dest-mosaic="true">
+
                         <div class="dest-mosaic__track">
                             <div class="dest-mosaic__pin">
+
                                 <div class="dest-mosaic__scene">
-                                    <div data-testid="home-dest-mosaic-list" class="dest-mosaic__grid">
-                                        <figure data-testid="home-dest-mosaic-item"
-                                            class="dest-mosaic__tile dest-mosaic__tile--a"><img alt="Emaar Hospitality"
-                                                loading="lazy" width="1201" height="1201" decoding="async" data-nimg="1"
-                                                src="{{ asset('assets/frontend/images/destinations/Hospitality.jpeg') }}">
-                                            <figcaption class="dest-mosaic__label">Emaar Hospitality</figcaption><a
-                                                data-testid="home-dest-mosaic-item-link" class="dest-mosaic__link"
-                                                aria-label="Emaar Hospitality" href="#"></a>
-                                        </figure>
-                                        <figure data-testid="home-dest-mosaic-item"
-                                            class="dest-mosaic__tile dest-mosaic__tile--b"><img alt="Emaar Malls"
-                                                loading="lazy" width="1201" height="1201" decoding="async" data-nimg="1"
-                                                src="{{ asset('assets/frontend/images/destinations/Emaar-Malls.jpeg') }}">
-                                            <figcaption class="dest-mosaic__label">Emaar Malls</figcaption><a
-                                                data-testid="home-dest-mosaic-item-link" class="dest-mosaic__link"
-                                                aria-label="Emaar Malls" href="#"></a>
-                                        </figure>
-                                        <div class="dest-mosaic__slot" data-dest-slot="true"></div>
-                                        <figure data-testid="home-dest-mosaic-item"
-                                            class="dest-mosaic__tile dest-mosaic__tile--c"><img alt="Emaar Properties"
-                                                loading="lazy" width="1200" height="1600" decoding="async" data-nimg="1"
-                                                src="{{ asset('assets/frontend/images/destinations/deck_e_properties_6d02cfcbeb.jpeg') }}">
-                                            <figcaption class="dest-mosaic__label">Emaar Properties</figcaption><a
-                                                data-testid="home-dest-mosaic-item-link" class="dest-mosaic__link"
-                                                aria-label="Emaar Properties" href="#"></a>
-                                        </figure>
-                                        <figure data-testid="home-dest-mosaic-item"
-                                            class="dest-mosaic__tile dest-mosaic__tile--d"><img alt="Emaar Entertainment"
-                                                loading="lazy" width="1200" height="1800" decoding="async" data-nimg="1"
-                                                src="{{ asset('assets/frontend/images/destinations/deck_e_entertainment_433ce7ef39.jpeg') }}">
-                                            <figcaption class="dest-mosaic__label">Emaar Entertainment</figcaption><a
-                                                data-testid="home-dest-mosaic-item-link" class="dest-mosaic__link"
-                                                aria-label="Emaar Entertainment" href="#"></a>
-                                        </figure>
-                                    </div>
 
+                                    <!-- CENTER VIDEO -->
                                     <figure class="dest-mosaic__video">
+                                        <video class="dest-mosaic__video-element" autoplay muted loop playsinline
+                                            webkit-playsinline preload="auto" disablepictureinpicture
+                                            poster="{{ asset('assets/frontend/images/abc.png') }}">
 
-                                        <video class="dest-mosaic__video-element" data-dest-video muted loop autoplay playsinline
-                                            preload="auto" poster="{{ asset('assets/frontend/images/abc.png') }}"
-                                            aria-label="Emaar brand film 2026">
                                             <source
                                                 src="{{ asset('assets/frontend/videos/emaar_brand_2026_web_dad223430b.mp4') }}"
                                                 type="video/mp4">
                                         </video>
-
                                     </figure>
 
+                                    <!-- IMAGE GRID -->
+                                    <div class="dest-mosaic__grid">
+
+                                        <!-- LEFT TOP -->
+                                        <figure class="dest-mosaic__tile dest-mosaic__tile--a">
+                                            <img src="{{ asset('assets/frontend/images/abc.png') }}"
+                                                alt="Emaar Hospitality">
+
+                                            <figcaption class="dest-mosaic__label">
+                                                Emaar Hospitality
+                                            </figcaption>
+                                        </figure>
+
+                                        <!-- LEFT BOTTOM -->
+                                        <figure class="dest-mosaic__tile dest-mosaic__tile--b">
+                                            <img src="{{ asset('assets/frontend/images/abc.png') }}" alt="Emaar Malls">
+
+                                            <figcaption class="dest-mosaic__label">
+                                                Emaar Malls
+                                            </figcaption>
+                                        </figure>
+
+                                        <!-- CENTER VIDEO SPACE -->
+                                        <div class="dest-mosaic__slot"></div>
+
+                                        <!-- RIGHT TOP -->
+                                        <figure class="dest-mosaic__tile dest-mosaic__tile--c">
+                                            <img src="{{ asset('assets/frontend/images/abc.png') }}" alt="Emaar Properties">
+
+                                            <figcaption class="dest-mosaic__label">
+                                                Emaar Properties
+                                            </figcaption>
+                                        </figure>
+
+                                        <!-- RIGHT BOTTOM -->
+                                        <figure class="dest-mosaic__tile dest-mosaic__tile--d">
+                                            <img src="{{ asset('assets/frontend/images/abc.png') }}"
+                                                alt="Emaar Entertainment">
+
+                                            <figcaption class="dest-mosaic__label">
+                                                Emaar Entertainment
+                                            </figcaption>
+                                        </figure>
+
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </section>
-                </div> 
+                    <!-- END EMAAR DESTINATION MOSAIC -->
+                </div>
                 <section data-testid="home-legacy-vision" id="legacy" class="legacy-vision is-shutter"
                     aria-label="A legacy built on vision" data-legacy="true"
                     style="--scene: 0.0000; position: sticky; top: 0px; z-index: 15; --enter: 0.000; --cover: 0.000;">
@@ -1483,8 +1501,8 @@
                             <div class="legacy-vision__inner">
                                 <h2 data-testid="home-legacy-vision-heading" class="legacy-vision__heading"
                                     data-choreo="true" data-legacy-rise="true" style="--i: 0; --scene: 0.0000;"
-                                    data-choreo-ready="1" aria-label="A Legacy Built on Vision"><span class="choreo-word" 
-                                         aria-hidden="true"><span class="choreo-char" style="--i: 0.0000;">A</span></span>
+                                    data-choreo-ready="1" aria-label="A Legacy Built on Vision"><span class="choreo-word"
+                                        aria-hidden="true"><span class="choreo-char" style="--i: 0.0000;">A</span></span>
                                     <span class="choreo-word" aria-hidden="true"><span class="choreo-char"
                                             style="--i: 1.0000;">L</span><span class="choreo-char"
                                             style="--i: 2.0000;">e</span><span class="choreo-char"
@@ -1509,7 +1527,7 @@
                                 </h2>
                                 <p class="legacy-vision__lede" data-legacy-rise="true" style="--i:1">Across residential,
                                     commercial,
-                                    hospitality and retail, our portfolio brings together destinations and experiences
+                                     and etc, our portfolio brings together destinations and experiences
                                     created to stand the
                                     test of time.</p>
                                 <div class="legacy-vision__rule" data-legacy-rise="true" style="--i:2" aria-hidden="true">
@@ -1517,33 +1535,47 @@
                                 <dl data-testid="home-legacy-vision-stat-list" class="legacy-vision__stats"
                                     data-legacy-rise="true" style="--i:3">
                                     <div data-testid="home-legacy-vision-stat-item" class="legacy-vision__stat">
-                                        <dt><span class="legacy-vision__num" data-count="8" data-decimals="0" data-prefix=""
-                                                data-suffix=""><span class="legacy-vision__num-ghost"
-                                                    aria-hidden="true">8</span><span
-                                                    class="legacy-vision__num-live">0</span></span></dt>
-                                        <dd>Countries</dd>
-                                    </div>
-                                    <div data-testid="home-legacy-vision-stat-item" class="legacy-vision__stat">
-                                        <dt><span class="legacy-vision__num" data-count="130900" data-group="1"
-                                                data-decimals="0" data-prefix="" data-suffix="+"><span
-                                                    class="legacy-vision__num-ghost" aria-hidden="true">130,900+</span><span
-                                                    class="legacy-vision__num-live">0+</span></span></dt>
-                                        <dd>Homes delivered</dd>
-                                    </div>
-                                    <div data-testid="home-legacy-vision-stat-item" class="legacy-vision__stat">
-                                        <dt><span class="legacy-vision__num" data-count="41" data-decimals="0"
-                                                data-prefix="" data-suffix=""><span class="legacy-vision__num-ghost"
-                                                    aria-hidden="true">41</span><span
-                                                    class="legacy-vision__num-live">0</span></span></dt>
-                                        <dd>Hotels and resorts</dd>
-                                    </div>
-                                    <div data-testid="home-legacy-vision-stat-item" class="legacy-vision__stat">
-                                        <dt><span class="legacy-vision__num" data-count="590" data-decimals="0"
-                                                data-prefix="" data-suffix=" mn sq ft"><span
-                                                    class="legacy-vision__num-ghost" aria-hidden="true">590 mn sq
-                                                    ft</span><span class="legacy-vision__num-live">0 mn sq ft</span></span>
+                                        <dt>
+                                            <span class="legacy-vision__num" data-count="98" data-decimals="0"
+                                                data-prefix="" data-suffix="%">
+                                                <span class="legacy-vision__num-ghost" aria-hidden="true">98%</span>
+                                                <span class="legacy-vision__num-live">0%</span>
+                                            </span>
                                         </dt>
-                                        <dd>Land bank</dd>
+                                        <dd>Client Satisfaction Rate</dd>
+                                    </div>
+
+                                    <div data-testid="home-legacy-vision-stat-item" class="legacy-vision__stat">
+                                        <dt>
+                                            <span class="legacy-vision__num" data-count="360" data-decimals="0"
+                                                data-prefix="" data-suffix="°">
+                                                <span class="legacy-vision__num-ghost" aria-hidden="true">360°</span>
+                                                <span class="legacy-vision__num-live">0°</span>
+                                            </span>
+                                        </dt>
+                                        <dd>Real Estate Solutions</dd>
+                                    </div>
+
+                                    <div data-testid="home-legacy-vision-stat-item" class="legacy-vision__stat">
+                                        <dt>
+                                            <span class="legacy-vision__num" data-count="15" data-decimals="0"
+                                                data-prefix="" data-suffix="+">
+                                                <span class="legacy-vision__num-ghost" aria-hidden="true">15+</span>
+                                                <span class="legacy-vision__num-live">0+</span>
+                                            </span>
+                                        </dt>
+                                        <dd>Completed Projects</dd>
+                                    </div>
+
+                                    <div data-testid="home-legacy-vision-stat-item" class="legacy-vision__stat">
+                                        <dt>
+                                            <span class="legacy-vision__num" data-count="500" data-decimals="0"
+                                                data-prefix="" data-suffix="+">
+                                                <span class="legacy-vision__num-ghost" aria-hidden="true">500+</span>
+                                                <span class="legacy-vision__num-live">0+</span>
+                                            </span>
+                                        </dt>
+                                        <dd>Happy Clients</dd>
                                     </div>
                                 </dl>
                             </div>
