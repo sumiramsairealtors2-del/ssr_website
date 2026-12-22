@@ -721,86 +721,144 @@
 /* ... home counter  end ............*/
 /* ... home why we use  start ............*/
 #why-choose-us {
-  display: block !important;
-  position: relative;
-  z-index: 20;
-  padding: 60px 20px;
-  background: #F5F2EC;
-  color: #000;
+    display: block !important;
+    position: relative;
+    z-index: 20;
+    padding: 60px 20px;
+    background: #F5F2EC;
+    color: #000;
 }
-#why-choose-us [data-wcu-rise] { opacity: 1 !important; visibility: visible !important; transform: none !important; }
-#why-choose-us .wcu__container { max-width: 1600px; margin: 0 auto; }
+
+#why-choose-us [data-wcu-rise] {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
+
+#why-choose-us .wcu__container {
+    max-width: 1600px;
+    margin: 0 auto;
+}
 
 /* Main heading */
-#why-choose-us .wcu__head { text-align: center; max-width: 900px; margin: 0 auto 50px; }
-#why-choose-us .wcu__title {
-  font: 400 clamp(32px, 4.5vw, 60px)/1.2 "Hind", "Segoe UI", sans-serif;
-  color: #111;
-  margin: 0 0 24px;
+#why-choose-us .wcu__head {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 50px;
+    
 }
+
+#why-choose-us .wcu__title {
+    font: 500 clamp(32px, 4.5vw, 48px)/1.2 "Hind", "Segoe UI", sans-serif;
+    color: #111;
+    margin: 0 0 24px;
+}
+
 #why-choose-us .wcu__lede {
-  font: 400 clamp(16px, 1.6vw, 21px)/1.7 "Segoe UI", sans-serif;
-  color: #6b6863;
-  margin: 0;
+    font: 400 clamp(16px, 1.6vw, 21px)/1.7 "Segoe UI", sans-serif;
+    color: #6b6863;
+    margin: 0;
 }
 
 /* 3 cards in one row */
 #why-choose-us .wcu__grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 2px;
-  background: #d9d4ca; /* cards ke beech ki line */
-  border: 2px solid #d9d4ca;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2px;
+    background: #d9d4ca;
+    /* cards ke beech ki line */
+    border: 2px solid #d9d4ca;
 }
+
 #why-choose-us .wcu-card {
-  background: #F5F2EC;
-  color: #000;
-  text-align: left;
-  padding: 64px 55px;
-  border: 0;
-  border-radius: 0;
-  transition: background-color .4s ease, color .4s ease;
+    background: #F5F2EC;
+    color: #000;
+    text-align: left;
+    padding: 64px 55px;
+    border: 0;
+    border-radius: 0;
+    transition: background-color .4s ease, color .4s ease;
 }
 
 /* Logo */
 #why-choose-us .wcu-card__media {
-  display: block !important;
-  position: relative;
-  width: 78px;
-  height: 78px;
-  margin: 0 0 70px;
+    display: block !important;
+    position: relative;
+    width: 78px;
+    height: 78px;
+    margin: 0 0 70px;
 }
+
 #why-choose-us .wcu-card__img {
-  display: block !important;
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 78px !important;
-  height: 78px !important;
-  object-fit: contain;
-  visibility: visible !important;
-  transition: opacity .4s ease;
+    display: block !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 78px !important;
+    height: 78px !important;
+    object-fit: contain;
+    visibility: visible !important;
+    transition: opacity .4s ease;
 }
-#why-choose-us .wcu-card__img--default { opacity: 1; }
-#why-choose-us .wcu-card__img--hover { opacity: 0; }
-#why-choose-us .wcu-card__icon { display: none; }
+
+#why-choose-us .wcu-card__img--default {
+    opacity: 1;
+}
+
+#why-choose-us .wcu-card__img--hover {
+    opacity: 0;
+}
+
+#why-choose-us .wcu-card__icon {
+    display: none;
+}
 
 /* Text */
-#why-choose-us .wcu-card__title { font-size: 32px; font-weight: 400; color: inherit; margin: 0 0 20px; }
-#why-choose-us .wcu-card__desc { font-size: 15px; line-height: 2; letter-spacing: .5px; color: inherit; margin: 0; }
+#why-choose-us .wcu-card__title {
+    font-size: 32px;
+    font-weight: 400;
+    color: inherit;
+    margin: 0 0 20px;
+}
+
+#why-choose-us .wcu-card__desc {
+    font-size: 15px;
+    line-height: 2;
+    letter-spacing: .5px;
+    color: inherit;
+    margin: 0;
+}
 
 /* Hover */
-#why-choose-us .wcu-card:hover { background: #000; color: #F5F2EC; }
-#why-choose-us .wcu-card:hover .wcu-card__img--default { opacity: 0; }
-#why-choose-us .wcu-card:hover .wcu-card__img--hover { opacity: 1; }
+#why-choose-us .wcu-card:hover {
+    background: #000;
+    color: #F5F2EC;
+}
+
+#why-choose-us .wcu-card:hover .wcu-card__img--default {
+    opacity: 0;
+}
+
+#why-choose-us .wcu-card:hover .wcu-card__img--hover {
+    opacity: 1;
+}
 
 @media (max-width: 991px) {
-  #why-choose-us .wcu__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  #why-choose-us .wcu-card { padding: 40px 28px; }
+    #why-choose-us .wcu__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #why-choose-us .wcu-card {
+        padding: 40px 28px;
+    }
 }
+
 @media (max-width: 600px) {
-  #why-choose-us .wcu__grid { grid-template-columns: 1fr; }
+    #why-choose-us .wcu__grid {
+        grid-template-columns: 1fr;
+    }
 }
+
 /* ... home why we use  end ............*/
 /* ... home converse last video start ............*/
 
@@ -872,5 +930,197 @@
     color: #fff;
     text-decoration: none;
 }
-
 /* ... home converse last video start  end ............*/
+/* ... home  abt start ............*/
+```css
+/* ABOUT SECTION */
+
+.abt {
+    display: block;
+    width: 100%;
+    padding: 90px 20px;
+    background: #f7f7f5;
+    color: #222;
+    position: relative;
+    overflow: hidden;
+}
+
+.abt-wrap {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.abt h3 {
+    max-width: 850px;
+    font-size: 42px;
+    line-height: 1.25;
+    font-weight: 600;
+    margin: 0 0 35px;
+    color: #222;
+}
+
+.abt-text {
+    max-width: 900px;
+}
+
+.abt-text p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #555;
+    margin: 0 0 20px;
+}
+
+.abt-quote {
+    max-width: 850px;
+    margin-top: 40px;
+}
+
+.abt-quote blockquote {
+    margin: 0 0 25px;
+    padding-left: 22px;
+    border-left: 3px solid #b18a52;
+    font-size: 19px;
+    line-height: 1.7;
+    color: #333;
+}
+
+.abt-quote img {
+    display: block;
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.abt-quote p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #555;
+    margin: 0 0 25px;
+}
+
+.abt-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #a77c43;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.abt-btn:hover {
+    background: #222;
+    color: #fff;
+}
+
+
+/* FEATURES SECTION */
+
+.feat {
+    display: block;
+    width: 100%;
+    padding: 75px 20px;
+    background: #fff;
+    position: relative;
+}
+
+.feat-wrap {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.feat-item {
+    padding: 35px 28px;
+    background: #f8f8f6;
+    border: 1px solid #eaeaea;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feat-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.feat-icon {
+    width: 55px;
+    height: 55px;
+    margin-bottom: 25px;
+}
+
+.feat-icon svg {
+    width: 48px;
+    height: 48px;
+    fill: none;
+    stroke: #a77c43;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.feat-item h4 {
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 600;
+    color: #222;
+    margin: 0 0 15px;
+}
+
+.feat-item p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #666;
+    margin: 0;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+    .feat-wrap {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .abt h3 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 600px) {
+    .abt {
+        padding: 55px 18px;
+    }
+
+    .abt h3 {
+        font-size: 28px;
+    }
+
+    .abt-text p {
+        font-size: 14px;
+    }
+
+    .abt-quote blockquote {
+        font-size: 16px;
+    }
+
+    .feat {
+        padding: 45px 18px;
+    }
+
+    .feat-wrap {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .feat-item {
+        padding: 25px 20px;
+    }
+}
+```
+/* ... home  abt end  ............*/
