@@ -1881,9 +1881,14 @@
                 <section data-testid="home-converse" id="converse" class="converse is-shutter" aria-label="Speak with us"
                     style="--scene: 0.0000; z-index: 18; --enter: 0.000;">
                     <div class="converse__media" aria-hidden="true">
-                        <div class="converse__stage"><video class="converse__video" muted="" loop="" playsinline=""
-                                preload="auto" data-poster="{{ asset('assets/frontend/images/abc.png') }}"
-                                data-video-src="{{ asset('assets/frontend/videos/converse_74b876e654.mp4') }}"></video>
+                        <div class="converse__stage"><video class="dest-mosaic__video-element" autoplay muted loop playsinline
+                                            webkit-playsinline preload="auto" disablepictureinpicture
+                                            poster="{{ asset('assets/frontend/images/abc.png') }}">
+
+                                            <source
+                                                src="{{ asset('assets/frontend/videos/converse_74b876e654.mp4') }}"
+                                                type="video/mp4">
+                                        </video>
                             <div class="converse__slide converse__slide--ais-active"
                                 data-bg="{{ asset('assets/frontend/images/abc.png') }}"></div>
                             <div class="converse__slide converse__slide--b"
@@ -1937,7 +1942,7 @@
                             conversation, propose a brand partnership or enquire about becoming a supplier. Our team will
                             connect you
                             with the people best placed to help.</p><a data-testid="home-converse-cta"
-                            class="converse__cta reveal" style="transition-delay:140ms" href="mailto:enquiries@emaar.com"
+                            class="converse__cta reveal" style="transition-delay:140ms" href="mailto:info@sumiramsairealtors.com"
                             aria-haspopup="dialog">Speak with us</a>
                     </div>
                 </section>

@@ -329,76 +329,16 @@
         init();
     }
 })();
-(function () {
-  var section = document.getElementById('converse');
-  if (!section) return;
 
-  /* 1. Split heading into animated letters (replaces the hard-coded spans) */
-  var heading = section.querySelector('.converse__heading');
-  var text = heading.getAttribute('aria-label');
-  heading.textContent = '';
-  var i = 0;
-  text.split(' ').forEach(function (word, w, words) {
-    var wordEl = document.createElement('span');
-    wordEl.className = 'choreo-word';
-    wordEl.setAttribute('aria-hidden', 'true');
-    word.split('').forEach(function (ch) {
-      var c = document.createElement('span');
-      c.className = 'choreo-char';
-      c.style.setProperty('--i', i++);
-      c.textContent = ch;
-      wordEl.appendChild(c);
-    });
-    heading.appendChild(wordEl);
-    if (w < words.length - 1) heading.appendChild(document.createTextNode(' '));
-  });
+document.addEventListener('DOMContentLoaded', () => {
+  const video = document.querySelector('#converse .converse__video');
+  if (!video) return;
 
-  /* 2. Lazy-load background images */
-  var slides = section.querySelectorAll('.converse__slide');
-  slides.forEach(function (s) {
-    s.style.backgroundImage = "url('" + s.dataset.bg + "')";
-  });
+  video.muted = true; // autoplay ke liye muted zaroori hai
+  const play = () => video.play().catch(err => console.log('Autoplay error:', err));
 
-  /* 3. Crossfade slides */
-  var current = 0;
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (slides.length > 1 && !reduce) {
-    setInterval(function () {
-      slides[current].classList.remove('converse__slide--ais-active');
-      current = (current + 1) % slides.length;
-      slides[current].classList.add('converse__slide--ais-active');
-    }, 5000);
-  }
-
-  /* 4. Video: load and play only when section is on screen */
-  var video = section.querySelector('.converse__video');
-  var videoLoaded = false;
-  function loadVideo() {
-    if (videoLoaded) return;
-    videoLoaded = true;
-    video.poster = video.dataset.poster;
-    video.src = video.dataset.videoSrc;
-    video.addEventListener('canplay', function () {
-      video.classList.add('is-playing');
-      video.play().catch(function () {});
-    }, { once: true });
-    video.load();
-  }
-
-  /* 5. Reveal text on scroll + trigger video loading */
-  var revealEls = section.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) {
-          e.target.classList.add('is-visible');
-          if (!reduce) loadVideo();
-        }
-      });
-    }, { threshold: 0.2 });
-    revealEls.forEach(function (el) { io.observe(el); });
-  } else {
-    revealEls.forEach(function (el) { el.classList.add('is-visible'); });
-    loadVideo();
-  }
-})();
+  play();
+  // agar browser block kare, to pehle click/touch par chalega
+  document.addEventListener('click', play, { once: true });
+  document.addEventListener('touchstart', play, { once: true });
+});
