@@ -4,7 +4,7 @@
 
 @push('frontend-head')
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/home-hero.css') }}">
-
+    <link rel="stylesheet" href="{{ asset('assets/frontend/css/style.css') }}">
 @endpush
 
 @section('content')
@@ -635,8 +635,8 @@
                                     <h3 class="launch-scroll__name">The Hanudharaa Dholera</h3>
                                     <p class="launch-scroll__place">Kotda, Dholera, Gujarat</p>
                                     <!-- <p class="launch-scroll__homes">Apartments &amp; Townhouses<i
-                                                                                aria-hidden="true">/</i>1–3
-                                                                            bedrooms</p> -->
+                                                                                        aria-hidden="true">/</i>1–3
+                                                                                    bedrooms</p> -->
                                     <dl class="launch-scroll__facts">
                                         <div>
                                             <dt>From</dt>
@@ -658,39 +658,39 @@
                             </div>
                         </article>
                         <!-- <article class="launch-scroll__panel" data-launch-panel="true" data-testid="home-launch-item"
-                                                                style="--copy-rise: 0.0000; --panel-in: 0.0000;">
-                                                                <div class="launch-scroll__frame" style="--grad-end: 116px;">
-                                                                    <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
-                                                                            aria-label="Fior 1 residences film" data-launch-video="true"
-                                                                            data-video-src="/cms-media/uploads/fior_7b9b5f5487.mp4"
-                                                                            poster="/cms-media/uploads/fior_poster_800_a938a66a97.webp"></video></div>
-                                                                    <div class="launch-scroll__scrim"></div>
-                                                                    <div class="launch-scroll__copy">
-                                                                        <p class="launch-scroll__index">03 / 03</p>
-                                                                        <h3 class="launch-scroll__name">Fior 1</h3>
-                                                                        <p class="launch-scroll__place">Rashid Yachts &amp; Marina</p>
-                                                                        <p class="launch-scroll__homes">Apartments<i aria-hidden="true">/</i>1–3 bedrooms</p>
-                                                                        <dl class="launch-scroll__facts">
-                                                                            <div>
-                                                                                <dt>From</dt>
-                                                                                <dd class="launch-scroll__price">AED 2.2M</dd>
+                                                                        style="--copy-rise: 0.0000; --panel-in: 0.0000;">
+                                                                        <div class="launch-scroll__frame" style="--grad-end: 116px;">
+                                                                            <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
+                                                                                    aria-label="Fior 1 residences film" data-launch-video="true"
+                                                                                    data-video-src="/cms-media/uploads/fior_7b9b5f5487.mp4"
+                                                                                    poster="/cms-media/uploads/fior_poster_800_a938a66a97.webp"></video></div>
+                                                                            <div class="launch-scroll__scrim"></div>
+                                                                            <div class="launch-scroll__copy">
+                                                                                <p class="launch-scroll__index">03 / 03</p>
+                                                                                <h3 class="launch-scroll__name">Fior 1</h3>
+                                                                                <p class="launch-scroll__place">Rashid Yachts &amp; Marina</p>
+                                                                                <p class="launch-scroll__homes">Apartments<i aria-hidden="true">/</i>1–3 bedrooms</p>
+                                                                                <dl class="launch-scroll__facts">
+                                                                                    <div>
+                                                                                        <dt>From</dt>
+                                                                                        <dd class="launch-scroll__price">AED 2.2M</dd>
+                                                                                    </div>
+                                                                                </dl>
+                                                                                <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
+                                                                                        data-testid="home-launch-explore-link"
+                                                                                        class="launch-scroll__act launch-scroll__act--explore"
+                                                                                        href="https://www.emaar.com/en/properties/fior-1-at-rashid-yachts-and-marina"><span
+                                                                                            class="launch-scroll__act-l">Explore<span class="visually-hidden">
+                                                                                               Fior
+                                                                                                1</span></span><span class="launch-scroll__act-a"
+                                                                                            aria-hidden="true">→</span></a><button
+                                                                                        data-testid="home-launch-register-trigger" type="button"
+                                                                                        class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
+                                                                                        data-project="Fior 1" fdprocessedid="wfb21">Register<span
+                                                                                            class="visually-hidden"> in Fior 1</span></button></div>
                                                                             </div>
-                                                                        </dl>
-                                                                        <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
-                                                                                data-testid="home-launch-explore-link"
-                                                                                class="launch-scroll__act launch-scroll__act--explore"
-                                                                                href="https://www.emaar.com/en/properties/fior-1-at-rashid-yachts-and-marina"><span
-                                                                                    class="launch-scroll__act-l">Explore<span class="visually-hidden">
-                                                                                       Fior
-                                                                                        1</span></span><span class="launch-scroll__act-a"
-                                                                                    aria-hidden="true">→</span></a><button
-                                                                                data-testid="home-launch-register-trigger" type="button"
-                                                                                class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
-                                                                                data-project="Fior 1" fdprocessedid="wfb21">Register<span
-                                                                                    class="visually-hidden"> in Fior 1</span></button></div>
-                                                                    </div>
-                                                                </div>
-                                                            </article> -->
+                                                                        </div>
+                                                                    </article> -->
                     </div>
                     <div class="launch-scroll__rail is-active" data-launch-rail="true" aria-hidden="true"><button
                             type="button" class="launch-scroll__dot" data-launch-dot="0" aria-label="Launch 1"
@@ -1231,6 +1231,118 @@
                         </div>
                     </div>
                 </section>
+                {{-- ===== ABOUT + FEATURES: paste after #more-launches ===== --}}
+                <div class="about-feat-block" style="position: relative; z-index: 13; background: #fff;">
+
+                    <section class="abt">
+                        <div class="abt-wrap">
+
+                            <h3>
+                                The people and principles behind every
+                                property decision we make.
+                            </h3>
+
+                            <div class="abt-text">
+                                <p>
+                                    Based in Sector 63, Noida, we work with buyers,
+                                    investors, and businesses across Noida NCR,
+                                    Noida Extension, Ghaziabad, Gujarat, and Uttarakhand.
+
+                                    We specialise in commercial and residential property,
+                                    helping people compare options clearly and make
+                                    decisions they are confident about.
+                                </p>
+
+                                <p>
+                                    We are dedicated to implementing sustainable
+                                    solutions that reduce environmental impact while
+                                    collaborating with our partners, tenants, and
+                                    local neighborhoods to bring our properties to life,
+                                    creating lasting value and inspiring communities
+                                    for future generations.
+                                </p>
+                            </div>
+
+                            <div class="abt-quote">
+                                <blockquote>
+                                    “Our work is built on one principle: the right
+                                    property for the right person, with complete
+                                    transparency at every step.
+
+                                    That is what Sumiram Sai Realtors stands for.”
+                                </blockquote>
+
+                                <img src="{{ asset('image/stamp.png') }}" alt="SSR logo" width="65" height="65">
+
+                                <p>
+                                    <strong>Sumiram Sai Realtors</strong><br>
+                                    Lokesh Sharma (Founder)
+                                </p>
+                            </div>
+
+                            <a class="abt-btn" href="{{ url('/about-us') }}">
+                                More About Us
+                            </a>
+                        </div>
+                    </section>
+
+                    <!-- FEATURES SECTION -->
+                    <section class="feat">
+                        <div class="feat-wrap">
+
+                            <!-- FEATURE 1 -->
+                            <div class="feat-item">
+                                <div class="feat-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 48 48">
+                                        <path d="M9 43V33C5 29 4 24 5 20C7 10 14 5 23 5" />
+                                        <path d="M9 43h18v-7h6c2 0 3-1 3-3v-7" />
+                                        <path d="M31 20c-3-2-5-4-5-8a8 8 0 0 1 16 0c0 4-2 6-5 8v4h-6zM31 28h6" />
+                                    </svg>
+                                </div>
+                                <h4>Affordable Realty Options</h4>
+                                <p>
+                                    We provide well-priced properties with high
+                                    potential, helping you invest for steady
+                                    long-term growth.
+                                </p>
+                            </div>
+
+                            <!-- FEATURE 2 -->
+                            <div class="feat-item">
+                                <div class="feat-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 48 48">
+                                        <circle cx="19" cy="13" r="8" />
+                                        <path d="M5 43v-7c0-6 4-10 10-10h8c6 0 10 4 10 10v7M30 23l5 5 10-10" />
+                                    </svg>
+                                </div>
+                                <h4>Expertise You Can Trust</h4>
+                                <p>
+                                    Our experienced real estate experts guide
+                                    you through every step with knowledge,
+                                    care, and dedication.
+                                </p>
+                            </div>
+
+                            <!-- FEATURE 3 -->
+                            <div class="feat-item">
+                                <div class="feat-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 48 48">
+                                        <path
+                                            d="M24 4v7M11 23c0-16 26-16 26 0M7 23h34M10 23v16M19 23v16M29 23v16M38 23v16M7 39h34M4 44h40" />
+                                    </svg>
+                                </div>
+                                <h4>Building For Long-Term Value</h4>
+                                <p>
+                                    Every property we recommend is checked
+                                    for quality and future value, so it can
+                                    benefit generations to come.
+                                </p>
+                            </div>
+
+                        </div>
+                    </section>
+                </div>
+                {{-- ===== END ABOUT + FEATURES ===== --}}
 
                 <div data-testid="home-life-cover-stack" class="cover-stack is-shutter" data-cover-stack="true"
                     style="position: sticky; top: -3369px; z-index: 13; --enter: 0.000; --cover: 0.000;">
@@ -1274,6 +1386,8 @@
                                         class="fold-cue__trace"></span></span></a>
                         </div>
                     </section>
+
+
                     <section data-testid="home-collage" id="featured" class="comm-collage" aria-label="Communities"
                         data-collage="true">
                         <div class="comm-collage__shell">
@@ -1536,105 +1650,7 @@
                 </div>
 
 
-<section class="abt">
-    <div class="abt-wrap">
 
-        <h3>The people and principles behind every property decision we make.</h3>
-
-        <div class="abt-text">
-            <p>
-                Based in Sector 63, Noida, we work with buyers, investors,
-                and businesses across Noida NCR, Noida Extension, Ghaziabad,
-                Gujarat, and Uttarakhand. We specialise in commercial and
-                residential property — helping people compare options clearly
-                and make decisions they are confident about.
-            </p>
-
-            <p>
-                We are dedicated to implementing sustainable solutions that
-                reduce environmental impact while collaborating with our
-                partners, tenants, and local neighborhoods to bring our
-                properties to life, creating lasting value and inspiring
-                communities for future generations.
-            </p>
-        </div>
-
-        <div class="abt-quote">
-            <blockquote>
-                “Our work is built on one principle: the right property for
-                the right person, with complete transparency at every step.
-                That is what Sumiram Sai Realtors stands for.”
-            </blockquote>
-
-            <img src="{{ asset('image/stamp.png') }}"
-                 alt="SSR logo"
-                 width="65"
-                 height="65">
-
-            <p>
-                <strong>Sumiram Sai Realtors</strong><br>
-                Lokesh Sharma (Founder)
-            </p>
-        </div>
-
-        <a class="abt-btn" href="{{ url('/about-us') }}">
-            More About Us
-        </a>
-
-    </div>
-</section>
-
-
-<section class="feat">
-    <div class="feat-wrap">
-
-        <div class="feat-item">
-            <div class="feat-icon" aria-hidden="true">
-                <svg viewBox="0 0 48 48">
-                    <path d="M9 43V33C5 29 4 24 5 20C7 10 14 5 23 5"/>
-                    <path d="M9 43h18v-7h6c2 0 3-1 3-3v-7"/>
-                    <path d="M31 20c-3-2-5-4-5-8a8 8 0 0 1 16 0c0 4-2 6-5 8v4h-6zM31 28h6"/>
-                </svg>
-            </div>
-
-            <h4>Affordable Realty Options</h4>
-            <p>
-                We provide well-priced properties with high potential,
-                helping you invest for steady long-term growth.
-            </p>
-        </div>
-
-        <div class="feat-item">
-            <div class="feat-icon" aria-hidden="true">
-                <svg viewBox="0 0 48 48">
-                    <circle cx="19" cy="13" r="8"/>
-                    <path d="M5 43v-7c0-6 4-10 10-10h8c6 0 10 4 10 10v7M30 23l5 5 10-10"/>
-                </svg>
-            </div>
-
-            <h4>Expertise You Can Trust</h4>
-            <p>
-                Our experienced real estate experts guide you through
-                every step with knowledge, care, and dedication.
-            </p>
-        </div>
-
-        <div class="feat-item">
-            <div class="feat-icon" aria-hidden="true">
-                <svg viewBox="0 0 48 48">
-                    <path d="M24 4v7M11 23c0-16 26-16 26 0M7 23h34M10 23v16M19 23v16M29 23v16M38 23v16M7 39h34M4 44h40"/>
-                </svg>
-            </div>
-
-            <h4>Building For Long-Term Value</h4>
-            <p>
-                Every property we recommend is checked for quality and
-                future value, so it can benefit generations to come.
-            </p>
-        </div>
-
-    </div>
-</section>
 
                 <div data-testid="home-dest-cover-stack" class="cover-stack is-shutter" data-cover-stack="true"
                     data-dest-cover="true"
@@ -1680,8 +1696,8 @@
                     </section>
 
                     <!-- ==========================================
-                             EMAAR DESTINATION MOSAIC SECTION
-                        ========================================== -->
+                                     EMAAR DESTINATION MOSAIC SECTION
+                                ========================================== -->
 
 
                     <section id="destinations" class="dest-mosaic" data-dest-mosaic="true">
@@ -1794,7 +1810,7 @@
                                 <div class="legacy-vision__rule" data-legacy-rise="true" style="--i:2" aria-hidden="true">
                                 </div>
                                 <dl data-testid="home-legacy-vision-stat-list" class="legacy-vision__stats"
-                                    data-legacy-rise="true" style="--i:3">
+                                    data-legacy-rise="true" style="--i:3; margin-top: 30px;">
                                     <div data-testid="home-legacy-vision-stat-item" class="legacy-vision__stat">
                                         <dt>
                                             <span class="legacy-vision__num" data-count="98" data-decimals="0"
@@ -1843,6 +1859,7 @@
                         </div>
                     </div>
                 </section>
+
 
 
                 <section data-testid="home-press" id="beyond" class="press-latest is-shutter"
@@ -2125,6 +2142,7 @@
                             href="mailto:info@sumiramsairealtors.com" aria-haspopup="dialog">Speak with us</a>
                     </div>
                 </section>
+
             </div>
     </section>
 
