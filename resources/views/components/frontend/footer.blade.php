@@ -117,6 +117,7 @@
 
   <div data-testid="privacy-consent-panel-host" class="D5n7tq_privacy-panel" hidden=""></div>
   <script src="{{ asset('assets/frontend/js/motion.js.download') }}"></script>
+  <script src="{{ asset('assets/frontend/js/custom.js') }}"></script>
   <script src="{{ asset('assets/frontend/js/0gsfs8ip49bdf.js') }}"></script>
   <script src="{{ asset('assets/frontend/js/0-ynasq58_8g0.js') }}"></script>
    <script src="{{ asset('assets/frontend/js/1pqrv8ab6uok2.js') }}"></script>

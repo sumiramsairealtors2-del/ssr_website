@@ -593,7 +593,7 @@
     line-height: 1.7;
     color: rgba(255, 255, 255, 0);
     color: #17161A !IMPORTANT;
-    
+
 }
 
 .legacy-vision__rule {
@@ -939,7 +939,8 @@
 /* =========================
    ABOUT SECTION
 ========================= */
-.abt, .feat {
+.abt,
+.feat {
     display: block !important;
     opacity: 1 !important;
     visibility: visible !important;
@@ -1171,3 +1172,385 @@
 }
 
 /* ... home  abt end  ............*/
+/* ... home  ssr-content start  ............*/
+.ssr-content {
+    position: relative;
+    z-index: 19;
+    background: radial-gradient(ellipse at top, #14110d 0%, #070706 60%);
+    color: #cfcac1;
+    padding: 80px 20px;
+    line-height: 1.7
+}
+
+.ssr-wrap {
+    max-width: 960px;
+    margin: 0 auto
+}
+
+.ssr-content .ssr-hero {
+    text-align: center;
+    margin: 0 0 40px
+}
+
+.ssr-content .ssr-kicker {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: #aaa59d;
+    margin-bottom: 18px
+}
+
+.ssr-content .ssr-title,
+.ssr-content h3 {
+    font-family: Candara, Catamaran, "Segoe UI", sans-serif;
+    font-weight: 400;
+    color: #f5f2ec;
+    line-height: 1.2;
+    text-transform: none;
+    letter-spacing: normal
+}
+
+.ssr-content .ssr-title {
+    display: block;
+    font-size: clamp(30px, 4.5vw, 60px)
+}
+
+.ssr-content h3 {
+    font-size: clamp(24px, 3vw, 38px);
+    text-align: center;
+    margin: 56px 0 22px
+}
+
+.ssr-content p,
+.ssr-content li {
+    margin-bottom: 12px;
+    color: #cfcac1
+}
+
+.ssr-content strong,
+.ssr-content summary {
+    color: #f5f2ec
+}
+
+.ssr-content a {
+    color: #d4ad62;
+    text-decoration: underline
+}
+
+.ssr-btn {
+    display: block;
+    margin: 28px auto 0;
+    background: transparent;
+    color: #f5f2ec;
+    border: 1px solid #f5f2ec;
+    padding: 12px 32px;
+    cursor: pointer;
+    letter-spacing: .12em;
+    text-transform: uppercase
+}
+
+.ssr-btn:hover {
+    background: #f5f2ec;
+    color: #0b0a08
+}
+
+.ssr-content details {
+    border-bottom: 1px solid #35312a;
+    padding: 16px 0
+}
+
+.ssr-content summary {
+    cursor: pointer;
+    font-weight: 600
+}
+
+.ssr-content details p {
+    margin-top: 10px
+}
+
+/* ... home  ssr-content end  ............*/
+/* ... home  awards start  ............*/
+.awd {
+    position: relative;
+    z-index: 12;
+    background: radial-gradient(ellipse at top, #14110d 0%, #070706 60%);
+    color: #cfcac1;
+    padding: 80px 20px
+}
+
+.awd-head {
+    max-width: 780px;
+    margin: 0 auto 56px;
+    text-align: center
+}
+
+.awd .awd-kicker {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: #aaa59d;
+    margin: 0 0 18px
+}
+
+.awd h2,
+.awd h3,
+.awd-name {
+    font-family: Candara, Catamaran, "Segoe UI", sans-serif;
+    font-weight: 400;
+    color: #f5f2ec
+}
+
+.awd h2 {
+    font-size: clamp(30px, 4.5vw, 60px);
+    line-height: 1.2;
+    margin: 0 0 18px
+}
+
+.awd-lede {
+    font-size: 18px;
+    line-height: 1.7
+}
+
+.awd-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) 1.25fr;
+    gap: 32px;
+    max-width: 1400px;
+    margin: 0 auto;
+    align-items: start
+}
+
+.awd-card {
+    display: block;
+    text-decoration: none
+}
+
+.awd-photo {
+    display: block;
+    position: relative;
+    aspect-ratio: 3/4;
+    border-radius: 12px;
+    overflow: hidden
+}
+
+.awd-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s
+}
+
+.awd-card:hover img {
+    transform: scale(1.05)
+}
+
+.awd-arrow {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 72px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f2ec;
+    color: #0b0a08;
+    font-size: 26px;
+    border-radius: 12px 0 0 0
+}
+
+.awd-name {
+    display: block;
+    margin-top: 22px;
+    padding-left: 16px;
+    border-left: 3px solid #d4ad62;
+    font-size: 22px;
+    line-height: 1.3
+}
+
+.awd-panel {
+    background: #16130f;
+    border: 1px solid #35312a;
+    border-radius: 12px;
+    padding: 40px 32px
+}
+
+.awd-panel h3 {
+    font-size: 28px;
+    line-height: 1.35;
+    margin: 28px 0 18px
+}
+
+.awd-panel p {
+    line-height: 1.7
+}
+
+@media (max-width:1024px) {
+    .awd-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+}
+
+@media (max-width:600px) {
+    .awd-grid {
+        grid-template-columns: 1fr
+    }
+}
+
+/* ... home  awards  end  ............*/
+/* ... home  google reviews  start  ............*/
+#shr_wrapper {
+    position: relative;
+    z-index: 19;
+    background: #0b0a08;
+    color: #cfcac1;
+    padding: 70px 20px
+}
+
+.shr_header_box {
+    max-width: 1200px;
+    margin: 0 auto 28px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: space-between;
+    align-items: center;
+    background: #16130f;
+    border: 1px solid #35312a;
+    border-radius: 12px;
+    padding: 20px 24px
+}
+
+.shr_google_left {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px
+}
+
+.shr_title {
+    font-family: Candara, Catamaran, "Segoe UI", sans-serif;
+    font-size: 28px;
+    color: #f5f2ec
+}
+
+.shr_rating {
+    color: #f5f2ec
+}
+
+.shr_link {
+    color: #d4ad62;
+    margin-left: 16px
+}
+
+.shr_carousel_wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+
+.shr_carousel {
+    flex: 1;
+    min-width: 0
+}
+
+.shr_track {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none
+}
+
+.shr_card {
+    flex: 0 0 calc((100% - 40px)/3);
+    box-sizing: border-box;
+    scroll-snap-align: start;
+    background: #16130f;
+    border: 1px solid #35312a;
+    border-radius: 12px;
+    padding: 22px
+}
+
+.shr_user {
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.shr_user_left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #f5f2ec;
+    font-weight: 600;
+    text-decoration: none
+}
+
+.shr_avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover
+}
+
+.shr_g_icon {
+    width: 20px;
+    height: 20px
+}
+
+.shr_stars {
+    color: #fbbc04;
+    letter-spacing: 2px;
+    margin: 12px 0
+}
+
+.shr_review_text {
+    line-height: 1.7
+}
+
+.shr_read_more {
+    background: none;
+    border: 0;
+    padding: 0;
+    color: #d4ad62;
+    cursor: pointer
+}
+
+.shr_time {
+    color: #aaa59d
+}
+
+.shr_btn {
+    flex: 0 0 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid #f5f2ec;
+    background: transparent;
+    color: #f5f2ec;
+    cursor: pointer
+}
+
+@media (max-width:900px) {
+    .shr_card {
+        flex-basis: calc((100% - 20px)/2)
+    }
+}
+
+@media (max-width:600px) {
+    .shr_card {
+        flex-basis: 100%
+    }
+
+    .shr_btn {
+        flex-basis: 36px;
+        height: 36px
+    }
+}
+
+/* ... home  google reviews   end  ............*/

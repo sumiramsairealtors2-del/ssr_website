@@ -635,8 +635,8 @@
                                     <h3 class="launch-scroll__name">The Hanudharaa Dholera</h3>
                                     <p class="launch-scroll__place">Kotda, Dholera, Gujarat</p>
                                     <!-- <p class="launch-scroll__homes">Apartments &amp; Townhouses<i
-                                                                                        aria-hidden="true">/</i>1–3
-                                                                                    bedrooms</p> -->
+                                                                                                aria-hidden="true">/</i>1–3
+                                                                                            bedrooms</p> -->
                                     <dl class="launch-scroll__facts">
                                         <div>
                                             <dt>From</dt>
@@ -658,39 +658,39 @@
                             </div>
                         </article>
                         <!-- <article class="launch-scroll__panel" data-launch-panel="true" data-testid="home-launch-item"
-                                                                        style="--copy-rise: 0.0000; --panel-in: 0.0000;">
-                                                                        <div class="launch-scroll__frame" style="--grad-end: 116px;">
-                                                                            <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
-                                                                                    aria-label="Fior 1 residences film" data-launch-video="true"
-                                                                                    data-video-src="/cms-media/uploads/fior_7b9b5f5487.mp4"
-                                                                                    poster="/cms-media/uploads/fior_poster_800_a938a66a97.webp"></video></div>
-                                                                            <div class="launch-scroll__scrim"></div>
-                                                                            <div class="launch-scroll__copy">
-                                                                                <p class="launch-scroll__index">03 / 03</p>
-                                                                                <h3 class="launch-scroll__name">Fior 1</h3>
-                                                                                <p class="launch-scroll__place">Rashid Yachts &amp; Marina</p>
-                                                                                <p class="launch-scroll__homes">Apartments<i aria-hidden="true">/</i>1–3 bedrooms</p>
-                                                                                <dl class="launch-scroll__facts">
-                                                                                    <div>
-                                                                                        <dt>From</dt>
-                                                                                        <dd class="launch-scroll__price">AED 2.2M</dd>
+                                                                                style="--copy-rise: 0.0000; --panel-in: 0.0000;">
+                                                                                <div class="launch-scroll__frame" style="--grad-end: 116px;">
+                                                                                    <div class="launch-scroll__visual"><video muted="" loop="" playsinline="" preload="none"
+                                                                                            aria-label="Fior 1 residences film" data-launch-video="true"
+                                                                                            data-video-src="/cms-media/uploads/fior_7b9b5f5487.mp4"
+                                                                                            poster="/cms-media/uploads/fior_poster_800_a938a66a97.webp"></video></div>
+                                                                                    <div class="launch-scroll__scrim"></div>
+                                                                                    <div class="launch-scroll__copy">
+                                                                                        <p class="launch-scroll__index">03 / 03</p>
+                                                                                        <h3 class="launch-scroll__name">Fior 1</h3>
+                                                                                        <p class="launch-scroll__place">Rashid Yachts &amp; Marina</p>
+                                                                                        <p class="launch-scroll__homes">Apartments<i aria-hidden="true">/</i>1–3 bedrooms</p>
+                                                                                        <dl class="launch-scroll__facts">
+                                                                                            <div>
+                                                                                                <dt>From</dt>
+                                                                                                <dd class="launch-scroll__price">AED 2.2M</dd>
+                                                                                            </div>
+                                                                                        </dl>
+                                                                                        <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
+                                                                                                data-testid="home-launch-explore-link"
+                                                                                                class="launch-scroll__act launch-scroll__act--explore"
+                                                                                                href="https://www.emaar.com/en/properties/fior-1-at-rashid-yachts-and-marina"><span
+                                                                                                    class="launch-scroll__act-l">Explore<span class="visually-hidden">
+                                                                                                       Fior
+                                                                                                        1</span></span><span class="launch-scroll__act-a"
+                                                                                                    aria-hidden="true">→</span></a><button
+                                                                                                data-testid="home-launch-register-trigger" type="button"
+                                                                                                class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
+                                                                                                data-project="Fior 1" fdprocessedid="wfb21">Register<span
+                                                                                                    class="visually-hidden"> in Fior 1</span></button></div>
                                                                                     </div>
-                                                                                </dl>
-                                                                                <div data-testid="home-launch-acts" class="launch-scroll__acts"><a
-                                                                                        data-testid="home-launch-explore-link"
-                                                                                        class="launch-scroll__act launch-scroll__act--explore"
-                                                                                        href="https://www.emaar.com/en/properties/fior-1-at-rashid-yachts-and-marina"><span
-                                                                                            class="launch-scroll__act-l">Explore<span class="visually-hidden">
-                                                                                               Fior
-                                                                                                1</span></span><span class="launch-scroll__act-a"
-                                                                                            aria-hidden="true">→</span></a><button
-                                                                                        data-testid="home-launch-register-trigger" type="button"
-                                                                                        class="launch-scroll__act launch-scroll__act--register" aria-haspopup="dialog"
-                                                                                        data-project="Fior 1" fdprocessedid="wfb21">Register<span
-                                                                                            class="visually-hidden"> in Fior 1</span></button></div>
-                                                                            </div>
-                                                                        </div>
-                                                                    </article> -->
+                                                                                </div>
+                                                                            </article> -->
                     </div>
                     <div class="launch-scroll__rail is-active" data-launch-rail="true" aria-hidden="true"><button
                             type="button" class="launch-scroll__dot" data-launch-dot="0" aria-label="Launch 1"
@@ -1650,7 +1650,324 @@
                 </div>
 
 
+                <section class="ssr-content">
+                    <div class="ssr-wrap">
 
+                        <h2 class="ssr-hero">
+                            <span class="ssr-kicker">Real Estate Consultants in Noida</span>
+                            <span class="ssr-title">Real Estate Consultants in Noida for Commercial and Residential
+                                Property</span>
+                        </h2>
+
+                        <p>Most property buyers frequently make mistakes before finalising their bookings. They usually
+                            attract a model unit and a lucrative price and sign the paper without checking the ground
+                            reality. One small mistake can turn into a lifetime regret and loss of money. To avoid this, you
+                            can rely on Sumiram Sai Realtors to accomplish your property goal and help you prevent costly
+                            real estate mistakes. We feel proud to be a <a href="https://sumiramsairealtors.com/">leading
+                                real estate agency in Noida</a>, based in Sector 63.</p>
+
+                        <div id="ssrMore" hidden>
+                            <p>As your real estate consultants in Noida, we help buyers, investors, and business owners, and
+                                first-time property buyers, to purchase shops, offices, flats, villas, and plots. We offer
+                                registered property projects with reasonable prices, check legal status, and check builder
+                                records before your suggestion. As one of the most trustworthy real estate companies in
+                                Noida, our work covers all prominent areas such as Noida, Greater Noida, Noida Extension,
+                                Ghaziabad, Dholera, Gujarat, and Jim Corbett in Uttarakhand. Our core expertise and years of
+                                experience bring the most appropriate property solutions on your table that you are looking
+                                for. We are just one call away at <a href="tel:+917293100100">+917293100100</a>, and our
+                                consultants will assist you with the first site visit to possession.</p>
+
+                            <h3>Top real estate consultants in Noida you can rely on</h3>
+                            <p>One question always pops up in the property buyer's mind: why should they hire the property
+                                consultants in Delhi NCR? Sumiram Sai Realtors consultants understand market insights and
+                                market trends, share listed properties, provide legal documentation support, and provide
+                                price negotiation assistance. As a property buyer or investor, you will be able to access
+                                premium residential and commercial projects.</p>
+                            <p>Sumiram Sai Realtors is registered with UP RERA as a real estate agent (UPRERAAGT21812), and
+                                our office is at G-192, Sector 63, Noida. We have an energetic team that brings exceptional
+                                real estate solutions, built on integrity and expertise. Visit the team profiles to know
+                                more. Our client-centric approach and ethical practices ensure you get a transparent deal on
+                                your investment. We use our broad market network to bring the most desirable properties that
+                                align with your goals and budgets.</p>
+                            <p>Our real estate advisory work was recognised by ET Leadership Excellence Awards 2024, which
+                                is another milestone achieved by the Sumiram Sai Realtors in the most competitive field. Our
+                                valuable clients' feedback justifies our hard work, which is more than trophies. Read the
+                                Sumiram Sai Realtors reviews that showcase our clients' trust in our real estate agency in
+                                Noida. As your trustworthy property advisor in Noida, we understand every inch of property
+                                matters in real estate. That's why we tirelessly help you understand the real figures of the
+                                property, what the paperwork shows, and what is right or wrong for you.</p>
+
+                            <h3>Commercial Property in Noida: shops, showrooms, and offices</h3>
+                            <p>People who usually search commercial property for sale in Noida but get easily confused about
+                                which one to choose: shop or office. Both properties have their own purpose and use.</p>
+                            <p><strong>Shops and Showrooms:</strong> Foot traffic does matter before investing in commercial
+                                property for rent in Noida. If you're planning to buy a retail shop or food court unit in
+                                Noida, NCR, it is a great opportunity to reach thousands of visitors who are gourmets and
+                                love to shop from high-fashion brands. Commercial shops in Noida's busy mixed-use projects
+                                can attract steady tenants, but ground-floor and upper-floor units behave very differently.
+                                Ask which retail space for sale in Noida opens onto the street and which sits behind a
+                                lobby.</p>
+                            <p><strong>Offices:</strong> Office space for sale in Noida suits buyers who want a long lease
+                                to a business tenant, or who plan to run their own firm from the unit. Commercial office
+                                space in Noida can stay vacant longer than a good shop, so read the lease terms closely. If
+                                you want to compare office space in Noida with a unit in another city, we can assist you
+                                from start to finish.</p>
+                            <p><strong>Renting out or renting in:</strong> If you own a unit, we help you list commercial
+                                property for rent in Noida, find a verified tenant and draft the agreement. If you are the
+                                tenant, tell us your business and budget and we will suggest suitable units.</p>
+                            <p>Whether you are weighing commercial real estate in Noida against a flat or another asset, the
+                                answer depends on your budget, your holding period and how you manage a tenant. We do not
+                                quote income figures. A commercial property investment in Noida can be analysed based on the
+                                asking price against recent sales, the lease terms and how much of the project is occupied.
+                                Our <a href="https://sumiramsairealtors.com/emi-calculator">EMI calculator</a> helps you
+                                test whether a purchase fits your monthly budget, and our projects page lists current
+                                commercial space for sale in Noida and nearby cities.</p>
+
+                            <h3>Commercial property in Greater Noida, Greater Noida West and Noida Extension</h3>
+                            <p>Buyers looking at <a
+                                    href="https://sumiramsairealtors.com/project/mahagun-marina-walk-noida-extension">commercial
+                                    property in Greater Noida</a> should expect newer, larger projects and a market that is
+                                still taking shape. That is both the appeal and the risk, so the checks matter more here.
+                                Office space for sale in Greater Noida works best where institutions, IT parks and housing
+                                already create daily demand. The number of people currently living nearby, rather than the
+                                number of planned residents, determines the demand for shops for sale in Greater Noida. We
+                                consider all aspects to find any commercial property for sale in Greater Noida, including
+                                occupancy, lease terms and road access.</p>
+                            <p>Greater Noida West, also called Noida Extension, is a large and still-developing belt. Our
+                                real estate consultants in Noida cover commercial property in Greater Noida West, commercial
+                                property in Noida Extension and retail shops in Noida Extension, along with property in
+                                Greater Noida West of other kinds. People who are searching for property in Noida Extension
+                                usually ask about possession dates and access roads first.</p>
+
+                            <h3>Property in Ghaziabad and across Delhi NCR</h3>
+                            <p>Anyone searching for property in Delhi NCR soon finds the good options spread over several
+                                cities. As property dealers in Delhi NCR, we cover them together so you can compare in one
+                                conversation instead of calling a different agent for each city.</p>
+                            <p>For property in Ghaziabad we advise on residential apartments as well as shops and offices.
+                                If you are comparing <a
+                                    href="https://sumiramsairealtors.com/project/the-core-mall-ghaziabad">commercial
+                                    property in Ghaziabad</a>, the township belt around Crossing Republik and the
+                                established neighbourhood of Vaishali make a useful contrast, and the second has commercial
+                                property for sale in Ghaziabad on our <a
+                                    href="https://sumiramsairealtors.com/projects">projects page</a>.</p>
+                            <p>Our property consultants in Delhi NCR also handle enquiries about commercial property in
+                                Delhi NCR and commercial property for sale in Delhi NCR, along with residential purchases
+                                and tenant matching for flats. Whichever city you choose, the checks do not change: RERA
+                                status, title, builder record and a price comparison with nearby sales.</p>
+
+                            <h3>Property in Dholera, Gujarat and near Jim Corbett, Uttarakhand</h3>
+                            <p>Some clients want land rather than a unit, and a few want it far from the city. For them we
+                                keep a small set of projects and we are direct about what each one is and is not.</p>
+                            <p><strong>Dholera.</strong> Dholera is a planned Special Investment Region, and interest in
+                                property in Dholera comes from its long-term infrastructure plans. Much of the area is still
+                                being built, so Dholera real estate investment suits people who can wait years, not months.
+                                Before you book any of the <a
+                                    href="https://sumiramsairealtors.com/project/the-hanudharaa-dholera">Dholera smart city
+                                    plots</a> on our list, we check the layout approval, the title and the access to the
+                                plot, and we explain what the development timeline depends on. If you are comparing property
+                                in Gujarat with something closer to home, we set the options side by side.</p>
+                            <p><strong>Jim Corbett.</strong> Property in Jim Corbett attracts buyers looking for a holiday
+                                home or a future hospitality site, and most begin with <a
+                                    href="https://sumiramsairealtors.com/project/the-koru-ville">plots in Jim Corbett</a>.
+                                Land rules in Uttarakhand differ by use and by buyer, and they have changed in recent years,
+                                so we confirm your eligibility and the permitted use before you pay a booking amount. For
+                                property in Uttarakhand more broadly, we also explain what road access and local approvals
+                                mean for your plans.</p>
+
+                            <h3>What our real estate consultancy in Noida does for you</h3>
+                            <p>We keep the service list short, because each item is something the team does itself.</p>
+                            <ul>
+                                <li><strong>Property sales advisory:</strong> Shortlisting flats, shops and offices that
+                                    match your budget, with verified pricing and builder credentials.</li>
+                                <li><strong>Investment advisory:</strong> A view on RERA-approved projects that covers
+                                    location, developer record and demand, not just the brochure.</li>
+                                <li><strong>Market valuation:</strong> A ground-level estimate of what a shop, office, flat
+                                    or plot is worth today, based on recent transactions in the area.</li>
+                                <li><strong>Legal and compliance support:</strong> RERA registration checks, title
+                                    verification, builder-buyer agreement review and registry paperwork.</li>
+                                <li><strong>Commercial leasing:</strong> Finding tenants for shops, offices and retail
+                                    units, and matching verified tenants with flats, with the agreement drafted properly.
+                                </li>
+                                <li><strong>A dedicated consultant:</strong> One person handles your case from site visit to
+                                    possession, so you never have to repeat your requirements.</li>
+                            </ul>
+
+                            <h3>How we check a property before you see it</h3>
+                            <p>What separates top real estate consultants in Noida from the rest is the checking, not the
+                                pitch. Here is ours.</p>
+                            <ol>
+                                <li><strong>Understand the brief.</strong> Budget, purpose, holding period and whether you
+                                    need rent, resale or your own use.</li>
+                                <li><strong>Shortlist a few options.</strong> Fewer, better-matched properties instead of a
+                                    long catalogue.</li>
+                                <li><strong>Verify the project.</strong> UP RERA registration, approvals and the builder's
+                                    delivery record.</li>
+                                <li><strong>Check the price.</strong> Compare the asking rate with recent sales and listings
+                                    nearby.</li>
+                                <li><strong>Visit the site with you.</strong> Look at access, surroundings and what is
+                                    actually built, not only the model unit.</li>
+                                <li><strong>Review the paperwork.</strong> Title, builder-buyer agreement, payment plan and
+                                    registry documents.</li>
+                                <li><strong>Stay on until handover.</strong> The same consultant follows up on payments,
+                                    possession and, if needed, leasing.</li>
+                            </ol>
+
+                            <h3>Frequently asked questions</h3>
+
+                            <details name="faq">
+                                <summary>How do I choose the best property dealer in Noida?</summary>
+                                <p>Rankings of top property dealers in Noida differ from one list to the next, so use
+                                    criteria instead. Search the dealer's name or registration number in the registered
+                                    agents section of the UP RERA website at up-rera.in. Ask to see recent comparable prices
+                                    and insist on written paperwork. Check the project's own RERA number separately, because
+                                    an agent's registration does not approve the project they are selling.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>Is commercial property in Noida a good investment?</summary>
+                                <p>It can be, but the result depends on the location, the project's footfall or employer
+                                    demand, the lease terms and how long you hold. Rental income varies from unit to unit,
+                                    and no honest consultant can promise a figure. Compare the asking price with recent
+                                    sales and look at how many units in the project are already occupied.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>Should I buy a shop or an office space in Noida?</summary>
+                                <p>Shops depend on footfall and suit buyers who can attract retail or food tenants. Office
+                                    space depends on employer demand and often comes with longer leases, but may stay vacant
+                                    longer. Choose based on the tenant you can realistically find and how long you can wait
+                                    for one.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>Which areas do you cover in Greater Noida West and Noida Extension?</summary>
+                                <p>We advise on commercial and residential property across both, from retail shops to office
+                                    units and flats. Availability and prices change, so call us for the current list and we
+                                    will match it to your budget and purpose.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>Can you help with commercial property for rent in Noida?</summary>
+                                <p>Yes. If you own a shop, office or retail unit, we find and verify tenants and prepare the
+                                    agreement. We do the same for residential flats. If you are the one looking to rent,
+                                    tell us your business type and budget and we will suggest suitable units.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>Do you only work in Noida?</summary>
+                                <p>No. Besides Noida, Greater Noida and Ghaziabad, we advise on select projects in Dholera,
+                                    Gujarat, and near Jim Corbett, Uttarakhand. Our office is in Sector 63, Noida, and we
+                                    can brief you by phone and arrange site visits for projects outside the city.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>Is Dholera a safe place to invest?</summary>
+                                <p>Nobody can call any investment safe, and Dholera is a long-horizon one because the
+                                    planned infrastructure is still developing. Check the layout approval, the title, road
+                                    access and the development status, and put in only money you can leave untouched for
+                                    several years.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>Can anyone buy a plot near Jim Corbett?</summary>
+                                <p>It depends on the land's permitted use and on the buyer, and Uttarakhand's land rules
+                                    have been amended in recent years. We confirm eligibility and land use for your case
+                                    before you pay any booking amount.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>What documents should I check before buying commercial property?</summary>
+                                <p>Ask for the project's UP RERA registration, the land title, the building approval, the
+                                    occupancy certificate where the building is complete, and any NOCs the project needs. We
+                                    review these with you as part of our legal and compliance support.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>Where can I read Sumiram Sai Realtors reviews?</summary>
+                                <p>Search for Sumiram Sai Realtors on Google and open the reviews on our business profile.
+                                    Read the recent ones, and look for reviews that describe specific work rather than
+                                    general praise.</p>
+                            </details>
+                            <details name="faq">
+                                <summary>Where is Sumiram Sai Realtors located and how do I contact you?</summary>
+                                <p>Our office is at G-192, Sector 63, Noida, Uttar Pradesh 201301. Call <a
+                                        href="tel:+917293100100">+91 7293 100 100</a> or write to <a
+                                        href="mailto:info@sumiramsairealtors.com">info@sumiramsairealtors.com</a>.</p>
+                            </details>
+                        </div>
+
+                        <button type="button" class="ssr-btn" aria-expanded="false" aria-controls="ssrMore">Read
+                            More</button>
+
+                    </div>
+                </section>
+
+                @php
+                    // Apni image ke file names yahan likhein (public/image/awards/ ke andar)
+                    $awards = [
+                        [
+                            'img' => asset('assets/frontend/images/dubai.jpeg'),
+                            'title' => 'ET Leadership Excellence Awards 2024 in Real Estate Advisory',
+                            'url' => '#'
+                        ],
+                        [
+                            'img' => asset('assets/frontend/images/navratri.jpeg'),
+                            'title' => 'Navratri Garba Utsav Event 2024',
+                            'url' => '#'
+                        ],
+                        [
+                            'img' => asset('assets/frontend/images/etaward.jpeg'),
+                            'title' => 'CA Chapter in Bahrain',
+                            'url' => '#'
+                        ],
+                    ];
+                @endphp
+
+                <section class="awd" aria-labelledby="awd-title">
+                    <div class="awd-head">
+                        <p class="awd-kicker">Awards</p>
+                        <h2 id="awd-title">Recognized by the Best</h2>
+                        <p class="awd-lede">A dedicated team of professionals bringing expertise, vision, and passion to
+                            every project we deliver.</p>
+                    </div>
+
+                    <div class="awd-grid">
+                        @foreach ($awards as $award)
+                            <a class="awd-card" href="{{ $award['url'] }}">
+                                <span class="awd-photo">
+                                    <img src="{{ asset($award['img']) }}" alt="{{ $award['title'] }}" loading="lazy">
+                                    <span class="awd-arrow" aria-hidden="true">↗</span>
+                                </span>
+                                <span class="awd-name">{{ $award['title'] }}</span>
+                            </a>
+                        @endforeach
+
+                        <aside class="awd-panel">
+                            <img src="{{ asset('assets/frontend/images/stamp.png') }}" alt="Sumiram Sai Realtors seal"
+                                width="140" height="140">
+                            <h3>Proudly recognized with leading real estate awards for excellence.</h3>
+                            <p>Honored with industry awards for excellence in real estate.</p>
+                        </aside>
+                    </div>
+                </section>
+
+                <section id="shr_wrapper" aria-label="Google Reviews">
+
+                    <div class="shr_header_box">
+                        <div class="shr_google_left">
+                            <img src="https://cdn-icons-png.flaticon.com/512/300/300221.png" class="shr_google_logo"
+                                alt="Google" width="28" height="28">
+                            <span class="shr_title">Google Reviews</span>
+                            <span class="shr_rating"></span>
+                        </div>
+                        <div>
+                            <a href="https://maps.google.com/maps?cid=1407523523043493200" class="shr_link" target="_blank"
+                                rel="noopener">See all reviews →</a>
+                            <a href="https://g.page/r/CVCFA9Qvh4gTEAE/review" class="shr_link" target="_blank"
+                                rel="noopener">Write a review</a>
+                        </div>
+                    </div>
+
+                    <div class="shr_carousel_wrapper">
+                        <button type="button" class="shr_btn" data-dir="-1" aria-label="Previous review">❮</button>
+                        <div class="shr_carousel">
+                            <div class="shr_track" id="shr_track"></div>
+                        </div>
+                        <button type="button" class="shr_btn" data-dir="1" aria-label="Next review">❯</button>
+                    </div>
+
+                </section>
 
                 <div data-testid="home-dest-cover-stack" class="cover-stack is-shutter" data-cover-stack="true"
                     data-dest-cover="true"
@@ -1696,8 +2013,8 @@
                     </section>
 
                     <!-- ==========================================
-                                     EMAAR DESTINATION MOSAIC SECTION
-                                ========================================== -->
+                                             EMAAR DESTINATION MOSAIC SECTION
+                                        ========================================== -->
 
 
                     <section id="destinations" class="dest-mosaic" data-dest-mosaic="true">

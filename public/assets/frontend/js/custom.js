@@ -342,3 +342,103 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener('click', play, { once: true });
   document.addEventListener('touchstart', play, { once: true });
 });
+(function () {
+    var btn = document.querySelector('.ssr-btn');
+    var more = document.getElementById('ssrMore');
+    btn.addEventListener('click', function () {
+        more.hidden = !more.hidden;
+        btn.textContent = more.hidden ? 'Read More' : 'Read Less';
+        btn.setAttribute('aria-expanded', String(!more.hidden));
+    });
+})();
+window.initShrReviews = async function () {
+  var root = document.getElementById('shr_wrapper');
+  var track = document.getElementById('shr_track');
+  var LIMIT = 90;
+
+  function el(tag, cls, text) {
+    var node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text) node.textContent = text;
+    return node;
+  }
+  function stars(n) {
+    var full = Math.round(n);
+    return '★'.repeat(full) + '☆'.repeat(5 - full);
+  }
+
+  function makeCard(r) {
+    var who = r.authorAttribution || {};
+    var card = el('div', 'shr_card');
+    var user = el('div', 'shr_user');
+    var left = el('a', 'shr_user_left');
+    left.href = who.uri || '#';
+    left.target = '_blank';
+    left.rel = 'noopener';
+    if (who.photoURI) {
+      var photo = el('img', 'shr_avatar');
+      photo.src = who.photoURI;
+      photo.alt = '';
+      photo.referrerPolicy = 'no-referrer';
+      left.appendChild(photo);
+    }
+    left.appendChild(el('span', 'shr_name', who.displayName));
+
+    var icon = el('img', 'shr_g_icon');
+    icon.src = 'https://cdn-icons-png.flaticon.com/512/300/300221.png';
+    icon.alt = 'Google';
+    user.append(left, icon);
+
+    var full = r.text || '';
+    var long = full.length > LIMIT;
+    var short = long ? full.slice(0, LIMIT) + '...' : full;
+    var p = el('p', 'shr_review_text');
+    var body = el('span', '', short);
+    p.appendChild(body);
+
+    if (long) {
+      var more = el('button', 'shr_read_more', 'Read more');
+      more.type = 'button';
+      more.addEventListener('click', function () {
+        var open = more.textContent === 'Read more';
+        body.textContent = open ? full : short;
+        more.textContent = open ? 'Read less' : 'Read more';
+      });
+      p.append(el('br'), more);
+    }
+
+    card.append(user, el('div', 'shr_stars', stars(r.rating)), p,
+      el('small', 'shr_time', r.relativePublishTimeDescription));
+    return card;
+  }
+
+  try {
+    const { Place } = await google.maps.importLibrary('places');
+    const place = new Place({ id: 'ChIJP9W6dz3vDDkRUIUD1C-HiBM' });
+    await place.fetchFields({ fields: ['rating', 'userRatingCount', 'reviews'] });
+
+    var rating = root.querySelector('.shr_rating');
+    rating.append(el('b', '', String(place.rating)), ' ',
+      el('span', 'shr_stars', stars(place.rating)), ' (' + place.userRatingCount + ')');
+
+    (place.reviews || []).forEach(function (r) { track.appendChild(makeCard(r)); });
+  } catch (error) {
+    console.error('Google reviews error:', error);
+    track.textContent = 'Reviews abhi load nahi ho paye.';
+  }
+
+  function moveSlide(dir) {
+    var card = track.querySelector('.shr_card');
+    if (!card) return;
+    var atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 5;
+    if (dir > 0 && atEnd) track.scrollTo({ left: 0, behavior: 'smooth' });
+    else track.scrollBy({ left: dir * (card.offsetWidth + 20), behavior: 'smooth' });
+  }
+
+  root.querySelectorAll('.shr_btn').forEach(function (b) {
+    b.addEventListener('click', function () { moveSlide(Number(b.dataset.dir)); });
+  });
+  setInterval(function () { if (!root.matches(':hover')) moveSlide(1); }, 5000);
+};
+
+<script async src="https://maps.googleapis.com/maps/api/js?key={{ config('services.google.maps_key') }}&loading=async&callback=initShrReviews"></script>
