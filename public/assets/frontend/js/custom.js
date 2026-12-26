@@ -442,3 +442,13 @@ window.initShrReviews = async function () {
 };
 
 <script async src="https://maps.googleapis.com/maps/api/js?key={{ config('services.google.maps_key') }}&loading=async&callback=initShrReviews"></script>
+(function () {
+    var root = document.querySelector('.mls');
+    var track = root.querySelector('.mls-track');
+    root.querySelectorAll('.mls-nav button').forEach(function (b) {
+        b.addEventListener('click', function () {
+            var step = track.querySelector('.mls-card').offsetWidth + 24;
+            track.scrollBy({ left: Number(b.dataset.dir) * step, behavior: 'smooth' });
+        });
+    });
+})();

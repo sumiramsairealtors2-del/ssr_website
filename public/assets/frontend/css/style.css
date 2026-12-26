@@ -1554,3 +1554,320 @@
 }
 
 /* ... home  google reviews   end  ............*/
+/* ... about us jounery start ..............*/
+.mls {
+    position: relative;
+    z-index: 19;
+    background: #0b0a08;
+    color: #cfcac1;
+    padding: 80px 20px;
+    text-align: center
+}
+
+.mls-kicker {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: #aaa59d
+}
+
+.mls h2,
+.mls h3 {
+    font-family: Candara, Catamaran, "Segoe UI", sans-serif;
+    font-weight: 400;
+    color: #f5f2ec
+}
+
+.mls h2 {
+    font-size: clamp(30px, 4.5vw, 56px);
+    margin: 12px 0 40px
+}
+
+.mls-track {
+    display: flex;
+    gap: 24px;
+    max-width: 1300px;
+    margin: 0 auto;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none
+}
+
+.mls-card {
+    flex: 0 0 calc((100% - 72px)/4);
+    box-sizing: border-box;
+    scroll-snap-align: start;
+    padding: 24px 16px;
+    line-height: 1.7
+}
+
+.mls-card img {
+    width: 190px;
+    height: 190px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 50%
+}
+
+.mls .mls-year {
+    color: #d4ad62;
+    font-size: 28px;
+    margin: 20px 0 8px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #35312a
+}
+
+.mls h3 {
+    font-size: 24px;
+    margin: 12px 0
+}
+
+.mls-nav button {
+    width: 48px;
+    height: 48px;
+    margin: 24px 6px 0;
+    border-radius: 50%;
+    border: 1px solid #f5f2ec;
+    background: transparent;
+    color: #f5f2ec;
+    cursor: pointer
+}
+
+@media (max-width:1100px) {
+    .mls-card {
+        flex-basis: calc((100% - 48px)/3)
+    }
+}
+
+@media (max-width:800px) {
+    .mls-card {
+        flex-basis: calc((100% - 24px)/2)
+    }
+}
+
+@media (max-width:520px) {
+    .mls-card {
+        flex-basis: 100%
+    }
+}
+
+/* ... about us jounery end ............*/
+/* ... about why we used start ...............*/
+.wsr {
+    position: relative;
+    z-index: 19;
+    background: transparent;
+    color: #444;
+    padding: 80px 20px;
+    line-height: 1.7
+}
+
+.wsr-wrap {
+    max-width: 1200px;
+    margin: 0 auto
+}
+
+.wsr-head,
+.wsr-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start
+}
+
+.wsr-head {
+    margin-bottom: 48px
+}
+
+.wsr-kicker {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: #666
+}
+
+.wsr h2 {
+    font-family: Candara, Catamaran, "Segoe UI", sans-serif;
+    font-weight: 400;
+    font-size: clamp(30px, 4vw, 52px);
+    line-height: 1.2;
+    color: #111;
+    margin: 12px 0 0
+}
+
+.wsr-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    border: 1px solid #111;
+    color: #111;
+    text-decoration: none
+}
+
+.wsr-btn:hover {
+    background: #111;
+    color: #fff
+}
+
+.wsr-photo {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 12px
+}
+
+.wsr details {
+    border-bottom: 1px solid #ddd;
+    padding: 18px 0
+}
+
+.wsr summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    list-style: none;
+    cursor: pointer;
+    font-size: 22px;
+    color: #111
+}
+
+.wsr summary::-webkit-details-marker {
+    display: none
+}
+
+.wsr summary::after {
+    content: "+"
+}
+
+.wsr details[open] summary::after {
+    content: "−"
+}
+
+.wsr details p {
+    margin: 12px 0 0
+}
+
+@media (max-width:800px) {
+
+    .wsr-head,
+    .wsr-body {
+        grid-template-columns: 1fr;
+        gap: 24px
+    }
+
+    .wsr-photo {
+        height: 300px
+    }
+}
+
+/* ... about why we used end...........*/
+/* ... logo slider start .......*/
+.brd {
+    position: relative;
+    z-index: 19;
+    background: #fff;
+    padding: 30px 20px
+}
+
+.brd-wrap {
+    display: flex;
+    align-items: center;
+    max-width: 1640px;
+    margin: 0 auto
+}
+
+.brd-title {
+    flex: 0 0 330px;
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0;
+    border-right: 1px solid #ddd;
+    font-size: 22px;
+    line-height: 1.7;
+    color: #12332b
+}
+
+.brd-title br {
+    display: block
+}
+
+.brd-view {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    margin-left: 75px;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 15%, #000 85%, transparent)
+}
+
+.brd-track {
+    display: flex;
+    width: max-content;
+    animation: brd-scroll 30s linear infinite
+}
+
+.brd-group {
+    display: flex;
+    gap: 20px;
+    padding: 10px 20px 10px 0
+}
+
+.brd-card {
+    width: 265px;
+    height: 111px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: #fff
+}
+
+.brd-card img {
+    max-width: 70%;
+    max-height: 64px;
+    object-fit: contain
+}
+
+@keyframes brd-scroll {
+    to {
+        transform: translateX(-50%)
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    .brd-track {
+        animation: none
+    }
+}
+
+@media (max-width:800px) {
+    .brd-wrap {
+        flex-direction: column
+    }
+
+    .brd-title {
+        flex: none;
+        border: 0;
+        text-align: center;
+        margin-bottom: 16px
+    }
+
+    .brd-view {
+        flex: none;
+        width: 100%;
+        margin-left: 0
+    }
+
+    .brd-card {
+        width: 180px;
+        height: 90px
+    }
+}
+
+/* ... logo slider end............*/

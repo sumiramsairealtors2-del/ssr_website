@@ -1958,7 +1958,7 @@
                                 rel="noopener">Write a review</a>
                         </div>
                     </div>
-
+ 
                     <div class="shr_carousel_wrapper">
                         <button type="button" class="shr_btn" data-dir="-1" aria-label="Previous review">❮</button>
                         <div class="shr_carousel">
