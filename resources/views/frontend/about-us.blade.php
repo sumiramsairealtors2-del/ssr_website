@@ -446,7 +446,7 @@
 
                                         </dl>
                                         <!-- <p class="AEBIJa_ab-fine" id="nav-note" style="margin-top: 22px;">*As of September 2026, based on asset
-                                                        valuations conducted by an independent third-party valuer.</p> -->
+                                                            valuations conducted by an independent third-party valuer.</p> -->
                                         <div data-testid="about-emaar-split"
                                             class="AEBIJa_ab-split AEBIJa_ab-band--sm is-in is-done" data-em-reveal=""
                                             style="padding-bottom: 0px;">
@@ -551,25 +551,31 @@
                             </div>
                         </section>
                         @php
-                            $logos = ['1.png', '2.png', '3.png', '4.png', '5.png']; // public/image/branding/ mein rakhein
+                            $logos = ['1.png', '2.png', '3.png', '4.png', '5.png'];
                         @endphp
 
                         <section class="brd" aria-labelledby="brd-title">
                             <div class="brd-wrap">
-                                <p class="brd-title" id="brd-title">We’re Proud To Partner<br>With Best-In-Class Clients</p>
+                                <p class="brd-title" id="brd-title">
+                                    We’re Proud To Partner<br>With Best-In-Class Clients
+                                </p>
 
                                 <div class="brd-view">
                                     <div class="brd-track">
-                                        {{-- Do group, taaki loop bina ruke chale --}}
+
                                         @foreach ([false, true] as $copy)
                                             <div class="brd-group" @if ($copy) aria-hidden="true" @endif>
+
                                                 @foreach ([...$logos, ...$logos] as $logo)
                                                     <div class="brd-card">
-                                                        <img src="{{ $logo }}" alt="{{ $copy ? '' : 'Brand partner logo' }}">
+                                                        <img src="{{ asset('assets/frontend/images/' . $logo) }}"
+                                                            alt="{{ $copy ? '' : 'Brand partner logo' }}" loading="lazy">
                                                     </div>
                                                 @endforeach
+
                                             </div>
                                         @endforeach
+
                                     </div>
                                 </div>
                             </div>
