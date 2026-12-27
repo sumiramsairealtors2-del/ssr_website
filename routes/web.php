@@ -29,10 +29,10 @@ Route::middleware('auth')->group(function () {
 Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('/about-us', [HomeController::class, 'aboutUs'])->name('about');
 Route::get('/projects', [HomeController::class, 'projects'])->name('projects');
-Route::get('/our-communities', [HomeController::class, 'ourCommunities'])->name('communities');
-Route::get('/recently-completed-projects', [HomeController::class, 'recentlyCompletedProjects'])->name('recently.completed.projects');
+Route::get('/blogs', [HomeController::class, 'blogs'])->name('blogs');
+Route::get('/leadership_board', [HomeController::class, 'leadershipBoard'])->name('leadership.board');
 Route::get('/contact-us', [HomeController::class, 'contactUs'])->name('contact');
-
+Route::get('/emi-calculator', [HomeController::class, 'emicalculator'])->name('emi.calculator');
 // Admin panel
 Route::middleware(['auth', 'admin'])
     ->prefix('admin')

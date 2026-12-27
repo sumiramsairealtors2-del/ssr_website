@@ -19,16 +19,20 @@ class HomeController extends Controller
     {
         return view('frontend.projects');
     }
-    public function ourCommunities()
+    public function blogs()
     {
-        return view('frontend.our-communities');
+        return view('frontend.blogs');
     }
-    public function recentlyCompletedProjects()
+    public function leadershipBoard()
     {
-        return view('frontend.recently-completed-projects');
+        return view('frontend.leadership_board');
     }
      public function contactUs()
     {
         return view('frontend.contact-us');
+    }
+      public function emicalculator()
+    {
+        return view('frontend.emi-calculator');
     }
 }

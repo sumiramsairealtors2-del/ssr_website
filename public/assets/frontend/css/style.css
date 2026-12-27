@@ -1871,3 +1871,241 @@
 }
 
 /* ... logo slider end............*/
+/* ... leadership_board start............*/
+.ceo-section {
+    position: relative;
+    z-index: 19;
+    background: #fff;
+    padding: 80px 20px;
+    box-sizing: border-box
+}
+
+.ceo-section * {
+    box-sizing: border-box
+}
+
+.ceo-section .dc-rule {
+    width: 70px;
+    height: 3px;
+    background: #9a6f1e;
+    margin: 0 auto 24px
+}
+
+.ceo-header {
+    text-align: center;
+    margin-bottom: 48px
+}
+
+.ceo-header h2 {
+    margin: 0;
+    font-family: Candara, Catamaran, "Segoe UI", sans-serif;
+    font-weight: 400;
+    font-size: clamp(30px, 4.5vw, 52px);
+    line-height: 1.2;
+    color: #111
+}
+
+.ceo-header em {
+    color: #9a6f1e
+}
+
+.ceo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+    max-width: 960px;
+    margin: 0 auto
+}
+
+.ceo-card {
+    position: relative;
+    border: 1px solid #e5e0d6;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #fff
+}
+
+.ceo-img-wrap {
+    aspect-ratio: 4/5;
+    overflow: hidden
+}
+
+.ceo-img-wrap img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top
+}
+
+.ceo-badge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.ceo-badge svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: #d4ad62;
+    stroke-width: 2
+}
+
+.ceo-body {
+    padding: 24px
+}
+
+.ceo-num {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: #9a6f1e
+}
+
+.ceo-name {
+    margin: 8px 0 0;
+    font-size: 26px;
+    color: #111
+}
+
+.ceo-divider {
+    width: 40px;
+    height: 2px;
+    background: #9a6f1e;
+    margin: 16px 0
+}
+
+.ceo-bio {
+    margin: 0;
+    line-height: 1.7;
+    color: #555
+}
+
+@media (max-width:700px) {
+    .ceo-grid {
+        grid-template-columns: 1fr;
+        max-width: 420px
+    }
+}
+
+/* ... leadership_board end............*/
+/* ... The Director's Corner start............*/
+.dir-section {
+    position: relative;
+    z-index: 19;
+    background: #fff;
+    padding: 80px 20px;
+    box-sizing: border-box
+}
+
+.dir-section * {
+    box-sizing: border-box
+}
+
+.dir-section .dc-rule {
+    width: 70px;
+    height: 3px;
+    background: #9a6f1e;
+    margin: 0 auto 24px
+}
+
+.dir-intro {
+    max-width: 720px;
+    margin: 0 auto 48px;
+    text-align: center;
+    line-height: 1.7;
+    color: #555
+}
+
+.dir-intro h2 {
+    margin: 0 0 16px;
+    font-family: Candara, Catamaran, "Segoe UI", sans-serif;
+    font-weight: 400;
+    font-size: clamp(30px, 4.5vw, 52px);
+    line-height: 1.2;
+    color: #111
+}
+
+.dir-intro em {
+    color: #9a6f1e
+}
+
+.dir-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1100px;
+    margin: 0 auto
+}
+
+.dir-card {
+    border: 1px solid #e5e0d6;
+    border-radius: 14px;
+    padding: 32px 24px;
+    text-align: center;
+    background: #fff
+}
+
+.dir-avatar {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #d4ad62
+}
+
+.dir-avatar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top
+}
+
+.dir-name {
+    margin: 0 0 12px;
+    font-size: 22px;
+    color: #111
+}
+
+.dir-desc {
+    margin: 0;
+    line-height: 1.7;
+    color: #555
+}
+
+@media (max-width:900px) {
+    .dir-grid {
+        grid-template-columns: 1fr;
+        max-width: 460px
+    }
+}
+
+/* ... The Director's Corner end............*/
+/* ... emi-calculator start............*/
+.emi{position:relative;z-index:19;background:#fff;padding:70px 20px;color:#444}
+.emi *{box-sizing:border-box}
+.emi-head{max-width:720px;margin:0 auto 40px;text-align:center;line-height:1.7}
+.emi h2{font-family:Candara,Catamaran,"Segoe UI",sans-serif;font-weight:400;font-size:clamp(30px,4.5vw,52px);color:#111;margin:0 0 12px}
+.emi-wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;max-width:1000px;margin:0 auto}
+.emi label{display:block;font-weight:600;margin:0 0 8px;color:#111}
+.emi input[type=number]{width:100%;padding:12px;border:1px solid #ddd;border-radius:8px;font-size:18px}
+.emi input[type=range]{width:100%;margin:10px 0 26px;accent-color:#9a6f1e}
+.emi-result{background:#12110f;color:#cfcac1;border-radius:14px;padding:32px}
+.emi-result p{margin:0}
+.emi-result strong{display:block;font-size:40px;color:#d4ad62;margin:8px 0 20px}
+.emi-result dl{margin:0 0 20px}
+.emi-result dl div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid #35312a}
+.emi-result dd{margin:0;color:#fff}
+@media (max-width:760px){.emi-wrap{grid-template-columns:1fr}}
+/* ... emi-calculator end............*/

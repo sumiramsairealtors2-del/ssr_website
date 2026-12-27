@@ -452,3 +452,33 @@ window.initShrReviews = async function () {
         });
     });
 })();
+(function () {
+    var root = document.querySelector('.emi');
+    var $ = function (id) { return document.getElementById('emi-' + id); };
+    var money = function (n) { return '₹ ' + Math.round(n).toLocaleString('en-IN'); };
+
+    function calculate() {
+        var p = Number($('amount').value);
+        var r = Number($('rate').value) / 1200;
+        var n = Math.round(Number($('years').value) * 12);
+
+        if (!(p > 0 && r >= 0 && n > 0)) {
+            ['monthly', 'principal', 'interest', 'total'].forEach(function (id) { $(id).textContent = '—'; });
+            return;
+        }
+
+        var emi = r === 0 ? p / n : p * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1);
+        $('monthly').textContent = money(emi);
+        $('principal').textContent = money(p);
+        $('interest').textContent = money(emi * n - p);
+        $('total').textContent = money(emi * n);
+    }
+
+    root.querySelectorAll('input[type=range]').forEach(function (range) {
+        var box = document.getElementById(range.dataset.for);
+        range.addEventListener('input', function () { box.value = range.value; calculate(); });
+        box.addEventListener('input', function () { range.value = box.value; calculate(); });
+    });
+
+    calculate();
+})();

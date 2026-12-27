@@ -66,22 +66,26 @@
                     aria-haspopup="true" style="--i:0"
                     class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"
                     href="{{ route('projects') }}">
-                    New Launches
+                    Projects
                 </a>
 
                 <a data-testid="site-header-mega-trigger" data-mega-trigger="communities" aria-expanded="false"
                     aria-haspopup="true" style="--i:1"
                     class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"
-                    href="{{ route('communities') }}">
-                    Communities
+                    href="{{ route('blogs') }}">
+                    Blogs
                 </a>
 
                 <a data-testid="site-header-nav-link" style="--i:2"
                     class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"
-                    href="{{ route('recently.completed.projects') }}">
-                    Delivered
+                    href="{{ route('leadership.board') }}">
+                    Our Teams
                 </a>
-
+ <a data-testid="site-header-nav-link" style="--i:2"
+                    class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"
+                    href="{{ route('emi.calculator') }}">
+                   emi-calculator
+                </a>
                 <a data-testid="site-header-nav-link" style="--i:3"
                     class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"
                     href="{{ route('about') }}">
