@@ -81,10 +81,15 @@
                     href="{{ route('leadership.board') }}">
                     Our Teams
                 </a>
- <a data-testid="site-header-nav-link" style="--i:2"
+                <a data-testid="site-header-nav-link" style="--i:2"
                     class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"
                     href="{{ route('emi.calculator') }}">
-                   emi-calculator
+                    emi-calculator
+                </a>
+                <a data-testid="site-header-nav-link" style="--i:2"
+                    class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"
+                    href="{{ route('rera') }}">
+                    rera
                 </a>
                 <a data-testid="site-header-nav-link" style="--i:3"
                     class="mIo1JG_navLink bg-transparent px-px pt-1.5 pb-[7px] font-nav text-[11.5px] font-semibold uppercase tracking-[0.13em] whitespace-nowrap text-current no-underline cursor-pointer"

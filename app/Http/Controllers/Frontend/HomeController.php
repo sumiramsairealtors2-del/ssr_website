@@ -15,7 +15,7 @@ class HomeController extends Controller
     {
         return view('frontend.about-us');
     }
-     public function projects(): View
+    public function projects(): View
     {
         return view('frontend.projects');
     }
@@ -27,12 +27,28 @@ class HomeController extends Controller
     {
         return view('frontend.leadership_board');
     }
-     public function contactUs()
+    public function contactUs()
     {
         return view('frontend.contact-us');
     }
-      public function emicalculator()
+    public function emicalculator()
     {
         return view('frontend.emi-calculator');
+    }
+    public function rera()
+    {
+        return view('frontend.rera');
+    }
+    public function termsandconditions()
+    {
+        return view('frontend.terms-and-conditions');
+    }
+    public function Privacypolicy()
+    {
+        return view('frontend.Privacy-Policy');
+    }
+    public function disclaimer()
+    {
+        return view('frontend.disclaimer');
     }
 }

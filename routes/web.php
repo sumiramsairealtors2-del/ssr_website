@@ -23,7 +23,6 @@ Route::middleware('auth')->group(function () {
     // Delete account
     Route::delete('/profile', [ProfileController::class, 'destroy'])
         ->name('profile.destroy');
-
 });
 // Public frontend
 Route::get('/', [HomeController::class, 'index'])->name('home');
@@ -31,8 +30,12 @@ Route::get('/about-us', [HomeController::class, 'aboutUs'])->name('about');
 Route::get('/projects', [HomeController::class, 'projects'])->name('projects');
 Route::get('/blogs', [HomeController::class, 'blogs'])->name('blogs');
 Route::get('/leadership_board', [HomeController::class, 'leadershipBoard'])->name('leadership.board');
-Route::get('/contact-us', [HomeController::class, 'contactUs'])->name('contact');
+Route::get('/contact-us', [HomeController::class, 'contactUs'])->name('contact-us');
 Route::get('/emi-calculator', [HomeController::class, 'emicalculator'])->name('emi.calculator');
+Route::get('/rera', [HomeController::class, 'rera'])->name('rera');
+Route::get('/terms-and-conditions', [HomeController::class, 'termsandconditions'])->name('terms-and-conditions');
+Route::get('/Privacy-Policy', [HomeController::class, 'Privacypolicy'])->name('Privacy-Policy');
+Route::get('/disclaimer', [HomeController::class, 'disclaimer'])->name('disclaimer');
 // Admin panel
 Route::middleware(['auth', 'admin'])
     ->prefix('admin')
@@ -41,7 +44,6 @@ Route::middleware(['auth', 'admin'])
 
         Route::get('/dashboard', [DashboardController::class, 'index'])
             ->name('dashboard');
-
     });
 
 Route::middleware(['auth', 'admin'])
@@ -54,7 +56,6 @@ Route::middleware(['auth', 'admin'])
 
         Route::put('/settings', [SettingController::class, 'update'])
             ->name('settings.update');
-
-    });    
+    });
 // Breeze authentication routes
-require __DIR__.'/auth.php';
+require __DIR__ . '/auth.php';

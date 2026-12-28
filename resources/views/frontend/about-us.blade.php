@@ -335,7 +335,7 @@
                                                 href="{{ route('projects') }}">Investor relations</a><a
                                                 class="inline-flex items-center justify-center gap-[var(--em-button-gap)] min-h-[var(--em-control-min)] box-border rounded-em border py-3 max-w-full shrink-0 text-center whitespace-nowrap max-[900px]:whitespace-normal font-ui text-label font-semibold uppercase transition-colors duration-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink-primary px-6 tracking-[var(--p-ls-label)] border-action-secondary-border bg-transparent text-ink-primary hover:bg-action-wash"
                                                 data-testid="about-emaar-masthead-action"
-                                                href="{{ route('contact') }}">Contact us</a>
+                                                href="{{ route('contact-us') }}">Contact us</a>
                                         </div>
                                     </div>
                                 </div>
