@@ -3,6 +3,8 @@
 namespace App\Http\Controllers\Frontend;
 
 use App\Http\Controllers\Controller;
+use App\Models\Career;
+
 use Illuminate\View\View;
 
 class HomeController extends Controller
@@ -51,4 +53,16 @@ class HomeController extends Controller
     {
         return view('frontend.disclaimer');
     }
+    public function careers()
+    {
+        $career = Career::with('category')
+            ->where('id', 1)
+            ->where('is_published', true)
+            ->firstOrFail();
+
+        return view('frontend.careers', compact('career'));
+    }
+    // public function careers(){
+    //      return view('frontend.careers');
+    // }
 }

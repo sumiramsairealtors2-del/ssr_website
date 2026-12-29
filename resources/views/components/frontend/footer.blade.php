@@ -36,7 +36,7 @@
             <a href="{{ route('leadership.board') }}"> Our Teams</a>
             <a href="{{ route('emi.calculator') }}">Emi-calculator</a>
             <a href="{{ route('rera') }}">Rera</a>
-            <a href="#">Careers</a>
+            <a href="{{ route('careers') }}">Careers</a>
             <a href="#">Gallery</a>
             <a href="#">Faq</a>
         </nav>

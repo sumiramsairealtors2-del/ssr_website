@@ -5,6 +5,7 @@ use App\Http\Controllers\Frontend\HomeController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\Admin\SettingController;
+use App\Http\Controllers\Admin\CareerController;
 
 Route::middleware('auth')->group(function () {
 
@@ -36,6 +37,7 @@ Route::get('/rera', [HomeController::class, 'rera'])->name('rera');
 Route::get('/terms-and-conditions', [HomeController::class, 'termsandconditions'])->name('terms-and-conditions');
 Route::get('/Privacy-Policy', [HomeController::class, 'Privacypolicy'])->name('Privacy-Policy');
 Route::get('/disclaimer', [HomeController::class, 'disclaimer'])->name('disclaimer');
+Route::get('/careers', [HomeController::class, 'careers'])->name('careers');
 // Admin panel
 Route::middleware(['auth', 'admin'])
     ->prefix('admin')
@@ -44,18 +46,15 @@ Route::middleware(['auth', 'admin'])
 
         Route::get('/dashboard', [DashboardController::class, 'index'])
             ->name('dashboard');
-    });
-
-Route::middleware(['auth', 'admin'])
-    ->prefix('admin')
-    ->name('admin.')
-    ->group(function () {
-
         Route::get('/settings', [SettingController::class, 'index'])
             ->name('settings.index');
 
         Route::put('/settings', [SettingController::class, 'update'])
             ->name('settings.update');
+        Route::resource('careers', CareerController::class);
     });
+    
+
+
 // Breeze authentication routes
 require __DIR__ . '/auth.php';

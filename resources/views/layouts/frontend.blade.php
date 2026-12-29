@@ -7,6 +7,15 @@
 
     <title>@yield('title', 'Sumiram Sai Realtors')</title>
 
+    <title>@yield('title', config('app.name'))</title>
+
+    <meta name="description" content="@yield('meta_description', '')">
+
+    <meta name="keywords" content="@yield('meta_keywords', '')">
+
+    <link rel="canonical" href="@yield('canonical_url', url()->current())">
+
+    @stack('seo_schema')
     <link rel="stylesheet" href="{{ asset('assets/frontend/css/brand-entrance.css') }}">
     {{-- Playback modes: tab-session, every-load, homepage-only, once-per-visitor --}}
     <script data-playback="every-load" data-homepage="{{ request()->routeIs('home') ? 'true' : 'false' }}">
@@ -211,20 +220,22 @@
     <link rel="alternate" hreflang="ar" href="http://127.0.0.1:8000/">
     <link rel="alternate" hreflang="ru" href="http://127.0.0.1:8000/">
     <link rel="alternate" hreflang="x-default" href="http://127.0.0.1:8000/">
-    <meta property="og:title" content="Sumiram Sai Realtors — real estate consultants across Noida NCR, Gujarat & Uttarakhand.">
+    <meta property="og:title"
+        content="Sumiram Sai Realtors — real estate consultants across Noida NCR, Gujarat & Uttarakhand.">
     <meta property="og:description"
         content="Sumiram Sai Realtors — real estate consultants across Noida NCR, Gujarat & Uttarakhand. Find verified Commercial, Residential & Plots. Call +91 7293 100 100">
     <meta property="og:url" content="http://127.0.0.1:8000/">
     <meta property="og:image" content="{{ asset('assets/frontend/images/home_hero_landscape_3b3a13b054_prod.jpg') }}">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Sumiram Sai Realtors — real estate consultants across Noida NCR, Gujarat & Uttarakhand.">
+    <meta name="twitter:title"
+        content="Sumiram Sai Realtors — real estate consultants across Noida NCR, Gujarat & Uttarakhand.">
     <meta name="twitter:description"
         content="Sumiram Sai Realtors — real estate consultants across Noida NCR, Gujarat & Uttarakhand. Find verified Commercial, Residential & Plots. Call +91 7293 100 100">
     <meta name="twitter:image" content="{{ asset('assets/frontend/images/home_hero_landscape_3b3a13b054_prod.jpg') }}">
-    
+
     <script>
-        (function() {
+        (function () {
             var K = "chunk-reload",
                 P = "_r",
                 D = 1500,
@@ -241,8 +252,8 @@
                     var c = clean();
                     history.replaceState(history.state, "", c.pathname + c.search + c.hash)
                 }
-            } catch (e) {}
-            window.__chunkRetry = function() {
+            } catch (e) { }
+            window.__chunkRetry = function () {
                 if (busy) return true;
                 try {
                     var u = clean(),
@@ -262,22 +273,22 @@
             function later() {
                 setTimeout(window.__chunkRetry, D)
             }
-            addEventListener("error", function(e) {
+            addEventListener("error", function (e) {
                 var t = e.target,
                     s = t && (t.tagName === "SCRIPT" ? t.src : t.tagName === "LINK" ? t.href : "");
                 if (s && s.indexOf("/_next/static/") > -1) later()
             }, true);
-            addEventListener("unhandledrejection", function(e) {
+            addEventListener("unhandledrejection", function (e) {
                 if (e.reason && e.reason.name === "ChunkLoadError") later()
             });
         })();
     </script>
     <script>
-        addEventListener("error", function(e) {
+        addEventListener("error", function (e) {
             var t = e.target;
             t && t.tagName === "IMG" && t.setAttribute("data-img-failed", "")
         }, !0);
-        addEventListener("load", function(e) {
+        addEventListener("load", function (e) {
             var t = e.target;
             t && t.tagName === "IMG" && t.removeAttribute("data-img-failed")
         }, !0)
@@ -334,4 +345,5 @@
     @include('components.frontend.footer')
 
 </body>
+
 </html>
