@@ -61,6 +61,7 @@
             <label>Job Description</label>
             <textarea name="content" rows="8"
                       class="form-control">{{ old('content', $career->content ?? '') }}</textarea>
+                      
         </div>
 
     </div>

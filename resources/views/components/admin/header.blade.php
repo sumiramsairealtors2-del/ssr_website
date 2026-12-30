@@ -26,6 +26,7 @@
     <!-- JavaScript -->
     <script defer src="{{ asset('assets/admin/js/main-CWETtsia.js') }}"></script>
     <script defer src="{{ asset('assets/admin/js/index-B2hYmaoJ.js') }}"></script>
+    <script defer src="{{ asset('assets/admin/js/desgin.js') }}"></script>
 
 </head>
 
@@ -81,18 +82,8 @@
                             Settings
                         </a>
 
-
-                        {{-- Careers --}}
-                        <a href="{{ route('admin.careers.edit') }}" class="block px-4 py-3 rounded-lg hover:bg-gray-700 transition
-    {{ request()->routeIs('admin.careers.*') ? 'bg-gray-700 text-black' : 'text-gray-300' }}">
-
-                            <i class="fa-solid fa-briefcase me-2"></i>
-                            Careers
-                        </a>
-                        {{-- Careers Management --}}
-                        <a href="{{ route('admin.careers.index') }}" class="block px-4 py-3 rounded-lg hover:bg-gray-700 transition
-   {{ request()->routeIs('admin.careers.*') ? 'bg-gray-700 text-white' : 'text-gray-300' }}">
-
+                        <a href="{{ route('admin.careers.index') }}"
+                            class="block px-4 py-3 rounded-lg hover:bg-gray-700 transition">
                             <i class="fa-solid fa-briefcase me-2"></i>
                             Careers Management
                         </a>

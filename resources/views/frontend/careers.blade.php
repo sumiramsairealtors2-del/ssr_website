@@ -1,79 +1,87 @@
+
 @extends('layouts.frontend')
 
-@section('title', 'Careers')
-
-@section('title', $career->meta_title ?: $career->title)
-
-@section('meta_description', $career->meta_description ?: '')
-
-@section('meta_keywords', $career->tags ?: '')
-
-@section('canonical_url', $career->canonical_url ?: url('/careers'))
+@section('title', 'Career Opportunities | Sumiram Sai Realtors')
 
 @section('content')
 
-    <section class="careers-section">
+<section class="career-section">
 
-        <div class="container">
+    <div class="career-container">
 
-            <h1>{{ $career->title }}</h1>
-
-            @if($career->featured_image)
-
-                <img src="{{ asset('storage/' . $career->featured_image) }}" alt="{{ $career->title }}">
-
-            @endif
-
-            @if($career->category)
-                <p>{{ $career->category->name }}</p>
-            @endif
-
-            <div class="careers-content">
-
-                {!! nl2br(e($career->content)) !!}
-
-            </div>
-            <div class="career-details">
-
-                {{-- Career Title --}}
-                <h1>{{ $career->title }}</h1>
-
-                {{-- Location --}}
-                @if($career->location)
-                    <div class="career-location">
-                        <span>📍</span>
-                        <span>{{ $career->location }}</span>
-                    </div>
-                @endif
-
-                {{-- Salary --}}
-                @if($career->salary)
-                    <div class="career-salary">
-                        <span>💰</span>
-                        <span>{{ $career->salary }}</span>
-                    </div>
-                @endif
-
-                {{-- Career Content --}}
-                <div class="career-content">
-                    {!! $career->content !!}
-                </div>
-
-            </div>
+        <div class="career-heading">
+            <span>JOIN OUR TEAM</span>
+            <h1>Explore Career Opportunities</h1>
+            <p>
+                Build your career with Sumiram Sai Realtors.
+                Explore exciting opportunities and become part of our growing team.
+            </p>
         </div>
 
-    </section>
+        <div class="career-grid">
 
-    @if($career->schema_json)
+            @php
+                $positions = [
+                    [
+                        'title' => 'Team Leader',
+                        'subtitle' => 'Real Estate Sales & Business Development',
+                        'number' => '01',
+                        'location' => 'G-192 Sector 63 Noida Uttar Pradesh 201301',
+                    ],
+                    [
+                        'title' => 'Assistant Manager',
+                        'subtitle' => 'Real Estate Sales & Client Advisory',
+                        'number' => '02',
+                        'location' => 'G-192 Sector 63 Noida Uttar Pradesh 201301',
+                    ],
+                    [
+                        'title' => 'Senior Real Estate Sales Executive',
+                        'subtitle' => 'Commercial & Residential',
+                        'number' => '03',
+                        'location' => 'G-192 Sector 63 Noida Uttar Pradesh 201301',
+                    ],
+                    [
+                        'title' => 'Real Estate Sales Executive',
+                        'subtitle' => 'Commercial & Residential Properties',
+                        'number' => '04',
+                        'location' => 'G-192 Sector 63 Noida Uttar Pradesh 201301',
+                    ],
+                    [
+                        'title' => 'Telecaller',
+                        'subtitle' => 'Real Estate Lead Generation & Client Follow-Up',
+                        'number' => '05',
+                        'location' => 'G-192 Sector 63 Noida Uttar Pradesh 201301',
+                    ],
+                ];
+            @endphp
 
-        @push('seo_schema')
+            @foreach($positions as $position)
 
-            <script type="application/ld+json">
-                        {!! $career->schema_json !!}
-                    </script>
+                <div class="career-card">
 
-        @endpush
+                    <div class="career-card-top">
+                        <span>{{ $position['number'] }}</span>
+                        <span class="career-icon">↗</span>
+                    </div>
 
-    @endif
+                    <h2>{{ $position['title'] }}</h2>
+
+                    <p>{{ $position['subtitle'] }}</p>
+
+                    <p>{{ $position['location'] }}</p>
+
+                    <a href="{{ url('/contact') }}" class="career-btn">
+                        Apply Now <span>→</span>
+                    </a>
+
+                </div> 
+
+            @endforeach
+
+        </div>
+
+    </div>
+
+</section>
 
 @endsection

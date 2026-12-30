@@ -11,10 +11,10 @@
             <ul class="mb-0">
                 @foreach($errors->all() as $error)
                     <li>{{ $error }}</li>
-                @endforeach
+                @endforeach 
             </ul>
         </div>
-    @endif
+    @endif 
 
     <form action="{{ route('admin.careers.store') }}"
           method="POST"
