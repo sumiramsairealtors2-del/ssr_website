@@ -22,12 +22,13 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="{{ asset('assets/admin/css/main-Bx65roKN.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/admin/css/main.css') }}">
 
     <!-- JavaScript -->
     <script defer src="{{ asset('assets/admin/js/main-CWETtsia.js') }}"></script>
     <script defer src="{{ asset('assets/admin/js/index-B2hYmaoJ.js') }}"></script>
-    <script defer src="{{ asset('assets/admin/js/desgin.js') }}"></script>
-
+    <script src="https://cdn.jsdelivr.net/npm/tinymce@8.12.0/tinymce.min.js"></script>
+    <script src="{{ asset('assets/admin/js/desgin.js') }}"></script>
 </head>
 
 <body class="bg-muted dark:bg-default">
