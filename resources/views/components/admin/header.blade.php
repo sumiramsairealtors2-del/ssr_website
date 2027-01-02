@@ -16,7 +16,7 @@
         document.documentElement.classList.toggle(
             'dark',
             localStorage.theme === 'dark' ||
-            (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches),
+                (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches),
         );
     </script>
 
@@ -76,7 +76,8 @@
 
                         <!-- Settings -->
                         {{-- Settings --}}
-                        <a href="{{ route('admin.settings.index') }}" class="block px-4 py-3 rounded-lg hover:bg-gray-700 transition
+                        <a href="{{ route('admin.settings.index') }}"
+                            class="block px-4 py-3 rounded-lg hover:bg-gray-700 transition
     {{ request()->routeIs('admin.settings.*') ? 'bg-gray-700 text-black' : 'text-gray-300' }}">
 
                             <i class="fa-solid fa-gear me-2"></i>
@@ -87,6 +88,11 @@
                             class="block px-4 py-3 rounded-lg hover:bg-gray-700 transition">
                             <i class="fa-solid fa-briefcase me-2"></i>
                             Careers Management
+                        </a>
+                        <a href="{{ route('admin.career-applications.index') }}"
+                            class="block px-4 py-3 rounded-lg hover:bg-gray-700 transition">
+                            <i class="fa-solid fa-file-lines me-2"></i>
+                            Career Applications
                         </a>
                         <form method="POST" action="{{ route('logout') }}">
                             @csrf
@@ -251,11 +257,11 @@
                                     </span>
                                 </span>
                                 <span class=" text-muted sm:block"><svg xmlns="http://www.w3.org/2000/svg" width="16"
-                                        height="16" class="" aria-hidden="true" viewBox="0 0 24 24" fill="none"
-                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                        stroke-linejoin="round">
-                                        <path d="m6 9 6 6 6-6" />
-                                    </svg></span>
+                                    height="16" class="" aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="m6 9 6 6 6-6" />
+                                </svg></span>
                             </button>
                             <ul class="dropdown-menu dropdown-menu-end">
                                 <li>
@@ -274,20 +280,20 @@
                                     </a>
                                 </li>
                                 <li><a class="dropdown-item flex items-center gap-2" href="#"><svg
-                                            xmlns="http://www.w3.org/2000/svg" width="16" height="16" class=""
-                                            aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
-                                            <rect x="2" y="4" width="20" height="16" rx="2" />
-                                        </svg> Inbox</a></li>
+                                    xmlns="http://www.w3.org/2000/svg" width="16" height="16" class=""
+                                    aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                                </svg> Inbox</a></li>
                                 <li><a class="dropdown-item flex items-center gap-2" href="#"><svg
-                                            xmlns="http://www.w3.org/2000/svg" width="16" height="16" class=""
-                                            aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                            <path
-                                                d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" />
-                                            <circle cx="12" cy="12" r="3" />
-                                        </svg> Settings</a></li>
+                                    xmlns="http://www.w3.org/2000/svg" width="16" height="16" class=""
+                                    aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg> Settings</a></li>
                                 <li>
                                     <hr class="dropdown-divider" />
                                 </li>

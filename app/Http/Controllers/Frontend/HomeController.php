@@ -70,7 +70,14 @@ public function careers()
         ->latest()
         ->get();
 
-    return view('frontend.careers', compact('careers'));
+      return view('frontend.careers', compact('careers'));
 }
+public function careerDetails($slug)
+{
+    $career = \App\Models\Career::where('slug', $slug)
+        ->where('is_published', true)
+        ->firstOrFail();
 
+    return view('frontend.career-details', compact('career'));
+}
 }

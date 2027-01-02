@@ -680,3 +680,239 @@
     margin-bottom: 15px;
 }
 /* careers  edit pages end */
+/* careers  career-application start */
+
+/* =========================================
+   CAREER APPLICATIONS PAGE
+========================================= */
+
+.career-form-page {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* Page Header */
+
+.career-form-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.career-form-header h2 {
+    margin: 0 0 6px;
+}
+
+.career-form-header p {
+    margin: 0;
+}
+
+/* Application Count */
+
+.app-count {
+    padding: 8px 16px;
+    background: var(--cf-surface);
+    border: 1px solid var(--cf-border);
+    border-radius: var(--cf-radius);
+    font-size: .8125rem;
+    font-weight: 700;
+    white-space: nowrap;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   APPLICATION CARD
+========================================= */
+
+.career-form-card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.career-form-card-header {
+    padding: 18px 20px;
+    box-sizing: border-box;
+}
+
+.career-form-card-header h5 {
+    margin: 0;
+}
+
+/* =========================================
+   APPLICATION TABLE
+========================================= */
+
+.app-table-wrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    box-sizing: border-box;
+}
+
+.app-table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+    font-size: .8125rem;
+    white-space: nowrap;
+}
+
+.app-table th,
+.app-table td {
+    padding: 14px 18px;
+    text-align: left;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--cf-border);
+}
+
+.app-table th {
+    background: var(--cf-subtle);
+    color: var(--cf-muted);
+    font-size: .75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.app-table tbody tr:hover {
+    background: var(--cf-tint);
+}
+
+.app-table td form {
+    margin: 0;
+}
+
+/* Applicant Name */
+
+.app-name {
+    font-weight: 700;
+}
+
+/* Career Badge */
+
+.app-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    background: var(--cf-tint);
+    border: 1px solid var(--cf-border);
+    border-radius: 20px;
+}
+
+/* =========================================
+   CV DOWNLOAD BUTTON
+   ORIGINAL DESIGN PRESERVED
+========================================= */
+
+.app-btn {
+    display: inline-block;
+    padding: 7px 14px;
+    border: 1px solid var(--cf-primary);
+    border-radius: var(--cf-radius);
+    font-size: .75rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.app-btn-download {
+    background: var(--cf-primary);
+    color: #fff;
+}
+
+.app-btn-download:hover {
+    background: var(--cf-primary-hover);
+    color: #fff;
+}
+
+/* =========================================
+   DELETE BUTTON
+========================================= */
+
+.app-btn-delete {
+    background: #fff;
+    color: var(--cf-danger);
+    border-color: var(--cf-danger);
+}
+
+.app-btn-delete:hover {
+    background: var(--cf-danger);
+    color: #fff;
+}
+
+/* =========================================
+   EMPTY APPLICATIONS
+========================================= */
+
+.app-empty {
+    padding: 40px !important;
+    text-align: center !important;
+    color: var(--cf-muted);
+}
+
+/* =========================================
+   PAGINATION
+========================================= */
+
+.app-pagination {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px 18px;
+    box-sizing: border-box;
+    overflow-x: auto;
+}
+
+.app-pagination nav {
+    max-width: 100%;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .career-form-page {
+        padding: 0;
+    }
+
+    .career-form-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .career-form-card {
+        width: 100%;
+        padding: 0;
+    }
+
+    .career-form-card-header {
+        padding: 16px;
+    }
+
+    .app-table {
+        min-width: 900px;
+    }
+
+    .app-table th,
+    .app-table td {
+        padding: 12px;
+    }
+
+    .app-pagination {
+        padding: 12px;
+    }
+
+}
+
+/* careers  career-application end */

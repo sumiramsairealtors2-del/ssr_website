@@ -4,6 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Career extends Model
 {
@@ -36,4 +37,8 @@ class Career extends Model
     {
         return $this->belongsTo(Category::class);
     }
+    public function applications(): HasMany
+{
+    return $this->hasMany(CareerApplication::class);
+}
 }

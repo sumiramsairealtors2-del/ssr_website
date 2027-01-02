@@ -1,14 +1,13 @@
+
 @extends('layouts.frontend')
 
 @section('title', 'Career Opportunities | Sumiram Sai Realtors')
 
 @section('content')
 
-<link rel="stylesheet" href="{{ asset('assets/frontend/css/careers.css') }}">
-
 <section class="career-section">
 
-    <div class="career-container">
+    <div class="careers-wrap">
 
         <div class="career-heading">
             <span>JOIN OUR TEAM</span>
@@ -19,46 +18,66 @@
             </p>
         </div>
 
-       <div class="career-grid">
+        <div class="job-grid">
 
-    @forelse($careers as $career)
+            @forelse($careers as $career)
 
-        <div class="career-card">
+                <a class="job-card"
+                   href="{{ url('/career/'.$career->slug) }}">
 
-            <div class="career-card-top">
-                <span>
-                    {{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}
-                </span>
+                    <h2 class="job-title">
+                        {{ $career->title }}
+                    </h2>
 
-                <span class="career-icon">↗</span>
-            </div>
+                    <div class="job-meta">
 
-            <h2>{{ $career->title }}</h2>
+                        @if($career->location)
+                            <div class="job-meta-row">
+                                <svg viewBox="0 0 24 24"
+                                     fill="none"
+                                     stroke="currentColor"
+                                     stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
 
-            <p>
-                {{ $career->category?->name ?? 'Career Opportunity' }}
-            </p>
+                                {{ $career->location }}
+                            </div>
+                        @endif
 
-            @if($career->location)
-                <p>{{ $career->location }}</p>
-            @endif
+                    </div>
 
-            <a href="{{ url('/contact') }}" class="career-btn">
-                Apply Now →
-            </a>
+                    <div class="job-footer">
+
+                        <span class="job-type">
+                            {{ $career->type ?? 'Full-time' }}
+                        </span>
+
+                        <span class="job-link">
+                            Apply Now
+
+                            <svg viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="2.5">
+                                <path d="M5 12h14M13 6l6 6-6 6"/>
+                            </svg>
+                        </span>
+
+                    </div>
+
+                </a>
+
+            @empty
+
+                <div class="career-empty">
+                    <h3>No Current Openings</h3>
+                    <p>Please check again soon.</p>
+                </div>
+
+            @endforelse
 
         </div>
-
-    @empty
-
-        <div class="career-empty">
-            <h3>No Current Openings</h3>
-            <p>Please check again soon.</p>
-        </div>
-
-    @endforelse
-
-</div>
 
     </div>
 
