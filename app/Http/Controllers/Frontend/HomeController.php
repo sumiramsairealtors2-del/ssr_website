@@ -53,16 +53,24 @@ class HomeController extends Controller
     {
         return view('frontend.disclaimer');
     }
-    public function careers()
-    {
-        $career = Career::with('category')
-            ->where('id', 1)
-            ->where('is_published', true)
-            ->firstOrFail();
-
-        return view('frontend.careers', compact('career'));
-    }
-    // public function careers(){
-    //      return view('frontend.careers');
+    // public function careers()
+    // {
+    //     $career = Career::with('category')
+    //         ->where('id', 1)
+    //         ->where('is_published', true)
+    //         // ->firstOrFail();
+    //         ->first();
+    //     return view('frontend.careers', compact('career'));
     // }
+    
+public function careers()
+{
+    $careers = \App\Models\Career::with('category')
+        ->where('is_published', 1)
+        ->latest()
+        ->get();
+
+    return view('frontend.careers', compact('careers'));
+}
+
 }

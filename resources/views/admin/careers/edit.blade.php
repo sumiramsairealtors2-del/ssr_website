@@ -6,8 +6,8 @@
 
 <div class="career-form-page">
 
-    {{-- Page Header --}}
     <div class="career-form-header">
+
         <div>
             <h2>Edit Career</h2>
             <p>Update the details of this career opportunity.</p>
@@ -16,9 +16,9 @@
         <a href="{{ route('admin.careers.index') }}" class="career-back-btn">
             &larr; Back to Careers
         </a>
+
     </div>
 
-    {{-- Validation Errors --}}
     @if($errors->any())
         <div class="alert alert-danger career-form-alert">
             <strong>Please correct the following errors:</strong>
@@ -31,7 +31,6 @@
         </div>
     @endif
 
-    {{-- Career Form Card --}}
     <div class="career-form-card">
 
         <div class="career-form-card-header">
@@ -47,17 +46,22 @@
             @method('PUT')
 
             <div class="career-form-body">
+
                 @include('admin.careers._form')
+
             </div>
 
             <div class="career-form-footer">
-                <a href="{{ route('admin.careers.index') }}" class="btn-cancel-career">
+
+                <a href="{{ route('admin.careers.index') }}"
+                   class="btn-cancel-career">
                     Cancel
                 </a>
 
                 <button type="submit" class="btn-save-career">
                     Update Career
                 </button>
+
             </div>
 
         </form>
@@ -67,6 +71,12 @@
 </div>
 
 @endsection
+
 @push('scripts')
+
+    <script src="https://cdn.jsdelivr.net/npm/tinymce@7/tinymce.min.js"></script>
+
+
     <script src="{{ asset('assets/admin/js/desgin.js') }}?v=1"></script>
-@endpush 
+
+@endpush

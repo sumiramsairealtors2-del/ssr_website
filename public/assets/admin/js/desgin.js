@@ -1,35 +1,80 @@
+images_upload_handler: async (blobInfo, progress) => {
 
-<script src="https://cdn.jsdelivr.net/npm/tinymce@8.12.0/tinymce.min.js"></script>
+    const formData = new FormData();
 
-document.addEventListener('DOMContentLoaded', function () {
-    tinymce.init({
-        selector: 'textarea.js-editor',
-        license_key: 'gpl', // free self-hosted licence, no API key needed
-        height: 450,
+    formData.append('file', blobInfo.blob(), blobInfo.filename());
 
-        menubar: 'file edit view insert format tools table',
-
-        plugins: 'lists advlist link image media table code fullscreen preview',
-
-        // Three rows, same as your screenshot
-        toolbar: [
-            'undo redo | blocks fontfamily fontsize',
-            'bold italic underline strikethrough forecolor backcolor',
-            'alignleft aligncenter alignright alignjustify | bullist numlist outdent indent | link image media table blockquote | code fullscreen preview'
-        ],
-        toolbar_mode: 'wrap',
-
-        font_size_formats: '12px 13px 14px 15px 16px 18px 20px 24px 30px 36px',
-        content_style: 'body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 15px; }',
-
-        branding: false,
-        promotion: false,
-
-        setup: function (editor) {
-            // Copies editor content into the textarea so Laravel receives it
-            editor.on('change input undo redo', function () {
-                editor.save();
-            });
-        }
+    const response = await fetch('/admin/careers/editor-image', {
+        method: 'POST',
+        headers: {
+            'X-CSRF-TOKEN': document.querySelector(
+                'meta[name="csrf-token"]'
+            ).getAttribute('content'),
+            'Accept': 'application/json'
+        },
+        body: formData
     });
+
+    if (!response.ok) {
+        throw new Error('Image upload failed.');
+    }
+
+    const result = await response.json();
+
+    return result.location;
+},
+document.addEventListener('DOMContentLoaded', function () {
+
+    if (typeof tinymce === 'undefined') {
+        console.error('TinyMCE library is not loaded.');
+        return;
+    }
+
+   tinymce.init({
+
+    // Required for GPL-compatible self-hosted usage
+    license_key: 'gpl',
+
+    selector: 'textarea.js-editor',
+
+    height: 450,
+    min_height: 350,
+
+    menubar: 'file edit view insert format tools table',
+
+    plugins: [
+        'advlist',
+        'autolink',
+        'lists',
+        'link',
+        'image',
+        'media',
+        'table',
+        'code',
+        'fullscreen',
+        'preview',
+        'searchreplace',
+        'wordcount',
+        'visualblocks',
+        'charmap',
+        'help'
+    ],
+
+    toolbar: [
+        'undo redo | blocks fontfamily fontsize',
+        'bold italic underline strikethrough | forecolor backcolor',
+        'alignleft aligncenter alignright alignjustify',
+        'bullist numlist | outdent indent',
+        'link image media table | blockquote',
+        'code fullscreen preview'
+    ].join(' | '),
+
+    toolbar_mode: 'sliding',
+
+    branding: false,
+    promotion: false,
+    resize: true
+
+});
+
 });

@@ -1,9 +1,10 @@
-
 @extends('layouts.frontend')
 
 @section('title', 'Career Opportunities | Sumiram Sai Realtors')
 
 @section('content')
+
+<link rel="stylesheet" href="{{ asset('assets/frontend/css/careers.css') }}">
 
 <section class="career-section">
 
@@ -18,67 +19,46 @@
             </p>
         </div>
 
-        <div class="career-grid">
+       <div class="career-grid">
 
-            @php
-                $positions = [
-                    [
-                        'title' => 'Team Leader',
-                        'subtitle' => 'Real Estate Sales & Business Development',
-                        'number' => '01',
-                        'location' => 'G-192 Sector 63 Noida Uttar Pradesh 201301',
-                    ],
-                    [
-                        'title' => 'Assistant Manager',
-                        'subtitle' => 'Real Estate Sales & Client Advisory',
-                        'number' => '02',
-                        'location' => 'G-192 Sector 63 Noida Uttar Pradesh 201301',
-                    ],
-                    [
-                        'title' => 'Senior Real Estate Sales Executive',
-                        'subtitle' => 'Commercial & Residential',
-                        'number' => '03',
-                        'location' => 'G-192 Sector 63 Noida Uttar Pradesh 201301',
-                    ],
-                    [
-                        'title' => 'Real Estate Sales Executive',
-                        'subtitle' => 'Commercial & Residential Properties',
-                        'number' => '04',
-                        'location' => 'G-192 Sector 63 Noida Uttar Pradesh 201301',
-                    ],
-                    [
-                        'title' => 'Telecaller',
-                        'subtitle' => 'Real Estate Lead Generation & Client Follow-Up',
-                        'number' => '05',
-                        'location' => 'G-192 Sector 63 Noida Uttar Pradesh 201301',
-                    ],
-                ];
-            @endphp
+    @forelse($careers as $career)
 
-            @foreach($positions as $position)
+        <div class="career-card">
 
-                <div class="career-card">
+            <div class="career-card-top">
+                <span>
+                    {{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}
+                </span>
 
-                    <div class="career-card-top">
-                        <span>{{ $position['number'] }}</span>
-                        <span class="career-icon">↗</span>
-                    </div>
+                <span class="career-icon">↗</span>
+            </div>
 
-                    <h2>{{ $position['title'] }}</h2>
+            <h2>{{ $career->title }}</h2>
 
-                    <p>{{ $position['subtitle'] }}</p>
+            <p>
+                {{ $career->category?->name ?? 'Career Opportunity' }}
+            </p>
 
-                    <p>{{ $position['location'] }}</p>
+            @if($career->location)
+                <p>{{ $career->location }}</p>
+            @endif
 
-                    <a href="{{ url('/contact') }}" class="career-btn">
-                        Apply Now <span>→</span>
-                    </a>
-
-                </div> 
-
-            @endforeach
+            <a href="{{ url('/contact') }}" class="career-btn">
+                Apply Now →
+            </a>
 
         </div>
+
+    @empty
+
+        <div class="career-empty">
+            <h3>No Current Openings</h3>
+            <p>Please check again soon.</p>
+        </div>
+
+    @endforelse
+
+</div>
 
     </div>
 

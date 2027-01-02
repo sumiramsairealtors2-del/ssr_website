@@ -44,7 +44,7 @@
             @endif
         </div>
 
-        <div class="mb-3">
+        <!-- <div class="mb-3">
             <label for="content" class="form-label">Job Description</label>
 
             <textarea name="content" id="content" rows="8"
@@ -53,8 +53,25 @@
             @error('content')
                 <div class="invalid-feedback d-block">{{ $message }}</div>
             @enderror
-        </div>
+        </div> -->
+<div class="mb-4">
+    <label for="content" class="form-label">
+        Job Description *
+    </label>
 
+    <textarea
+        name="content"
+        id="content"
+        rows="15"
+        class="form-control js-editor @error('content') is-invalid @enderror"
+    >{{ old('content', $career->content ?? '') }}</textarea>
+
+    @error('content')
+        <div class="invalid-feedback d-block">
+            {{ $message }}
+        </div>
+    @enderror
+</div>
 
 
     </div>

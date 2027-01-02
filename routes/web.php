@@ -52,6 +52,11 @@ Route::middleware(['auth', 'admin'])
         Route::put('/settings', [SettingController::class, 'update'])
             ->name('settings.update');
         Route::resource('careers', CareerController::class);
+           // Career image upload
+        Route::post('/careers/editor-image', [
+            CareerController::class,
+            'uploadEditorImage'
+        ])->name('careers.editor-image');
     });
     
 
